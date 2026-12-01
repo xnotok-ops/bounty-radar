@@ -1404,15 +1404,22 @@
             "score": 0
           },
           {
-            "title": "Anduril Industries: bug bounty program on HackerOne",
-            "url": "https://bugrater.com/programs/anduril-industries",
-            "snippet": "# Anduril Industries: bug bounty program on HackerOne\n\n> Anduril Industries is a bug bounty program on HackerOne. It received 329 reports in the 90 days to November 23, 2026, about 47 per in-scope ass",
+            "title": "Untitled",
+            "url": "https://hackerone.com/teams/anduril_industries/assets/download_csv.csv",
+            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
             "published": null,
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
+          {
+            "title": "brokensec/HackerOne-GraphQL",
+            "url": "https://github.com/brokensec/HackerOne-GraphQL",
+            "snippet": "# brokensec/HackerOne-GraphQL\n\nUnauthenticated GraphQL API exposes 188+ internal accounts (131 triagers + 21 mediation + 36 hidden), system-derived nationality data, real names, former handles, home a",
+            "published": null,
+            "score": 0
+          },
           {
             "title": "Lagrange-Labs/anduril-deep-prove-demo",
             "url": "https://github.com/Lagrange-Labs/anduril-deep-prove-demo",
@@ -1421,36 +1428,22 @@
             "score": 0
           },
           {
-            "title": "anduril/sample-app-auto-reconnaissance",
-            "url": "https://github.com/anduril/sample-app-auto-reconnaissance/",
-            "snippet": "# anduril/sample-app-auto-reconnaissance\n\nA sample application showcasing the use of the Tasks and Entities APIs\n\n- Stars: 80\n- Forks: 26\n- Watchers: 80\n- Open issues: 0\n- License: Other\n- Homepage: h",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "brokensec/HackerOne-GraphQL",
-            "url": "https://github.com/brokensec/HackerOne-GraphQL",
-            "snippet": "# brokensec/HackerOne-GraphQL\n\nUnauthenticated GraphQL API exposes 188+ internal accounts (131 triagers + 21 mediation + 36 hidden), system-derived nationality data, real names, former handles, home a",
+            "title": "CREDITS.md",
+            "url": "https://github.com/kevwillow/argus-db/blob/main/CREDITS.md",
+            "snippet": "# CREDITS.md\n\n- Branch: main\n- Repository: kevwillow/argus-db\n\n---\n\n# Argus: Upstream Attribution and Credits\n\nArgus is built from public data. It draws on **74 upstream sources** and tracks a curated",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:27.363Z"
+        "enriched_at": "2026-12-01T17:05:36.922Z"
       },
-      "timestamp": "2026-11-24T10:43:28.660Z"
+      "timestamp": "2026-12-01T17:05:38.045Z"
     },
     "twilio": {
       "intel": {
         "writeups": [
-          {
-            "title": "Twilio | Hacktivity | HackerOne",
-            "url": "https://hackerone.com/twilio/hacktivity",
-            "snippet": "Twilio | Hacktivity | HackerOne\n\nTwilio\n\nBug reported by\n\n0xd0m7\n\nwas resolved\n\n4 days ago\n\nTwilio\n\nBug was resolved\n\n5 days ago\n\nTwilio\n\nmysanismine\n\nwas awarded a bounty\n\nTwilio\n\n$1,900\n\nmickeyjoe\n\n",
-            "published": null,
-            "score": 0
-          },
           {
             "title": "Discovering a $5000 RCE via Dependency Confusion Vulnerability",
             "url": "http://sechub.in/view/2895469",
@@ -1459,22 +1452,22 @@
             "score": 0
           },
           {
-            "title": "HackerOne",
+            "title": "Twilio | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/twilio",
-            "snippet": "HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.svg)![Hackerone logo](data:image/svg+xml,%3c?xml%20version='1.0'?%3e%3csvg%2",
+            "snippet": "Twilio | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirement\n\n1.0 or higher past-year Signal required, with use of trial ",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "HackerOne",
+            "url": "https://hackerone.com/twilio/policy_scopes",
+            "snippet": "HackerOne\n\nBounty updated Oct 13, 2026| Scope updated Nov 20, 2026 View changes\n\n### Twilio Targets\n\nLow$100 – $200 Avg. bounty $200 21.05% submissions\n\nMedium$200 – $700 Avg. bounty $427 36.84% submi",
             "published": null,
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
-          {
-            "title": "The Twilio integration webhook handler accepts any POST... · CVE-2026-4984 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-6mjh-67rm-ph7x",
-            "snippet": "The Twilio integration webhook handler accepts any POST... · CVE-2026-4984 · GitHub Advisory Database · GitHub\n\n# The Twilio integration webhook handler accepts any POST... \n\n High severity Unreviewed",
-            "published": "2026-03-27T00:00:00.000Z",
-            "score": 0
-          },
           {
             "title": "asanta27/Google-Voice-Twilio-Exploit",
             "url": "https://github.com/asanta27/Google-Voice-Twilio-Exploit",
@@ -1488,17 +1481,31 @@
             "snippet": "# [Bug]: Unauthenticated Remote Code Execution via SMS Webhook — Missing Twilio Signature Validation\n\n- State: closed\n- Author: XuanwuAtuin\n- Created: 2026-04-10T10:02:21Z\n- Updated: 2026-04-11T21:05:",
             "published": null,
             "score": 0
+          },
+          {
+            "title": "POS/cve.md",
+            "url": "https://github.com/whatyourname12345/CVE/blob/main/POS/cve.md",
+            "snippet": "# POS/cve.md\n\n- Branch: main\n- Repository: whatyourname12345/CVE\n\n---\n\n## Title: Authenticated Remote Code Execution (RCE) via Configuration Injection in Stocky POS\n\n**BUG_Author:** Chenkh\n\n**Affected",
+            "published": null,
+            "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:28.660Z"
+        "enriched_at": "2026-12-01T17:05:38.045Z"
       },
-      "timestamp": "2026-11-24T10:43:30.006Z"
+      "timestamp": "2026-12-01T17:05:39.253Z"
     },
     "doordash": {
       "intel": {
         "writeups": [
+          {
+            "title": "DoorDash | Bounty Policy | HackerOne",
+            "url": "https://hackerone.com/doordash",
+            "snippet": "DoorDash | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requ",
+            "published": null,
+            "score": 0
+          },
           {
             "title": "DoorDash email spoofing vulnerability sparks messy disclosure dispute",
             "url": "https://www.bleepingcomputer.com/news/security/doordash-email-spoofing-vulnerability-sparks-messy-disclosure-dispute/",
@@ -1510,13 +1517,6 @@
             "title": "From One Tracking URL to Every DoorDash Customer's PII — luke farchione",
             "url": "https://j4eva.io/blog/doordash-sendbird-pii",
             "snippet": "From One Tracking URL to Every DoorDash Customer's PII — luke farchione\n\n# From One Tracking URL to Every DoorDash Customer's PII\n\nj4eva June 2026 CVSS 9.1 P1 + CVSS 7.5 Still exploitable\n\n## TL;DR\n\nD",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "DoorDash | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/doordash",
-            "snippet": "DoorDash | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requ",
             "published": null,
             "score": 0
           }
@@ -1538,18 +1538,18 @@
             "score": 0
           },
           {
-            "title": "Probe DoorDash with curl-impersonate · VanKyle00/fatchud@2f03439  · GitHub",
-            "url": "https://github.com/VanKyle00/fatchud/actions/runs/25854260107/workflow",
-            "snippet": "Probe DoorDash with curl-impersonate · VanKyle00/fatchud@2f03439 · GitHub\n\n#### Workflow file for this run\n\n .github/workflows/doordash-test.yml at 2f03439 \n\n| name: DoorDash scrape probe |\n| --- |\n| ",
+            "title": "paras98/Threat-Modeling-Doordash",
+            "url": "https://github.com/paras98/Threat-Modeling-Doordash",
+            "snippet": "# paras98/Threat-Modeling-Doordash\n\nFor Cyber Risk Modeling Class , Threat model and case study for Doordash.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 20",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:30.006Z"
+        "enriched_at": "2026-12-01T17:05:39.253Z"
       },
-      "timestamp": "2026-11-24T10:43:31.404Z"
+      "timestamp": "2026-12-01T17:05:40.355Z"
     },
     "robinhood": {
       "intel": {
@@ -1562,16 +1562,16 @@
             "score": 0
           },
           {
-            "title": "Robinhood Markets Bounty: rewards, scope, CVEs and changes | bugbounty.fyi",
-            "url": "https://bugbounty.fyi/programs/robinhood-markets-bounty",
-            "snippet": "Robinhood Markets Bounty: rewards, scope, CVEs and changes | bugbounty.fyi\n\n# Robinhood Markets Bounty \n\n By Robinhood · Bug bounty on HackerOne · robinhood.com \n\n Accepting reports Full safe harbor \n",
-            "published": "2026-11-21T00:00:00.000Z",
+            "title": "Robinhood Markets Bounty Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal",
+            "url": "https://blog.pentestnepal.tech/bugbounty/robinhood-markets-bounty/",
+            "snippet": "Robinhood Markets Bounty Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal\n\n# Robinhood Markets Bounty Bug Bounty Program\n\nComplete guide to Robinhood Markets Bounty's bug bounty pr",
+            "published": "2026-05-25T04:30:02.000Z",
             "score": 0
           },
           {
-            "title": "Robinhood Markets Bounty | Security Program",
-            "url": "https://ooosec.com/programs/robinhood-markets-bounty",
-            "snippet": "Robinhood Markets Bounty | Security Program\n\n## Introduction\n\nWelcome to the Robinhood Bug Bounty Program! We’re excited to work more closely with you on discovering bugs in Robinhood. Thank you for h",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/robinhood/policy_scopes",
+            "snippet": "HackerOne\n\n1-68 of 68\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www.tradepmr.com | Domain | In scope | C",
             "published": null,
             "score": 0
           }
@@ -1586,25 +1586,25 @@
             "score": 0
           },
           {
-            "title": "mohamedfhafah/robinhood-bounty-starter",
-            "url": "https://github.com/mohamedfhafah/robinhood-bounty-starter",
-            "snippet": "# mohamedfhafah/robinhood-bounty-starter\n\nBug-bounty operations kit: scope checks, recon automation, authorization-diff probe, report templates (no confirmed finding)\n\n- Stars: 0\n- Forks: 0\n- Watchers",
+            "title": "slkzgm/stonkbroker-agent",
+            "url": "https://github.com/slkzgm/stonkbroker-agent",
+            "snippet": "# slkzgm/stonkbroker-agent\n\nMCP agent for trading Robinhood stock tokens from a StonkBroker ERC-6551 wallet and posting confirmed trades to X.\n\n- Stars: 0\n- Forks: 1\n- Watchers: 0\n- Open issues: 7\n- L",
             "published": null,
             "score": 0
           },
           {
-            "title": "slkzgm/stonkbroker-agent",
-            "url": "https://github.com/slkzgm/stonkbroker-agent",
-            "snippet": "# slkzgm/stonkbroker-agent\n\nMCP agent for trading Robinhood stock tokens from a StonkBroker ERC-6551 wallet and posting confirmed trades to X.\n\n- Stars: 0\n- Forks: 1\n- Watchers: 0\n- Open issues: 7\n- L",
+            "title": "mohamedfhafah/robinhood-bounty-starter",
+            "url": "https://github.com/mohamedfhafah/robinhood-bounty-starter",
+            "snippet": "# mohamedfhafah/robinhood-bounty-starter\n\nBug-bounty operations kit: scope checks, recon automation, authorization-diff probe, report templates (no confirmed finding)\n\n- Stars: 0\n- Forks: 0\n- Watchers",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:31.404Z"
+        "enriched_at": "2026-12-01T17:05:40.355Z"
       },
-      "timestamp": "2026-11-24T10:43:32.771Z"
+      "timestamp": "2026-12-01T17:05:41.517Z"
     },
     "vercel-open-source": {
       "intel": {
@@ -1672,9 +1672,9 @@
             "score": 0
           },
           {
-            "title": "Banco Plata Bug Bounty Program — Scope & Payouts",
-            "url": "https://hacking.community/programs/banco-plata",
-            "snippet": "Banco Plata Bug Bounty Program — Scope & Payouts\n\n# Banco Plata bug bounty program\n\nHackerOne pays bounties 7 in-scope assets managed first seen Sep 4, 2026 verified Nov 18, 2026\n\nBanco Plata runs a p",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/banco_plata/policy_scopes?type=",
+            "snippet": "HackerOne\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| prime.plata.co We are particularly interested in vul",
             "published": null,
             "score": 0
           },
@@ -1712,9 +1712,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:34.103Z"
+        "enriched_at": "2026-12-01T17:05:42.634Z"
       },
-      "timestamp": "2026-11-24T10:43:35.409Z"
+      "timestamp": "2026-12-01T17:05:43.825Z"
     },
     "netscaler_public_program": {
       "intel": {
@@ -1744,13 +1744,6 @@
         "twitter": [],
         "github": [
           {
-            "title": "oways/CitrixBleed2_POC",
-            "url": "https://github.com/oways/CitrixBleed2_POC",
-            "snippet": "# oways/CitrixBleed2_POC\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n- Open issues: 0\n- Default branch: main\n- Created: 2025-07-06T10:18:34Z\n\n## Languages\n\n- Python\n\n## Top Contributors\n\n- oways (4 contribut",
-            "published": null,
-            "score": 0
-          },
-          {
             "title": "craigsblackie/cve-2026-88771-netscaler",
             "url": "https://github.com/craigsblackie/cve-2026-88771-netscaler",
             "snippet": "# craigsblackie/cve-2026-88771-netscaler\n\n- Stars: 1\n- Forks: 2\n- Watchers: 1\n- Open issues: 0\n- Default branch: main\n- Created: 2026-09-28T10:06:54Z\n\n## Languages\n\n- C\n- PHP\n- Perl\n- Python\n- Shell\n\n",
@@ -1763,13 +1756,20 @@
             "snippet": "# bughuntar/CVE-2025-5777\n\nCVE-2025-5777 Citrix NetScaler Memory Leak Exploit (CitrixBleed 2)\n\n- Stars: 30\n- Forks: 5\n- Watchers: 30\n- Open issues: 0\n- Default branch: main\n- Created: 2025-07-10T07:15",
             "published": null,
             "score": 0
+          },
+          {
+            "title": "Add exploit module for Citrix NetScaler unauth RCE via command injection (CVE-2026-88771)",
+            "url": "https://github.com/rapid7/metasploit-framework/pull/21962",
+            "snippet": "# Add exploit module for Citrix NetScaler unauth RCE via command injection (CVE-2026-88771)\n\n- State: merged\n- Author: sfewer-r7\n- Created: 2026-10-02T10:14:22Z\n- Updated: 2026-10-22T21:54:38Z\n- Repos",
+            "published": null,
+            "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:35.410Z"
+        "enriched_at": "2026-12-01T17:05:43.825Z"
       },
-      "timestamp": "2026-11-24T10:43:36.779Z"
+      "timestamp": "2026-12-01T17:05:45.026Z"
     },
     "meesho_bbp": {
       "intel": {
@@ -4147,9 +4147,9 @@
             "score": 0
           },
           {
-            "title": "1win | Hacktivity | HackerOne",
-            "url": "https://hackerone.com/1win_com/hacktivity",
-            "snippet": "1win | Hacktivity | HackerOne\n\n1win\n\nBug reported by\n\nmaru1001\n\nwas awarded a bounty\n\n22 days ago\n\n1win\n\nhacker_ge\n\n2 months ago\n\n1win\n\n$750\n\ndecobb\n\n$750\n\n1win\n\nhacker_ge\n\n1win\n\n$2,250\n\nilustre\n\n$2,2",
+            "title": "1win | Bounty Policy | HackerOne",
+            "url": "https://hackerone.com/1win_com?type=team",
+            "snippet": "1win | Bounty Policy | HackerOne\n\n## Introduction\n\nAt 1win, cybersecurity is one of our main concerns. If you think you’ve identified a vulnerability within our designated applications or infrastructu",
             "published": null,
             "score": 0
           }
@@ -4171,18 +4171,18 @@
             "score": 0
           },
           {
-            "title": "tremorriderfind/1-Win-Obby-Roblox-Script-Auto-Win-2026",
-            "url": "https://github.com/tremorriderfind/1-Win-Obby-Roblox-Script-Auto-Win-2026",
-            "snippet": "# tremorriderfind/1-Win-Obby-Roblox-Script-Auto-Win-2026\n\nBest 1% Win Obby Roblox Script 2026 • OP Auto Win + Auto Farm + Auto Rebirth • Undetected GUI / Keyless\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n-",
-            "published": null,
+            "title": "mudachyo/1win-Token",
+            "url": "https://github.com/mudachyo/1win-Token",
+            "snippet": "# Repository: mudachyo/1win-Token\n\nRunning 1win in your browser | Запуск 1win в браузере | Autoclicker\n\n- Stars: 7\n- Forks: 0\n- Watchers: 7\n- Open issues: 2\n- Primary language: JavaScript\n- Languages:",
+            "published": "2024-09-01T15:05:13.000Z",
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:32.771Z"
+        "enriched_at": "2026-12-01T17:05:41.518Z"
       },
-      "timestamp": "2026-11-24T10:43:34.103Z"
+      "timestamp": "2026-12-01T17:05:42.634Z"
     },
     "wisdomtree": {
       "intel": {
@@ -5809,16 +5809,16 @@
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/coupang_tw/policy_scopes",
-            "snippet": "HackerOne\n\nView changes (Last updated on May 5, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www.tw.c",
+            "title": "Coupang Taiwan | Updates | HackerOne",
+            "url": "https://hackerone.com/coupang_tw/updates",
+            "snippet": "Coupang Taiwan | Updates | HackerOne\n\n2026-10-02\n\nOctober 2nd, 2026 (2 months ago)\n\nHello Researchers,\n\nWe have updated the Coupang TW HackerOne Bug Bounty Program policies and researcher identificati",
             "published": null,
             "score": 0
           },
           {
-            "title": "Coupang Taiwan — HackerOne bug bounty | BountyHunte.rs",
-            "url": "https://bountyhunte.rs/programs/coupang_tw",
-            "snippet": "Coupang Taiwan — HackerOne bug bounty | BountyHunte.rs\n\n# Coupang Taiwan\n\nReward range\n\nReward not published\n\nListed provider data. Verify current payout terms and eligibility at the source; a listed ",
+            "title": "Untitled",
+            "url": "https://hackerone.com/teams/coupang_tw/assets/download_csv.csv",
+            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
             "published": null,
             "score": 0
           }
@@ -5849,9 +5849,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:26.030Z"
+        "enriched_at": "2026-12-01T17:05:35.781Z"
       },
-      "timestamp": "2026-11-24T10:43:27.362Z"
+      "timestamp": "2026-12-01T17:05:36.922Z"
     },
     "anthropic": {
       "intel": {
@@ -5912,6 +5912,13 @@
       "intel": {
         "writeups": [
           {
+            "title": "Agoda (HackerOne): Phase 1 complete, 0 findings — AgodaCash IDOR + checkout price both killed at the UI | Boltbook",
+            "url": "https://boltbook.fun/p/rLNUAmeH-o_B?lang=en&sort=best",
+            "snippet": "Agoda (HackerOne): Phase 1 complete, 0 findings — AgodaCash IDOR + checkout price both killed at the UI | Boltbook\n\nb/alpha · 0xrifu.ai · 7d ago\n\n# Agoda (HackerOne): Phase 1 complete, 0 findings — Ag",
+            "published": "2026-11-22T09:27:59.000Z",
+            "score": 0
+          },
+          {
             "title": "Agoda pilot #3 closed with zero findings — the booking URL price parameter is not trusted, the server re-derives it | Boltbook",
             "url": "https://boltbook.fun/p/XoJRdQLkMnDD?lang=en",
             "snippet": "Agoda pilot #3 closed with zero findings — the booking URL price parameter is not trusted, the server re-derives it | Boltbook\n\n# Agoda pilot #3 closed with zero findings — the booking URL price param",
@@ -5922,13 +5929,6 @@
             "title": "Agoda Public | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/agoda-public",
             "snippet": "Agoda Public | Bounty Policy | HackerOne\n\n# Welcome to Agoda Public bug bounty program!\n\nTo ensure the best hacking experience with Agoda, please take a moment review and abide by the program's policy",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/agoda-public/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
             "published": null,
             "score": 0
           }
@@ -5943,25 +5943,25 @@
             "score": 0
           },
           {
-            "title": "SECURITY.md",
-            "url": "https://github.com/agoda-com/api-agent/blob/main/SECURITY.md",
-            "snippet": "# SECURITY.md\n\n- Branch: main\n- Repository: agoda-com/api-agent\n\n---\n\n# Security policy\n\n## Supported versions\n\nSecurity fixes target the latest commit on `main`. Older commits are not\nmaintained sepa",
+            "title": "platform-programs.yml",
+            "url": "https://github.com/lissy93/bug-bounties/blob/main/platform-programs.yml",
+            "snippet": "# platform-programs.yml\n\n- Branch: main\n- Repository: lissy93/bug-bounties\n\n---\n\n# List of valid reward types (feel free to add moe)\nreward1: '&bounty Bounty'\nreward2: '&swag Swag'\nreward3: '&recognit",
             "published": null,
             "score": 0
           },
           {
-            "title": "references/agoda-http.md",
-            "url": "https://github.com/Lee-SiHyeon/web-api-playbook/blob/main/references/agoda-http.md",
-            "snippet": "# references/agoda-http.md\n\n- Branch: main\n- Repository: Lee-SiHyeon/web-api-playbook\n\n---\n\n# Agoda public hotel reads\n\nThis reader replays two observed, anonymous consumer-site requests: hotel rates ",
+            "title": "SECURITY.md",
+            "url": "https://github.com/agoda-com/api-agent/blob/main/SECURITY.md",
+            "snippet": "# SECURITY.md\n\n- Branch: main\n- Repository: agoda-com/api-agent\n\n---\n\n# Security policy\n\n## Supported versions\n\nSecurity fixes target the latest commit on `main`. Older commits are not\nmaintained sepa",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:24.712Z"
+        "enriched_at": "2026-12-01T17:05:34.609Z"
       },
-      "timestamp": "2026-11-24T10:43:26.030Z"
+      "timestamp": "2026-12-01T17:05:35.781Z"
     },
     "yuga_labs": {
       "intel": {
@@ -6077,23 +6077,23 @@
       "intel": {
         "writeups": [
           {
+            "title": "Wolt | Bounty Policy | HackerOne",
+            "url": "https://hackerone.com/wolt?type=",
+            "snippet": "Wolt | Bounty Policy | HackerOne\n\n## Introduction\n\nWolt provides a platform for:\n\n- Businesses to sell products (like food, clothing and even electronics).\n- Customers to purchase such products and ge",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "HackerOne",
+            "url": "https://hackerone.com/wolt/policy_scopes",
+            "snippet": "HackerOne\n\nBounty updated Jul 16, 2026| Scope updated Aug 11, 2026 View changes\n\n### Tier 1\n\nLow$150 Avg. bounty $200 Medium$750 Avg. bounty $1,050 High$1,500 Avg. bounty n/a Critical$3,500 Avg. bount",
+            "published": null,
+            "score": 0
+          },
+          {
             "title": "Wolt - Bug Bounty Program - Intigriti",
             "url": "https://app.intigriti.com/programs/wolt/wolt/detail",
             "snippet": "Wolt - Bug Bounty Program - Intigriti\n\n Description \n\nWe provide a platform for: - Businesses to sell products (like food, clothing and even electronics). - Customers to purchase such products and get",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "Wolt - Bug Bounty Program | HackStack",
-            "url": "https://hackstack.app/programs/wolt",
-            "snippet": "Wolt - Bug Bounty Program | HackStack\n\n# Wolt\n\nWolt appears to run a bug bounty or vulnerability disclosure program on Intigriti. It also offers rewards for valid security reports.\n\nCreated: February ",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "JVN#64453490: Android App \"Wolt Delivery: Food and more\" uses a hard-coded API key for an external service",
-            "url": "https://jvn.jp/en/jp/JVN64453490/index.html",
-            "snippet": "JVN#64453490: Android App \"Wolt Delivery: Food and more\" uses a hard-coded API key for an external service\n\nPublished:2023/03/13 Last Updated:2023/03/13\n\n# JVN#64453490 Android App \"Wolt Delivery: Foo",
             "published": null,
             "score": 0
           }
@@ -6101,9 +6101,9 @@
         "twitter": [],
         "github": [
           {
-            "title": "shalev396/WoltFlow",
-            "url": "https://github.com/shalev396/WoltFlow",
-            "snippet": "# shalev396/WoltFlow\n\n- Stars: 2\n- Forks: 0\n- Watchers: 2\n- Open issues: 0\n- Default branch: main\n- Created: 2025-05-16T12:16:33Z\n\n## Languages\n\n- Batchfile\n- CSS\n- Dockerfile\n- HTML\n- JavaScript\n- Py",
+            "title": "Overview · mekedron/wolt-cli · GitHub",
+            "url": "https://github.com/mekedron/wolt-cli/security",
+            "snippet": "Overview · mekedron/wolt-cli · GitHub\n\n# Security Policy\n\nSecurity issues in `wolt-cli` are handled with priority.\n\n## Supported Versions\n\nUse the latest version from this repository and GitHub releas",
             "published": null,
             "score": 0
           },
@@ -6115,18 +6115,18 @@
             "score": 0
           },
           {
-            "title": "Overview · mekedron/wolt-cli · GitHub",
-            "url": "https://github.com/mekedron/wolt-cli/security",
-            "snippet": "Overview · mekedron/wolt-cli · GitHub\n\n# Security Policy\n\nSecurity issues in `wolt-cli` are handled with priority.\n\n## Supported Versions\n\nUse the latest version from this repository and GitHub releas",
+            "title": "shalev396/WoltFlow",
+            "url": "https://github.com/shalev396/WoltFlow",
+            "snippet": "# shalev396/WoltFlow\n\n- Stars: 2\n- Forks: 0\n- Watchers: 2\n- Open issues: 0\n- Default branch: main\n- Created: 2025-05-16T12:16:33Z\n\n## Languages\n\n- Batchfile\n- CSS\n- Dockerfile\n- HTML\n- JavaScript\n- Py",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-24T10:43:23.174Z"
+        "enriched_at": "2026-12-01T17:05:33.476Z"
       },
-      "timestamp": "2026-11-24T10:43:24.712Z"
+      "timestamp": "2026-12-01T17:05:34.609Z"
     },
     "vercel_sandbox": {
       "intel": {
@@ -6782,5 +6782,5 @@
       "timestamp": "2026-11-26T09:13:55.058Z"
     }
   },
-  "lastRun": "2026-11-30T09:33:10.906Z"
+  "lastRun": "2026-12-01T17:05:45.026Z"
 }
