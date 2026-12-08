@@ -4580,16 +4580,16 @@
             "score": 0
           },
           {
-            "title": "Report a vulnerability - Vodafone",
-            "url": "https://www.vodafone.om/report-a-vulnerability",
-            "snippet": "Report a vulnerability - Vodafone\n\n# Report a vulnerability\n\n## Reporting vulnerabilities\n\nWe value the expertise and help of the cyber security community in helping us maintain our high security stan",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/vodafone_oman/scope_versions",
+            "snippet": "HackerOne\n\n| Type | Identifier | Max. Severity | In Scope | Bounty |\n| --- | --- | --- | --- | --- |\n| IosAppStore | 1589071345 | Critical | Yes | Yes |\n\nVodafone Oman\n\nhttp://www.vodafone.om@vodafone",
             "published": null,
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/vodafone_oman/policy_scopes",
-            "snippet": "HackerOne\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www.vodafone.om | Domain | In scope | Critical | Eli",
+            "title": "Vodafone Oman Bug Bounty Program — Scope & Payouts",
+            "url": "https://hacking.community/programs/vodafone-oman",
+            "snippet": "Vodafone Oman Bug Bounty Program — Scope & Payouts\n\n# Vodafone Oman bug bounty program\n\nHackerOne pays bounties 7 in-scope assets first seen Sep 4, 2026 verified Nov 22, 2026\n\nVodafone Oman runs a pub",
             "published": null,
             "score": 0
           }
@@ -4597,32 +4597,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "DeyaaMuhammad/VodafoneRosaExploit",
-            "url": "https://github.com/DeyaaMuhammad/VodafoneRosaExploit",
-            "snippet": "# DeyaaMuhammad/VodafoneRosaExploit\n\nVodafone Exploit that enables the Attacker to Hijack Portal Accounts and Manage Account Services.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default b",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "Vodafone THG3000G (VBNT-6) / THG3000 (VCNT-I) / DGM4137VDF (VENT-D) / DGM4980VDF (VCNT-9) software root and web admin update - now available.",
-            "url": "https://github.com/hack-technicolor/hack-technicolor/issues/369",
-            "snippet": "# Vodafone THG3000G (VBNT-6) / THG3000 (VCNT-I) / DGM4137VDF (VENT-D) / DGM4980VDF (VCNT-9) software root and web admin update - now available.\n\n- State: open\n- Author: benwaterson\n- Created: 2026-03-",
+            "title": "benwaterson/technicolor-exploit",
+            "url": "https://github.com/benwaterson/technicolor-exploit",
+            "snippet": "# benwaterson/technicolor-exploit\n\n- Stars: 9\n- Forks: 7\n- Watchers: 9\n- Open issues: 9\n- Default branch: master\n- Created: 2026-03-21T15:10:14Z\n- Status: ARCHIVED\n\n## Languages\n\n- Answer Set Programm",
             "published": null,
             "score": 0
           },
           {
             "title": "Vodafone-Oman",
             "url": "https://github.com/Vodafone-Oman",
-            "snippet": "# Vodafone-Oman\n\n- Login: Vodafone-Oman\n- Public repos: 6\n- Followers: 22\n- Created: 2020-02-27T13:00:04Z\n\n## Top Repositories\n\n- Vodafone-Oman/camel-example - (1 stars)\n- Vodafone-Oman/3scale-operato",
+            "snippet": "# Vodafone-Oman\n\n- Login: Vodafone-Oman\n- Public repos: 6\n- Followers: 23\n- Created: 2020-02-27T13:00:04Z\n\n## Top Repositories\n\n- Vodafone-Oman/camel-example - (1 stars)\n- Vodafone-Oman/3scale-operato",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "README.md",
+            "url": "https://github.com/DeyaaMuhammad/VodafoneRosaExploit/blob/master/README.md",
+            "snippet": "# README.md\n\n- Branch: master\n- Repository: DeyaaMuhammad/VodafoneRosaExploit\n\n---\n\n# VodafoneRosaExploit\n\nVodafone Exploit that enables the Attacker to Hijack Portal Accounts and Manage Account Servi",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-29T08:23:10.110Z"
+        "enriched_at": "2026-12-08T11:42:06.235Z"
       },
-      "timestamp": "2026-11-29T08:23:11.356Z"
+      "timestamp": "2026-12-08T11:42:07.469Z"
     },
     "frontegg": {
       "intel": {
@@ -4684,23 +4684,23 @@
         "writeups": [
           {
             "title": "Medium",
+            "url": "https://medium.com/@regan_temudo/phone-number-takeover-via-otp-bypass-in-indrive-989d20510047",
+            "snippet": "Medium\n\n# Phone Number Takeover via OTP Bypass in inDrive\n\nRegan Temudo\n\nOct 14, 2024\n\nPress enter or click to view image in full size\n\n## Overview\n\nSecurity researcher polem4rch discovered a critical",
+            "published": "2024-10-14T19:32:07.000Z",
+            "score": 0
+          },
+          {
+            "title": "inDrive | Report #2588329 - Change phone number OTP flaw leads to any phone number takeover | HackerOne",
+            "url": "https://hackerone.com/reports/2588329",
+            "snippet": "inDrive | Report #2588329 - Change phone number OTP flaw leads to any phone number takeover | HackerOne\n\nSummary by inDrive\n\nTimeline \n\npolem4rch\n\n submitted a report to inDrive.\n\nJuly 7, 2024, 3:16am",
+            "published": "2024-07-07T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "Medium",
             "url": "https://medium.com/@kumawatabhijeet2002/4000-blind-sql-injection-in-indrive-a0a4dcd99cb9",
             "snippet": "Medium\n\n# 🔓$4000 Blind SQL Injection in inDrive\n\nAbhijeet kumawat\n\nFeb 18, 2025\n\nHi Fellow Hackers! 👋 I’m Abhijeet Kumawat, a security researcher passionate about breaking things (ethically!). Today",
             "published": "2025-02-18T16:05:15.000Z",
-            "score": 0
-          },
-          {
-            "title": "Revealing SSRF Exploitation in inDrive's File Storage API | Bug Bounty",
-            "url": "https://regan.cybersechere.com/2024/01/revealing-ssrf-exploitation-in-indrives.html",
-            "snippet": "Revealing SSRF Exploitation in inDrive's File Storage API | Bug Bounty\n\n# CyberSecurity | CTFs | Bug Bounty | Tips \n\n January 17, 2024 \n\n### Revealing SSRF Exploitation in inDrive's File Storage API |",
-            "published": "2024-01-17T15:09:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "inDrive | Report #2300358 - SSRF in https://couriers.indrive.com/api/file-storage | HackerOne",
-            "url": "https://hackerone.com/reports/2300358",
-            "snippet": "inDrive | Report #2300358 - SSRF in https://couriers.indrive.com/api/file-storage | HackerOne\n\nSummary by inDrive\n\nTimeline \n\ncypher-28\n\n submitted a report to inDrive.\n\nDecember 31, 2023, 1:31pm UTC\n",
-            "published": "2023-12-31T00:00:00.000Z",
             "score": 0
           }
         ],
@@ -4721,18 +4721,18 @@
             "score": 0
           },
           {
-            "title": "inDrive",
-            "url": "https://github.com/inDriver",
-            "snippet": "# inDrive\n\nWe know how to experiment and learn from ours mistakes for the sake of continuous growth\n\n- Login: inDriver\n- Location: United States of America\n- Blog: https://indrive.com\n- Email: pr@indr",
+            "title": "results/based_on_program/indrive.md",
+            "url": "https://github.com/codebygk/hackerone-bug-bounty-reports-collection/blob/master/results/based_on_program/indrive.md",
+            "snippet": "# results/based_on_program/indrive.md\n\n- Branch: master\n- Repository: codebygk/hackerone-bug-bounty-reports\n\n---\n\n## Reports in indrive program:\n| S.No | Title | Bounty |\n| ---- | ----- | ------ |\n| 1",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-30T09:32:59.337Z"
+        "enriched_at": "2026-12-08T11:42:08.652Z"
       },
-      "timestamp": "2026-11-30T09:33:00.620Z"
+      "timestamp": "2026-12-08T11:42:09.841Z"
     },
     "amazonvrp-devices": {
       "intel": {
@@ -4793,9 +4793,9 @@
             "score": 0
           },
           {
-            "title": "REI BBP Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal",
-            "url": "https://blog.pentestnepal.tech/bugbounty/rei-bbp/",
-            "snippet": "REI BBP Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal\n\n# REI BBP Bug Bounty Program\n\nComplete guide to REI BBP's bug bounty program on HackerOne. View in-scope assets, reward am",
+            "title": "REI BBP | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/rei_bbp/hacktivity",
+            "snippet": "REI BBP | Hacktivity | HackerOne\n\nREI BBP\n\nBug reported by\n\nrhynorater\n\nwas resolved\n\n2 months ago\n\nREI BBP\n\nlady_block\n\n2 months ago\n\nREI BBP\n\nm0chan\n\nREI BBP\n\nm0chan\n\nREI BBP\n\nm0chan\n\nREI BBP\n\nm0cha",
             "published": null,
             "score": 0
           },
@@ -4810,10 +4810,17 @@
         "twitter": [],
         "github": [
           {
-            "title": "Lightwalletd cancelled block-range streams leak worker goroutines · Advisory · zcash/lightwalletd · GitHub",
-            "url": "https://github.com/zcash/lightwalletd/security/advisories/GHSA-9x94-88pq-6v7h",
-            "snippet": "Lightwalletd cancelled block-range streams leak worker goroutines · Advisory · zcash/lightwalletd · GitHub\n\n# Lightwalletd cancelled block-range streams leak worker goroutines \n\n High \n\nLarryRuane pub",
-            "published": "2026-07-28T00:00:00.000Z",
+            "title": "ReddCrow12/documents-BBP",
+            "url": "https://github.com/ReddCrow12/documents-BBP",
+            "snippet": "# ReddCrow12/documents-BBP\n\nמחקר מקיף על כל הפריצות הכי משמעותיות ב BBP ששוות יותר מ1000$ ב3 שנים האחרונות\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2026-",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "immunefi-team/hack-analysis-pocs",
+            "url": "https://github.com/immunefi-team/hack-analysis-pocs",
+            "snippet": "# immunefi-team/hack-analysis-pocs\n\n- Stars: 42\n- Forks: 10\n- Watchers: 42\n- Open issues: 0\n- Default branch: main\n- Created: 2022-12-23T16:49:42Z\n\n## Languages\n\n- Go\n- Solidity\n\n## Top Contributors\n\n",
+            "published": null,
             "score": 0
           },
           {
@@ -4822,20 +4829,13 @@
             "snippet": "# liang-junkai/Relic-bbs-fault-injection\n\nContains a pdf vulnerability report for BB short signature in relic library\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: Apache License 2.",
             "published": null,
             "score": 0
-          },
-          {
-            "title": "Missing Authorization vulnerability in Spider Themes BBP... · CVE-2025-68572 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-xf2c-7wv8-r3w2",
-            "snippet": "Missing Authorization vulnerability in Spider Themes BBP... · CVE-2025-68572 · GitHub Advisory Database · GitHub\n\n# Missing Authorization vulnerability in Spider Themes BBP... \n\n High severity Unrevie",
-            "published": "2025-12-24T00:00:00.000Z",
-            "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-30T09:33:00.620Z"
+        "enriched_at": "2026-12-08T11:42:09.841Z"
       },
-      "timestamp": "2026-11-30T09:33:01.889Z"
+      "timestamp": "2026-12-08T11:42:11.030Z"
     },
     "mergify": {
       "intel": {
@@ -4865,32 +4865,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "Prototype Pollution in mergify · GHSA-3f95-w5h5-fq86 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-3f95-w5h5-fq86",
-            "snippet": "Prototype Pollution in mergify · GHSA-3f95-w5h5-fq86 · GitHub Advisory Database · GitHub\n\n# Prototype Pollution in mergify \n\n Moderate severity GitHub Reviewed \n\n Published \n\nSep 11, 2020\n\n## Package\n",
-            "published": "2020-09-11T00:00:00.000Z",
+            "title": "fix: bound multisig signature and pubkey indexing by slice lengths (backport #26515)",
+            "url": "https://github.com/cosmos/cosmos-sdk/pull/26651",
+            "snippet": "# fix: bound multisig signature and pubkey indexing by slice lengths (backport #26515)\n\n- State: merged\n- Author: mergify[bot]\n- Created: 2026-07-27T10:43:18Z\n- Updated: 2026-07-27T13:14:35Z\n- Reposit",
+            "published": null,
             "score": 0
           },
           {
-            "title": "skills/mergify-merge-queue/SKILL.md",
-            "url": "https://github.com/mergifyio/mergify-cli/blob/main/skills/mergify-merge-queue/SKILL.md",
-            "snippet": "# skills/mergify-merge-queue/SKILL.md\n\n- Branch: main\n- Repository: Mergifyio/mergify-cli\n\n---\n\n---\nname: mergify-merge-queue\ndescription: Use Mergify merge queue to queue/dequeue PRs, to monitor and ",
+            "title": "sec: enforce admin check on layout assignment and role grant endpoints",
+            "url": "https://github.com/dotCMS/core/pull/36344",
+            "snippet": "# sec: enforce admin check on layout assignment and role grant endpoints\n\n- State: merged\n- Author: mbiuki\n- Created: 2026-06-28T18:10:19Z\n- Updated: 2026-10-05T19:58:07Z\n- Repository: dotCMS/core\n- N",
             "published": null,
             "score": 0
           },
           {
             "title": "exploitintel/eip-pocs-and-cves",
             "url": "https://github.com/exploitintel/eip-pocs-and-cves",
-            "snippet": "# exploitintel/eip-pocs-and-cves\n\nProof-of-concept exploits and reproduction labs for CVEs analyzed by the Exploit Intelligence Platform\n\n- Stars: 33\n- Forks: 3\n- Watchers: 33\n- Open issues: 0\n- Licen",
+            "snippet": "# exploitintel/eip-pocs-and-cves\n\nProof-of-concept exploits and reproduction labs for CVEs analyzed by the Exploit Intelligence Platform\n\n- Stars: 34\n- Forks: 3\n- Watchers: 34\n- Open issues: 0\n- Licen",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-30T09:33:01.890Z"
+        "enriched_at": "2026-12-08T11:42:11.031Z"
       },
-      "timestamp": "2026-11-30T09:33:03.149Z"
+      "timestamp": "2026-12-08T11:42:12.196Z"
     },
     "coinhako": {
       "intel": {
@@ -4974,8 +4974,15 @@
         "writeups": [
           {
             "title": "Arkose Labs | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/arkose_labs",
+            "url": "https://hackerone.com/arkose_labs?type=team",
             "snippet": "Arkose Labs | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirement\n\n1.0 or higher past-year Signal required, with use of t",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "HackerOne",
+            "url": "https://hackerone.com/arkose_labs",
+            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.svg)![Hackerone logo](data:image/",
             "published": null,
             "score": 0
           },
@@ -4983,13 +4990,6 @@
             "title": "General Support and Bug Bounty",
             "url": "https://developer.arkoselabs.com/docs/general-support-and-status",
             "snippet": "General Support and Bug Bounty\n\n# General Support and Bug Bounty\n\nIntroduction\n\nThis page tells you:\n\n- How and where to get Support for Arkose Bot Manager.\n- How to use our Bug Bounty program.\n\nSuppo",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/arkose_labs/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
             "published": null,
             "score": 0
           }
@@ -5006,45 +5006,45 @@
           {
             "title": "Negt-dev/Funcaptcha-Solve-RSA",
             "url": "https://github.com/Negt-dev/Funcaptcha-Solve-RSA",
-            "snippet": "# Negt-dev/Funcaptcha-Solve-RSA\n\nFully decompiled source code for the Arkose Labs FunCaptcha VM\n\n- Stars: 62\n- Forks: 24\n- Watchers: 62\n- Open issues: 0\n- Default branch: main\n- Created: 2026-07-11T12",
+            "snippet": "# Negt-dev/Funcaptcha-Solve-RSA\n\nFully decompiled source code for the Arkose Labs FunCaptcha VM\n\n- Stars: 64\n- Forks: 25\n- Watchers: 64\n- Open issues: 0\n- Default branch: main\n- Created: 2026-07-11T12",
             "published": null,
             "score": 0
           },
           {
-            "title": "JWally/dfp-redteam-arkose",
-            "url": "https://github.com/JWally/dfp-redteam-arkose",
-            "snippet": "# JWally/dfp-redteam-arkose\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2026-11-02T15:43:50Z\n\n## Languages\n\n- JavaScript\n- Python\n\n## Top Contributors\n\n- JW",
-            "published": null,
+            "title": "mrasirium/FunCaptcha-IP-Spoof-Exploit",
+            "url": "https://github.com/mrasirium/FunCaptcha-IP-Spoof-Exploit",
+            "snippet": "# mrasirium/FunCaptcha-IP-Spoof-Exploit\n\nSpoof the sent IP to FunCaptcha with this exploit\n\n- Stars: 2\n- Forks: 0\n- Watchers: 2\n- Open issues: 0\n- Default branch: main\n- Created: 2024-01-18T22:10:18Z\n",
+            "published": "2024-01-18T22:10:18.000Z",
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-30T09:33:03.149Z"
+        "enriched_at": "2026-12-08T11:42:12.196Z"
       },
-      "timestamp": "2026-11-30T09:33:04.402Z"
+      "timestamp": "2026-12-08T11:42:13.425Z"
     },
     "alsco": {
       "intel": {
         "writeups": [
           {
-            "title": "ALSCO | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/alsco",
-            "snippet": "ALSCO | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Response Efficiency\n\nThis program's response efficiency is above 90%.\n\nSigna",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "ALSCO Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal",
-            "url": "https://blog.pentestnepal.tech/bugbounty/alsco/",
-            "snippet": "ALSCO Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal\n\n# ALSCO Bug Bounty Program\n\nComplete guide to ALSCO's bug bounty program on HackerOne. View in-scope assets, reward amounts,",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/alsco/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on April 7, 2025)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| sandbo",
             "published": null,
             "score": 0
           },
           {
             "title": "HackerOne",
-            "url": "https://hackerone.com/alsco/policy_scopes",
-            "snippet": "HackerOne\n\nView changes (Last updated on April 7, 2025)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| sandbo",
+            "url": "https://hackerone.com/alsco/policy_versions",
+            "snippet": "HackerOne\n\n## Policy versions\n\nIndex: alsco.policy =================================================================== --- alsco.policy @ 2024-07-21T00:24:39.150Z +++ alsco.policy @ 2024-07-21T00:28:5",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "Bug Bounty Program- ALSCO",
+            "url": "https://www.alscotoday.com/go/bug",
+            "snippet": "Bug Bounty Program- ALSCO\n\n### Bug Bounty Program\n\n#### Bug Bounty Program\n\n##### The Secure Gateway®️ Security Bug Bounty Program is designed to encourage security research in Secure Gateway®️ Techno",
             "published": null,
             "score": 0
           }
@@ -5052,32 +5052,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "Kenny",
-            "url": "https://github.com/KennySB-dev",
-            "snippet": "# Kenny\n\nFront-end, JS, PY and more developer! \nFor more info check my README.md ➡️ \nor go to my site, listed below ⬇️\n\n- Login: KennySB-dev\n- Location: Malta\n- Blog: https://kennysb.xyz\n- Public repo",
+            "title": "tenable/poc",
+            "url": "https://github.com/tenable/poc/",
+            "snippet": "# tenable/poc\n\nProof of Concepts\n\n- Stars: 1336\n- Forks: 315\n- Watchers: 1336\n- Open issues: 2\n- License: BSD 3-Clause \"New\" or \"Revised\" License\n- Default branch: master\n- Created: 2018-09-06T17:46:5",
             "published": null,
             "score": 0
           },
           {
-            "title": "ALSCO / Secure Gateway Recon Report",
-            "url": "https://github.com/Awarexone/Agentic-Bug-Hunter/diffs/0?base_sha=b2e9eb7a8e1c7a2e470b3c66069b72fedc60baa2&head_user=Ibrahimibrahimi&name=main&pull_number=95&qualified_name=refs%2Fheads%2Fmain&sha1=6c2ad7546dd2376f09bd67ad858cd3df901d24e1&sha2=d36ca07db94e3241e90d0737301f36fe53170797&short_path=11c9810&unchanged=expanded&w=false",
-            "snippet": "# ALSCO / Secure Gateway Recon Report\n\nTarget: ALSCO — Secure Gateway® Bug Bounty Program (HackerOne) Recon Date: 2026-07-05 Scope: SECURE GATEWAY®, WEB SECURE GATEWAY™, Cloud SECURE GATEWAY™, E-Mail ",
+            "title": "exploitintel/eip-pocs-and-cves",
+            "url": "https://github.com/exploitintel/eip-pocs-and-cves",
+            "snippet": "# exploitintel/eip-pocs-and-cves\n\nProof-of-concept exploits and reproduction labs for CVEs analyzed by the Exploit Intelligence Platform\n\n- Stars: 34\n- Forks: 3\n- Watchers: 34\n- Open issues: 0\n- Licen",
             "published": null,
             "score": 0
           },
           {
-            "title": "0xMarcio/pocindex",
-            "url": "https://github.com/0xMarcio/pocindex",
-            "snippet": "# 0xMarcio/pocindex\n\nSearch public CVE proof-of-concept exploits from GitHub, Nuclei, ExploitDB, Metasploit and Vulhub, with CVSS, EPSS and CISA KEV context.\n\n- Stars: 1595\n- Forks: 191\n- Watchers: 15",
+            "title": "lanscope-poc-test",
+            "url": "https://gist.github.com/Bot-GJ16/9b4db2115efae164ac1767880a28def9",
+            "snippet": "# lanscope-poc-test\n\n- Owner: Bot-GJ16\n- Created: 2025-11-09T14:00:40Z\n- Public: no\n- Comments: 0\n- Forks: 0\n\n## Dockerfile\n\nLanguage: Dockerfile\n\nFROM python:3.9-slim\n\nWORKDIR /app\n\nCOPY vulnerable_l",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-30T09:33:04.402Z"
+        "enriched_at": "2026-12-08T11:42:13.425Z"
       },
-      "timestamp": "2026-11-30T09:33:05.690Z"
+      "timestamp": "2026-12-08T11:42:14.661Z"
     },
     "dynamic_labs": {
       "intel": {
@@ -5138,23 +5138,23 @@
       "intel": {
         "writeups": [
           {
-            "title": "Modern Treasury | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/modern_treasury",
-            "snippet": "Modern Treasury | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirement\n\n0.0 or higher past-year Signal required, with use ",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "Modern Treasury: bug bounty program on HackerOne",
-            "url": "https://bugs.maliqbarnard.com/programs/modern-treasury",
-            "snippet": "# Modern Treasury: bug bounty program on HackerOne\n\n> Modern Treasury is a bug bounty program on HackerOne. It received 86 reports in the 90 days to November 15, 2026, about 43 per in-scope asset.\n\n- ",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/modern_treasury/policy_scopes",
+            "snippet": "HackerOne\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| cdn.moderntreasury.com | Domain | In scope | Critica",
             "published": null,
             "score": 0
           },
           {
             "title": "Modern Treasury | Hacktivity | HackerOne",
             "url": "https://hackerone.com/modern_treasury/hacktivity",
-            "snippet": "Modern Treasury | Hacktivity | HackerOne\n\nModern Treasury\n\n$655\n\nBug reported by\n\ncomplexia\n\nwas resolved\n\n12 days ago\n\n$655\n\nModern Treasury\n\n0x4m\n\nModern Treasury\n\nrsaroom\n\nModern Treasury\n\nm0chan\n\n",
+            "snippet": "Modern Treasury | Hacktivity | HackerOne\n\nModern Treasury\n\n$400\n\nBug reported by\n\nruze_research\n\nwas resolved\n\n2 days ago\n\n$400\n\nModern Treasury\n\n$655\n\ncomplexia\n\n19 days ago\n\n$655\n\nModern Treasury\n\n0",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "Security | Modern Treasury",
+            "url": "https://www.moderntreasury.com/security",
+            "snippet": "Security | Modern Treasury\n\n# Security\n\nOur customers entrust us with sensitive financial data, and we take that role seriously. Granular access controls, API-wide encryption, stringent certifications",
             "published": null,
             "score": 0
           }
@@ -5162,32 +5162,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "The treasury address can be updated by the contract owner to point to a malicious address after deployment",
-            "url": "https://github.com/code-423n4/2023-08-pooltogether-findings/issues/142",
-            "snippet": "# The treasury address can be updated by the contract owner to point to a malicious address after deployment\n\n- State: closed\n- Author: code423n4\n- Created: 2023-08-07T18:18:07Z\n- Updated: 2023-08-14T",
+            "title": "[Week 3] [Medium] Token creator can permanently lock protocol token fees by choosing the cooldown timestamp",
+            "url": "https://github.com/Frankcastleauditor/Solana-Audit-Arena/issues/99",
+            "snippet": "# [Week 3] [Medium] Token creator can permanently lock protocol token fees by choosing the cooldown timestamp\n\n- State: closed\n- Author: novoyd\n- Created: 2026-04-06T17:23:26Z\n- Updated: 2026-04-13T20",
             "published": null,
             "score": 0
           },
           {
-            "title": "TRSRY: reenter from OlympusTreasury::repayLoan to Operator::swap",
-            "url": "https://github.com/code-423n4/2022-08-olympus-findings/issues/403",
-            "snippet": "# TRSRY: reenter from OlympusTreasury::repayLoan to Operator::swap\n\n- State: open\n- Author: code423n4\n- Created: 2022-09-01T18:22:51Z\n- Updated: 2022-09-19T23:02:50Z\n- Repository: code-423n4/2022-08-o",
-            "published": null,
+            "title": "Boxy Cider Carp - Complete USDa CDS funds theft through malicious LZ calls · Issue #478 · sherlock-audit/2024-11-autonomint-judging",
+            "url": "https://github.com/sherlock-audit/2024-11-autonomint-judging/issues/478",
+            "snippet": "Boxy Cider Carp - Complete USDa CDS funds theft through malicious LZ calls · Issue #478 · sherlock-audit/2024-11-autonomint-judging\n\n## Description\n\non Dec 30, 2024\n\nBoxy Cider Carp\n\nHigh\n\n### Summary",
+            "published": "2024-12-30T17:01:05.000Z",
             "score": 0
           },
           {
-            "title": "OperaCode/ARES_Protocol_TeasuryVault",
-            "url": "https://github.com/OperaCode/ARES_Protocol_TeasuryVault",
-            "snippet": "# OperaCode/ARES_Protocol_TeasuryVault\n\nModular treasury governance system featuring timelocked execution, proposal management, and security-focused smart contract design.\n\n- Stars: 0\n- Forks: 0\n- Wat",
-            "published": null,
+            "title": "TRSRY: front-runnable `setApprovalFor` · Issue #410 · code-423n4/2022-08-olympus-findings · GitHub",
+            "url": "https://github.com/code-423n4/2022-08-olympus-findings/issues/410",
+            "snippet": "TRSRY: front-runnable `setApprovalFor` · Issue #410 · code-423n4/2022-08-olympus-findings · GitHub\n\n #410\n\n## Description\n\non Sep 1, 2022\n\n# Lines of code\n\nhttps://github.com/code-423n4/2022-08-olympu",
+            "published": "2022-09-01T18:28:11.000Z",
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-30T09:33:07.014Z"
+        "enriched_at": "2026-12-08T11:42:17.047Z"
       },
-      "timestamp": "2026-11-30T09:33:08.317Z"
+      "timestamp": "2026-12-08T11:42:18.224Z"
     },
     "notion": {
       "intel": {
@@ -5981,9 +5981,9 @@
             "score": 0
           },
           {
-            "title": "Yuga Labs | Hacktivity | HackerOne",
-            "url": "https://hackerone.com/yuga_labs/hacktivity",
-            "snippet": "Yuga Labs | Hacktivity | HackerOne\n\nYuga Labs\n\nBug reported by\n\nmaru1001\n\nwas resolved\n\n25 days ago\n\nYuga Labs\n\nmiauuu\n\nwas awarded a bounty\n\nabout 1 month ago\n\nYuga Labs\n\nYuga Labs\n\n$100\n\nyan_solo\n\na",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/yuga_labs/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on September 11, 2025)\n\n1-6 of 6\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- |",
             "published": null,
             "score": 0
           }
@@ -5991,40 +5991,47 @@
         "twitter": [],
         "github": [
           {
+            "title": "team/md/NFTMirror-security-review_2024-12-30.md",
+            "url": "https://github.com/pashov/audits/blob/master/team/md/NFTMirror-security-review_2024-12-30.md",
+            "snippet": "# team/md/NFTMirror-security-review_2024-12-30.md\n\n- Branch: master\n- Repository: pashov/audits\n\n---\n\n# About\n\nPashov Audit Group consists of multiple teams of some of the best smart contract security",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "YugaLabs/2025-01-17_YugaLabs_NFT_Shadows.pdf",
+            "url": "https://github.com/GuardianAudits/Audits/blob/main/YugaLabs/2025-01-17_YugaLabs_NFT_Shadows.pdf",
+            "snippet": "# YugaLabs/2025-01-17_YugaLabs_NFT_Shadows.pdf\n\n- Branch: main\n- Repository: GuardianAudits/Audits\n\nBinary file (application/octet-stream, 1069919 bytes)",
+            "published": null,
+            "score": 0
+          },
+          {
             "title": "2026/2026-06-07_FlooringProtocol_BT404GhostOwnershipUnderflow_ETH.md",
             "url": "https://github.com/kismp123/DeFi-Security-Incident/blob/main/2026/2026-06-07_FlooringProtocol_BT404GhostOwnershipUnderflow_ETH.md",
             "snippet": "# 2026/2026-06-07_FlooringProtocol_BT404GhostOwnershipUnderflow_ETH.md\n\n- Branch: main\n- Repository: kismp123/DeFi-Security-Incident\n\n---\n\n# Flooring Protocol — BT404 Ghost-Ownership Underflow Exploit",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "Overview · yuga-labs/ape-portal-public · GitHub",
-            "url": "https://github.com/yuga-labs/ape-portal-public/security",
-            "snippet": "Overview · yuga-labs/ape-portal-public · GitHub\n\n# Security Policy\n\nWe take the security of our repository seriously and appreciate your efforts in responsibly disclosing vulnerabilities. We aim to ad",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "yuga-labs/proofxyz-raffles",
-            "url": "https://github.com/proofxyz/raffles",
-            "snippet": "# yuga-labs/proofxyz-raffles\n\n- Stars: 6\n- Forks: 1\n- Watchers: 6\n- Open issues: 2\n- Default branch: main\n- Created: 2022-08-30T10:40:29Z\n\n## Languages\n\n- Go\n- JavaScript\n- Shell\n\n## Top Contributors\n",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-30T09:33:05.690Z"
+        "enriched_at": "2026-12-08T11:42:15.883Z"
       },
-      "timestamp": "2026-11-30T09:33:07.013Z"
+      "timestamp": "2026-12-08T11:42:17.047Z"
     },
     "abercrombie_fitch_bbp": {
       "intel": {
         "writeups": [
           {
             "title": "Abercrombie & Fitch Bug Bounty | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/abercrombie_fitch_bbp",
+            "url": "https://hackerone.com/abercrombie_fitch_bbp?type=team",
             "snippet": "Abercrombie & Fitch Bug Bounty | Bounty Policy | HackerOne\n\n## Program highlights\n\nClosed Scope\n\nOnly accepts reports based on the listed scope.\n\nPlatform Standards\n\nFully compliant with Platform Stan",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "HackerOne",
+            "url": "https://hackerone.com/abercrombie_fitch_bbp",
+            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n‌‌‌\n\n‌‌‌‌‌\n\n‌‌\n\n‌‌\n\n‌‌‌‌‌\n\n‌‌‌\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.s",
             "published": null,
             "score": 0
           },
@@ -6032,13 +6039,6 @@
             "title": "Vulnerability Disclosure - Abercrombie",
             "url": "https://corporate.abercrombie.com/vulnerability-disclosure/",
             "snippet": "Vulnerability Disclosure - Abercrombie\n\n# Vulnerability Disclosure\n\nAbercrombie & Fitch Management Co. looks forward to working with the security community to find vulnerabilities to keep our business",
-            "published": "2023-03-15T12:43:54.000Z",
-            "score": 0
-          },
-          {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/abercrombie_fitch_bbp/bounty_table_versions",
-            "snippet": "HackerOne\n\n## Rewards\n\n| Low | Medium | High | Critical |\n| --- | --- | --- | --- |\n| - $250 | - $750 | - $2,500 | - $4,000 |\n\nCode• 278 Bytes\n\nIndex: abercrombie_fitch_bbp.bounty_table.description ==",
             "published": null,
             "score": 0
           }
@@ -6046,32 +6046,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "Bugatsec/bug-bounties",
-            "url": "https://github.com/Bugatsec/bug-bounties",
-            "snippet": "# Bugatsec/bug-bounties\n\n⚔️ Community maintained directory, MCP and API of 3,000+ active bug bounty programs and VDPs\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: MIT License\n- Hom",
+            "title": "README.md",
+            "url": "https://github.com/api-evangelist/abercrombie-and-fitch/blob/main/README.md",
+            "snippet": "# README.md\n\n- Branch: main\n- Repository: api-evangelist/abercrombie-and-fitch\n\n---\n\n# Abercrombie and Fitch\n\n \n> ### About this repository\n>\n> **This is not our API.** This repository is an independe",
             "published": null,
             "score": 0
           },
           {
-            "title": "javokhir-sec/CVE-PoC-Hub",
-            "url": "https://github.com/javokhir-sec/CVE-PoC-Hub",
-            "snippet": "# javokhir-sec/CVE-PoC-Hub\n\n🛡️ CVE Proof-of-Concept Hub — 4 PUBLISHED CVEs · 5 under review (VulnCheck) · SuiteCRM batch withdrawn\n\n- Stars: 2\n- Forks: 1\n- Watchers: 2\n- Open issues: 0\n- Default bran",
+            "title": "GitHub - trickest/inventory at ddc2b4747d8735ada509d911428770ec086818fe · GitHub",
+            "url": "https://github.com/trickest/inventory/tree/ddc2b4747d8735ada509d911428770ec086818fe",
+            "snippet": "GitHub - trickest/inventory at ddc2b4747d8735ada509d911428770ec086818fe · GitHub\n\n## Folders and files\n\n| Name | Name | Last commit message | Last commit date |\n| --- | --- | --- | --- |\n| 1Shoppingca",
             "published": null,
             "score": 0
           },
           {
-            "title": "daffainfo/AllAboutBugBounty",
-            "url": "https://github.com/daffainfo/AllAboutBugBounty",
-            "snippet": "# daffainfo/AllAboutBugBounty\n\nAll about bug bounty (bypasses, payloads, and etc)\n\n- Stars: 6967\n- Forks: 1276\n- Watchers: 6967\n- Open issues: 3\n- Default branch: master\n- Created: 2020-09-02T15:15:54",
+            "title": "platform-programs.yml",
+            "url": "https://github.com/Lissy93/bug-bounties/blob/main/platform-programs.yml",
+            "snippet": "# platform-programs.yml\n\n- Branch: main\n- Repository: lissy93/bug-bounties\n\n---\n\n# List of valid reward types (feel free to add moe)\nreward1: '&bounty Bounty'\nreward2: '&swag Swag'\nreward3: '&recognit",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-13T07:40:07.009Z"
+        "enriched_at": "2026-12-08T11:42:14.662Z"
       },
-      "timestamp": "2026-11-13T07:40:08.521Z"
+      "timestamp": "2026-12-08T11:42:15.883Z"
     },
     "wolt": {
       "intel": {
@@ -6352,49 +6352,49 @@
             "score": 0
           },
           {
+            "title": "VerCellBreak: How we escaped Vercel's hardened sandbox",
+            "url": "https://www.air.security/blog-posts/vercel-break",
+            "snippet": "VerCellBreak: How we escaped Vercel's hardened sandbox\n\n# VerCellBreak: How we escaped Vercel's hardened sandbox\n\nBack in July, OpenAI's agents escaped their sandbox and breached Hugging Face. We went",
+            "published": "2026-10-12T00:00:00.000Z",
+            "score": 0
+          },
+          {
             "title": "Postmortem on Next.js Middleware bypass",
             "url": "https://vercel.com/blog/postmortem-on-next-js-middleware-bypass",
             "snippet": "# Postmortem on Next.js Middleware bypass\n\nPublished: March 25, 2025 | Authors: Ty Sbano | Category: Security\n\n---\n\nLast week, we published CVE-2025-29927 and patched a critical severity vulnerability",
             "published": null,
-            "score": 0
-          },
-          {
-            "title": "Race condition to Cache Poisoning  · Advisory · vercel/next.js · GitHub",
-            "url": "https://github.com/vercel/next.js/security/advisories/GHSA-qpjv-v59x-3qc4",
-            "snippet": "Race condition to Cache Poisoning · Advisory · vercel/next.js · GitHub\n\n# Race condition to Cache Poisoning \n\n Low \n\naaronbrown-vercel published GHSA-qpjv-v59x-3qc4\n\nMay 14, 2025\n\n## Affected versions",
-            "published": "2025-05-14T00:00:00.000Z",
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
           {
-            "title": "poc/README.md",
-            "url": "https://github.com/dwisiswant0/next-16.2.4-pocs/blob/base/poc/README.md",
-            "snippet": "# poc/README.md\n\n- Branch: base\n- Repository: dwisiswant0/next-16.2.4-pocs\n\n---\n\n# Next.js v16.2.4 → v16.2.5 — Reverse-Engineered PoC Collection\n\n| | |\n|---|---|\n| **Author** | dwi.siswanto@projectdis",
+            "title": "Rat5ak/Vercel-AI-SDK-SSRF-validateDownloadUrl-DNS-Bypass",
+            "url": "https://github.com/Rat5ak/Vercel-AI-SDK-SSRF-validateDownloadUrl-DNS-Bypass",
+            "snippet": "# Rat5ak/Vercel-AI-SDK-SSRF-validateDownloadUrl-DNS-Bypass\n\nFull-Read SSRF in Vercel AI SDK. validateDownloadUrl() only checks hostname strings, never resolves DNS. Any domain pointing to a private IP",
             "published": null,
             "score": 0
           },
           {
-            "title": "LeonMotaung/nextjs-horror",
-            "url": "https://github.com/LeonMotaung/nextjs-horror",
-            "snippet": "# LeonMotaung/nextjs-horror\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2025-12-06T22:53:12Z\n\n## Languages\n\n- Python\n- TeX\n\n## Top Contributors\n\n- LeonMotau",
+            "title": "3bkader-gpt/vercel-skills-poc",
+            "url": "https://github.com/3bkader-gpt/vercel-skills-poc",
+            "snippet": "# 3bkader-gpt/vercel-skills-poc\n\nSecurity Advisory & Proof of Concept: Remote Code Execution (RCE) via Unsafe Skill Frontmatter Evaluation in Agentic AI Frameworks.\n\n- Stars: 0\n- Forks: 0\n- Watchers: ",
             "published": null,
             "score": 0
           },
           {
-            "title": "Jull3Hax0r/next.js-exploit",
-            "url": "https://github.com/Jull3Hax0r/next.js-exploit",
-            "snippet": "# Jull3Hax0r/next.js-exploit\n\nHoe to exploit next.js with CVE-2025–29927\n\n- Stars: 2\n- Forks: 0\n- Watchers: 2\n- Open issues: 0\n- Default branch: main\n- Created: 2025-03-25T10:49:52Z\n\n## Topics\n\n- ctf\n",
+            "title": "vercel/README.md",
+            "url": "https://github.com/trybastion/pocs/blob/main/vercel/README.md",
+            "snippet": "# vercel/README.md\n\n- Branch: main\n- Repository: trybastion/pocs\n\n---\n\n# SomeSandbox: Vercel Sandbox egress OIDC tokens prove \"a Vercel sandbox\" instead of the receiver's tenant\n\nFound by Bastion\n\n## ",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-11-30T09:32:58.033Z"
+        "enriched_at": "2026-12-08T11:42:07.469Z"
       },
-      "timestamp": "2026-11-30T09:32:59.337Z"
+      "timestamp": "2026-12-08T11:42:08.652Z"
     },
     "live_nation": {
       "intel": {
@@ -6782,5 +6782,5 @@
       "timestamp": "2026-12-04T01:48:50.453Z"
     }
   },
-  "lastRun": "2026-12-07T09:32:52.481Z"
+  "lastRun": "2026-12-08T11:42:18.224Z"
 }
