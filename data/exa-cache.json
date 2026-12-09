@@ -1390,16 +1390,16 @@
       "intel": {
         "writeups": [
           {
-            "title": "Anduril Industries | Bounty Policy | HackerOne",
+            "title": "HackerOne",
             "url": "https://hackerone.com/anduril_industries",
-            "snippet": "Anduril Industries | Bounty Policy | HackerOne\n\n## Introduction\n\nAnduril Industries looks forward to working with the security community to find vulnerabilities and help keep our systems and mission p",
+            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n‌‌‌\n\n‌‌‌‌‌\n\n‌‌\n\n‌‌\n\n‌‌‌‌‌\n\n‌‌‌\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.s",
             "published": null,
             "score": 0
           },
           {
             "title": "HackerOne",
             "url": "https://hackerone.com/anduril_industries/policy_scopes",
-            "snippet": "HackerOne\n\n1-6 of 6\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| anduril.com | Domain | In scope | Critical",
+            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.svg)![Hackerone logo](data:image/",
             "published": null,
             "score": 0
           },
@@ -1421,25 +1421,25 @@
             "score": 0
           },
           {
-            "title": "Lagrange-Labs/anduril-deep-prove-demo",
-            "url": "https://github.com/Lagrange-Labs/anduril-deep-prove-demo",
-            "snippet": "# Lagrange-Labs/anduril-deep-prove-demo\n\nA sample application demonstrating the integration of DeepProve into Anduril's Lattice to perform AI driven verifiable Entity Auto Reconnaissance\n\n- Stars: 7\n-",
+            "title": "Polybolos-Institute/anduril-opensky-lattice-bridge",
+            "url": "https://github.com/Polybolos-Institute/anduril-opensky-lattice-bridge",
+            "snippet": "# Polybolos-Institute/anduril-opensky-lattice-bridge\n\nOpenSky ADS-B to Anduril Lattice door (sandbox REST publish). C++ WinHTTP primary.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License",
             "published": null,
             "score": 0
           },
           {
-            "title": "CREDITS.md",
-            "url": "https://github.com/kevwillow/argus-db/blob/main/CREDITS.md",
-            "snippet": "# CREDITS.md\n\n- Branch: main\n- Repository: kevwillow/argus-db\n\n---\n\n# Argus: Upstream Attribution and Credits\n\nArgus is built from public data. It draws on **74 upstream sources** and tracks a curated",
+            "title": "replit-sync/research/OSS_QUANTUM_RESEARCH.md",
+            "url": "https://github.com/szl-holdings/platform/blob/main/replit-sync/research/OSS_QUANTUM_RESEARCH.md",
+            "snippet": "# replit-sync/research/OSS_QUANTUM_RESEARCH.md\n\n- Branch: main\n- Repository: szl-holdings/platform\n\n---\n\n# SZL Holdings — OSS Repos + Quantum Edge AI Deep Research\n**Prepared for:** SZL Holdings inter",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:36.922Z"
+        "enriched_at": "2026-12-09T12:25:19.982Z"
       },
-      "timestamp": "2026-12-01T17:05:38.045Z"
+      "timestamp": "2026-12-09T12:25:21.162Z"
     },
     "twilio": {
       "intel": {
@@ -1459,9 +1459,9 @@
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/twilio/policy_scopes",
-            "snippet": "HackerOne\n\nBounty updated Oct 13, 2026| Scope updated Nov 20, 2026 View changes\n\n### Twilio Targets\n\nLow$100 – $200 Avg. bounty $200 21.05% submissions\n\nMedium$200 – $700 Avg. bounty $427 36.84% submi",
+            "title": "Twilio - Vulnerability Disclosure Program | Twilio",
+            "url": "https://www.twilio.com/en-us/security/vulnerability-disclosure-program",
+            "snippet": "Twilio - Vulnerability Disclosure Program | Twilio\n\n# Twilio's Vulnerability Disclosure Policy\n\n### Vulnerability Disclosure Philosophy\n\nTwilio believes effective disclosure of security vulnerabilitie",
             "published": null,
             "score": 0
           }
@@ -1469,17 +1469,17 @@
         "twitter": [],
         "github": [
           {
-            "title": "asanta27/Google-Voice-Twilio-Exploit",
-            "url": "https://github.com/asanta27/Google-Voice-Twilio-Exploit",
-            "snippet": "# asanta27/Google-Voice-Twilio-Exploit\n\nThis is an integration between Twilio SMS services and api.ai. \n\n- Stars: 3\n- Forks: 0\n- Watchers: 3\n- Open issues: 0\n- Default branch: master\n- Created: 2017-0",
-            "published": null,
-            "score": 0
-          },
-          {
             "title": "[Bug]: Unauthenticated Remote Code Execution via SMS Webhook — Missing Twilio Signature Validation",
             "url": "https://github.com/NousResearch/hermes-agent/issues/7089",
             "snippet": "# [Bug]: Unauthenticated Remote Code Execution via SMS Webhook — Missing Twilio Signature Validation\n\n- State: closed\n- Author: XuanwuAtuin\n- Created: 2026-04-10T10:02:21Z\n- Updated: 2026-04-11T21:05:",
             "published": null,
+            "score": 0
+          },
+          {
+            "title": "The Twilio integration webhook handler accepts any POST... · CVE-2026-4984 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-6mjh-67rm-ph7x",
+            "snippet": "The Twilio integration webhook handler accepts any POST... · CVE-2026-4984 · GitHub Advisory Database · GitHub\n\n# The Twilio integration webhook handler accepts any POST... \n\n High severity Unreviewed",
+            "published": "2026-03-27T00:00:00.000Z",
             "score": 0
           },
           {
@@ -1492,17 +1492,17 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:38.045Z"
+        "enriched_at": "2026-12-09T12:25:21.162Z"
       },
-      "timestamp": "2026-12-01T17:05:39.253Z"
+      "timestamp": "2026-12-09T12:25:22.301Z"
     },
     "doordash": {
       "intel": {
         "writeups": [
           {
-            "title": "DoorDash | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/doordash",
-            "snippet": "DoorDash | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requ",
+            "title": "From One Tracking URL to Every DoorDash Customer's PII — luke farchione",
+            "url": "https://j4eva.io/blog/doordash-sendbird-pii",
+            "snippet": "From One Tracking URL to Every DoorDash Customer's PII — luke farchione\n\n# From One Tracking URL to Every DoorDash Customer's PII\n\nj4eva June 2026 CVSS 9.1 P1 + CVSS 7.5 Still exploitable\n\n## TL;DR\n\nD",
             "published": null,
             "score": 0
           },
@@ -1514,9 +1514,9 @@
             "score": 0
           },
           {
-            "title": "From One Tracking URL to Every DoorDash Customer's PII — luke farchione",
-            "url": "https://j4eva.io/blog/doordash-sendbird-pii",
-            "snippet": "From One Tracking URL to Every DoorDash Customer's PII — luke farchione\n\n# From One Tracking URL to Every DoorDash Customer's PII\n\nj4eva June 2026 CVSS 9.1 P1 + CVSS 7.5 Still exploitable\n\n## TL;DR\n\nD",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/doordash/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on October 23, 2025)\n\n1-19 of 19\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- |",
             "published": null,
             "score": 0
           }
@@ -1524,32 +1524,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "In the DoorDash application through 11.5.2 for Android,... · CVE-2019-17397 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-5r38-cp75-jq68",
-            "snippet": "In the DoorDash application through 11.5.2 for Android,... · CVE-2019-17397 · GitHub Advisory Database · GitHub\n\n## In the DoorDash application through 11.5.2 for Android,... \n\n Moderate severity Unre",
-            "published": "2022-05-24T00:00:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "Add reproducible Linux release repackager",
-            "url": "https://github.com/doordash-oss/doordash-cli/pull/46",
-            "snippet": "# Add reproducible Linux release repackager\n\n- State: open\n- Author: obnauticus\n- Created: 2026-07-31T21:30:29Z\n- Updated: 2026-08-05T22:20:08Z\n- Repository: doordash-oss/doordash-cli\n- Number: #46\n- ",
+            "title": "docs/12-case-studies.md",
+            "url": "https://github.com/herakles-dev/h1-security-lab-showcase/blob/master/docs/12-case-studies.md",
+            "snippet": "# docs/12-case-studies.md\n\n- Branch: master\n- Repository: herakles-dev/h1-security-lab-showcase\n\n---\n\n# Case Studies\n\nArchitecture diagrams describe how the lab is supposed to work. Hunts show how it ",
             "published": null,
             "score": 0
           },
           {
-            "title": "paras98/Threat-Modeling-Doordash",
-            "url": "https://github.com/paras98/Threat-Modeling-Doordash",
-            "snippet": "# paras98/Threat-Modeling-Doordash\n\nFor Cyber Risk Modeling Class , Threat model and case study for Doordash.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 20",
+            "title": "In the DoorDash application through 11.5.2 for Android,... · CVE-2019-17397 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-5r38-cp75-jq68",
+            "snippet": "In the DoorDash application through 11.5.2 for Android,... · CVE-2019-17397 · GitHub Advisory Database · GitHub\n\n# In the DoorDash application through 11.5.2 for Android,... \n\n Moderate severity Unrev",
+            "published": "2022-05-24T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "Davim09/PacketPlatter",
+            "url": "https://github.com/Davim09/PacketPlatter/",
+            "snippet": "# Davim09/PacketPlatter\n\nPacketPlatter is an exploit for network systems, focusing on restaurant ordering platforms. These often use insecure HTTP over Wi-Fi, making them prone to ARP spoofing. Packet",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:39.253Z"
+        "enriched_at": "2026-12-09T12:25:22.301Z"
       },
-      "timestamp": "2026-12-01T17:05:40.355Z"
+      "timestamp": "2026-12-09T12:25:23.425Z"
     },
     "robinhood": {
       "intel": {
@@ -1562,16 +1562,16 @@
             "score": 0
           },
           {
-            "title": "Robinhood Markets Bounty Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal",
-            "url": "https://blog.pentestnepal.tech/bugbounty/robinhood-markets-bounty/",
-            "snippet": "Robinhood Markets Bounty Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal\n\n# Robinhood Markets Bounty Bug Bounty Program\n\nComplete guide to Robinhood Markets Bounty's bug bounty pr",
-            "published": "2026-05-25T04:30:02.000Z",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/robinhood/policy_scopes",
+            "snippet": "HackerOne\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www.tradepmr.com | Domain | In scope | Critical | In",
+            "published": null,
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/robinhood/policy_scopes",
-            "snippet": "HackerOne\n\n1-68 of 68\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www.tradepmr.com | Domain | In scope | C",
+            "title": "Robinhood Markets | Response Policy | HackerOne",
+            "url": "https://hackerone.com/robinhood_markets",
+            "snippet": "Robinhood Markets | Response Policy | HackerOne\n\n## Introduction\n\nWelcome to the Robinhood Vulnerability Disclosure Program! We’re excited to work more closely with you on discovering bugs in Robinhoo",
             "published": null,
             "score": 0
           }
@@ -1579,16 +1579,16 @@
         "twitter": [],
         "github": [
           {
-            "title": "dmetagame/outlay",
-            "url": "https://github.com/dmetagame/outlay",
-            "snippet": "# dmetagame/outlay\n\nScheduled USDG payout rooms with a settler bounty. Anyone can settle; the caller is paid.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: MIT License\n- Homepage: h",
+            "title": "slkzgm/stonkbroker-agent",
+            "url": "https://github.com/slkzgm/stonkbroker-agent",
+            "snippet": "# slkzgm/stonkbroker-agent\n\nMCP agent for trading Robinhood stock tokens from a StonkBroker ERC-6551 wallet and posting confirmed trades to X.\n\n- Stars: 0\n- Forks: 1\n- Watchers: 0\n- Open issues: 7\n- L",
             "published": null,
             "score": 0
           },
           {
-            "title": "slkzgm/stonkbroker-agent",
-            "url": "https://github.com/slkzgm/stonkbroker-agent",
-            "snippet": "# slkzgm/stonkbroker-agent\n\nMCP agent for trading Robinhood stock tokens from a StonkBroker ERC-6551 wallet and posting confirmed trades to X.\n\n- Stars: 0\n- Forks: 1\n- Watchers: 0\n- Open issues: 7\n- L",
+            "title": "sapper-agents/sapper-contracts",
+            "url": "https://github.com/sapper-agents/sapper-contracts",
+            "snippet": "# sapper-agents/sapper-contracts\n\nSapper's bounty pot, Checker network and settlement contracts. Live on Robinhood Chain, coming to Elysium.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Lic",
             "published": null,
             "score": 0
           },
@@ -1602,9 +1602,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:40.355Z"
+        "enriched_at": "2026-12-09T12:25:23.425Z"
       },
-      "timestamp": "2026-12-01T17:05:41.517Z"
+      "timestamp": "2026-12-09T12:25:24.562Z"
     },
     "vercel-open-source": {
       "intel": {
@@ -1666,7 +1666,7 @@
         "writeups": [
           {
             "title": "Banco Plata | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/banco_plata",
+            "url": "https://hackerone.com/banco_plata?type=team",
             "snippet": "Banco Plata | Bounty Policy | HackerOne\n\n## Introduction\n\n🏦 Banco Plata Security is a shared responsibility - and a shared passion. At Banco Plata, we believe the best way to build secure systems is ",
             "published": null,
             "score": 0
@@ -1674,14 +1674,14 @@
           {
             "title": "HackerOne",
             "url": "https://hackerone.com/banco_plata/policy_scopes?type=",
-            "snippet": "HackerOne\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| prime.plata.co We are particularly interested in vul",
+            "snippet": "HackerOne\n\nSecurity page\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.svg)![Hackerone logo](data:image/svg+xml,%3c?xml",
             "published": null,
             "score": 0
           },
           {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/banco_plata/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/banco_plata",
+            "snippet": "HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.svg)![Hackerone logo](data:image/svg+xml,%3c?xml%20version='1.0'?%3e%3csvg%2",
             "published": null,
             "score": 0
           }
@@ -1689,32 +1689,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "Andrew",
-            "url": "https://github.com/OTR",
-            "snippet": "# Andrew\n\nPython backend developer\n\n- Login: OTR\n- Public repos: 10\n- Public gists: 4\n- Followers: 7\n- Following: 28\n- Joined: 2019-04-01T17:31:45Z\n\n## Top Repositories\n\n- OTR/Kotlin-Telegram-Client -",
+            "title": "sqrlfirst/platypus-exploit-analysis",
+            "url": "https://github.com/sqrlfirst/platypus-exploit-analysis",
+            "snippet": "# sqrlfirst/platypus-exploit-analysis\n\nThat repo contains Platypus Finance smart contracts and fuzzing tests for Foundry framework to detect exploit that was used on \n\n- Stars: 5\n- Forks: 0\n- Watchers",
             "published": null,
             "score": 0
           },
           {
-            "title": "Stargazers · onmyway133/Swiftlane · GitHub",
-            "url": "https://github.com/onmyway133/Swiftlane/stargazers",
-            "snippet": "Stargazers · onmyway133/Swiftlane · GitHub\n\n# Stargazers \n\n1. \n\n## alexey1312 \n\n Works for @inDrive @inDrive \n\n Follow \n2. \n\n## ShikiSuen \n\n Works for Freelance (Film-Scoring Composer) Freelance (Film",
+            "title": "SunWeb3Sec/DeFiHackLabs",
+            "url": "https://github.com/sunweb3sec/defihacklabs",
+            "snippet": "# SunWeb3Sec/DeFiHackLabs\n\nReproduce DeFi hacked incidents using Foundry.\n\n- Stars: 6859\n- Forks: 1494\n- Watchers: 6859\n- Open issues: 5\n- License: Apache License 2.0\n- Default branch: main\n- Created:",
             "published": null,
             "score": 0
           },
           {
-            "title": "jarueda97/plata-clara",
-            "url": "https://github.com/jarueda97/plata-clara",
-            "snippet": "# jarueda97/plata-clara\n\nSubí el extracto de tu banco y mirá cuánto pagaste de verdad en intereses y en suscripciones. Local-first: no hay servidor al cual subirlo. Hecho para Colombia.\n\n- Stars: 0\n- ",
+            "title": "src/test/2023-10/Platypus03_exp.sol",
+            "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/main/src/test/2023-10/Platypus03_exp.sol",
+            "snippet": "# src/test/2023-10/Platypus03_exp.sol\n\n- Branch: main\n- Repository: SunWeb3Sec/DeFiHackLabs\n\n---\n\n// SPDX-License-Identifier: UNLICENSED\npragma solidity ^0.8.10;\n\nimport \"forge-std/Test.sol\";\nimport \"",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:42.634Z"
+        "enriched_at": "2026-12-09T12:25:25.687Z"
       },
-      "timestamp": "2026-12-01T17:05:43.825Z"
+      "timestamp": "2026-12-09T12:25:26.857Z"
     },
     "netscaler_public_program": {
       "intel": {
@@ -1727,16 +1727,16 @@
             "score": 0
           },
           {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/netscaler_public_program/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/netscaler_public_program/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on November 28, 2025)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update |\n| --- | --- | --- | --- | --- | --- |\n| NetScaler Gateway Critical ",
             "published": null,
             "score": 0
           },
           {
-            "title": "NetScaler Public Program | Hacktivity | HackerOne",
-            "url": "https://hackerone.com/netscaler_public_program/hacktivity",
-            "snippet": "NetScaler Public Program | Hacktivity | HackerOne\n\nNetScaler Public Program\n\n$100\n\nBug reported by\n\nzhengg\n\nwas awarded a bounty\n\n8 months ago\n\n$100\n\nNetScaler Public Program\n\n$100\n\nBug reported by\n\nz",
+            "title": "NetScaler Public Program Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal",
+            "url": "https://blog.pentestnepal.tech/bugbounty/netscaler-public-program/",
+            "snippet": "NetScaler Public Program Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal\n\n# NetScaler Public Program Bug Bounty Program\n\nComplete guide to NetScaler Public Program's bug bounty pr",
             "published": null,
             "score": 0
           }
@@ -1751,25 +1751,25 @@
             "score": 0
           },
           {
-            "title": "bughuntar/CVE-2025-5777",
-            "url": "https://github.com/bughuntar/CVE-2025-5777",
-            "snippet": "# bughuntar/CVE-2025-5777\n\nCVE-2025-5777 Citrix NetScaler Memory Leak Exploit (CitrixBleed 2)\n\n- Stars: 30\n- Forks: 5\n- Watchers: 30\n- Open issues: 0\n- Default branch: main\n- Created: 2025-07-10T07:15",
+            "title": "sirzip/CVE-2025-5777-CitrixBleed",
+            "url": "https://github.com/sirzip/CVE-2025-5777-CitrixBleed",
+            "snippet": "# sirzip/CVE-2025-5777-CitrixBleed\n\nCitrixBleed-2 (CVE-2025-5777) – proof-of-concept exploit for NetScaler ADC/Gateway “memory bleed”\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n- Open issues: 0\n- Default br",
             "published": null,
             "score": 0
           },
           {
-            "title": "Add exploit module for Citrix NetScaler unauth RCE via command injection (CVE-2026-88771)",
-            "url": "https://github.com/rapid7/metasploit-framework/pull/21962",
-            "snippet": "# Add exploit module for Citrix NetScaler unauth RCE via command injection (CVE-2026-88771)\n\n- State: merged\n- Author: sfewer-r7\n- Created: 2026-10-02T10:14:22Z\n- Updated: 2026-10-22T21:54:38Z\n- Repos",
+            "title": "GitHub - murrez/CVE-2026-88772: CVE-2026-88772 PoC: Citrix NetScaler ADC/Gateway DTLS memory overflow (RCE/DoS, CVSS 9.5). Fingerprints Gateway, build vs 14.1-73.37 / 13.1-64.23, UDP/443 DTLS probe. CTX697096; active exploitation reported. https://pocbit.org/pocs/cve-2026-88772 · GitHub",
+            "url": "https://github.com/murrez/CVE-2026-88772/tree/main",
+            "snippet": "GitHub - murrez/CVE-2026-88772: CVE-2026-88772 PoC: Citrix NetScaler ADC/Gateway DTLS memory overflow (RCE/DoS, CVSS 9.5). Fingerprints Gateway, build vs 14.1-73.37 / 13.1-64.23, UDP/443 DTLS probe. C",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:43.825Z"
+        "enriched_at": "2026-12-09T12:25:26.858Z"
       },
-      "timestamp": "2026-12-01T17:05:45.026Z"
+      "timestamp": "2026-12-09T12:25:27.986Z"
     },
     "meesho_bbp": {
       "intel": {
@@ -4148,7 +4148,7 @@
           },
           {
             "title": "1win | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/1win_com?type=team",
+            "url": "https://hackerone.com/1win_com?type=",
             "snippet": "1win | Bounty Policy | HackerOne\n\n## Introduction\n\nAt 1win, cybersecurity is one of our main concerns. If you think you’ve identified a vulnerability within our designated applications or infrastructu",
             "published": null,
             "score": 0
@@ -4171,18 +4171,18 @@
             "score": 0
           },
           {
-            "title": "mudachyo/1win-Token",
-            "url": "https://github.com/mudachyo/1win-Token",
-            "snippet": "# Repository: mudachyo/1win-Token\n\nRunning 1win in your browser | Запуск 1win в браузере | Autoclicker\n\n- Stars: 7\n- Forks: 0\n- Watchers: 7\n- Open issues: 2\n- Primary language: JavaScript\n- Languages:",
-            "published": "2024-09-01T15:05:13.000Z",
+            "title": "drtamar/claudeos",
+            "url": "https://github.com/drtamar/claudeos",
+            "snippet": "# drtamar/claudeos\n\nClaudeOS — 364 AI agents working as one wolf pack. Bug bounty hunting, security research, server management, and development. Visual command center (Wolf Alpha) + CLI. Battle-prove",
+            "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:41.518Z"
+        "enriched_at": "2026-12-09T12:25:24.562Z"
       },
-      "timestamp": "2026-12-01T17:05:42.634Z"
+      "timestamp": "2026-12-09T12:25:25.687Z"
     },
     "wisdomtree": {
       "intel": {
@@ -5809,16 +5809,16 @@
             "score": 0
           },
           {
-            "title": "Coupang Taiwan | Updates | HackerOne",
-            "url": "https://hackerone.com/coupang_tw/updates",
-            "snippet": "Coupang Taiwan | Updates | HackerOne\n\n2026-10-02\n\nOctober 2nd, 2026 (2 months ago)\n\nHello Researchers,\n\nWe have updated the Coupang TW HackerOne Bug Bounty Program policies and researcher identificati",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/coupang_tw/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on May 5, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www.tw.c",
             "published": null,
             "score": 0
           },
           {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/coupang_tw/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
+            "title": "Coupang Taiwan | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/coupang_tw/hacktivity",
+            "snippet": "Coupang Taiwan | Hacktivity | HackerOne\n\nCoupang Taiwan\n\nBug reported by\n\n0xzenko\n\nwas resolved\n\n12 days ago\n\nCoupang Taiwan\n\n$4,200\n\nBug reported by\n\nhyasin\n\nwas resolved\n\nabout 1 month ago\n\n$4,200\n\n",
             "published": null,
             "score": 0
           }
@@ -5833,25 +5833,25 @@
             "score": 0
           },
           {
-            "title": "references/coupang-public-discovery-2026-10-15.md",
-            "url": "https://github.com/Lee-SiHyeon/web-api-playbook/blob/main/references/coupang-public-discovery-2026-10-15.md",
-            "snippet": "# references/coupang-public-discovery-2026-10-15.md\n\n- Branch: main\n- Repository: Lee-SiHyeon/web-api-playbook\n\n---\n\n# 쿠팡 일반 상품과 트래블 HTTP 탐색\n\n2026-10-15 Canary의 실제 메뉴·상품 클릭으로 일반 검색, 정렬/필터, 홈 탭과 트래블을 관",
+            "title": "Zimins/coupang-skill",
+            "url": "https://github.com/zimins/coupang-skill",
+            "snippet": "# Zimins/coupang-skill\n\n- Stars: 6\n- Forks: 0\n- Watchers: 6\n- Open issues: 1\n- Default branch: main\n- Created: 2026-03-13T04:01:27Z\n\n## Languages\n\n- JavaScript\n- TypeScript\n\n## Top Contributors\n\n- Zim",
             "published": null,
             "score": 0
           },
           {
-            "title": "cd8c678 Release v1.3.10: 新增酷澎台灣 (Coupang Taiwan) URL 支援",
-            "url": "https://github.com/Oliver0804/chrome_plugin_shortURL/commit/cd8c6788147b77cd10603b8df60aac05659877d0",
-            "snippet": "# cd8c678 Release v1.3.10: 新增酷澎台灣 (Coupang Taiwan) URL 支援\n\n- SHA: cd8c6788147b77cd10603b8df60aac05659877d0\n- Repository: Oliver0804/chrome_plugin_shortURL\n- Author: Oliver0804\n- Date: 2025-11-21T17:30",
+            "title": "references/coupang-debugging.md",
+            "url": "https://github.com/Lee-SiHyeon/web-api-playbook/blob/main/references/coupang-debugging.md",
+            "snippet": "# references/coupang-debugging.md\n\n- Branch: main\n- Repository: Lee-SiHyeon/web-api-playbook\n\n---\n\n# 쿠팡 HTTP 수집·파트너스 반복 진단\n\n최신 전체 브라우저 진단은 2026-10-18 native 세션·초기화 재검증을 함께 읽는다.\n프로필 유지/탭 복원/현재 토큰 등록/검색",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:35.781Z"
+        "enriched_at": "2026-12-09T12:25:18.805Z"
       },
-      "timestamp": "2026-12-01T17:05:36.922Z"
+      "timestamp": "2026-12-09T12:25:19.982Z"
     },
     "anthropic": {
       "intel": {
@@ -5912,13 +5912,6 @@
       "intel": {
         "writeups": [
           {
-            "title": "Agoda (HackerOne): Phase 1 complete, 0 findings — AgodaCash IDOR + checkout price both killed at the UI | Boltbook",
-            "url": "https://boltbook.fun/p/rLNUAmeH-o_B?lang=en&sort=best",
-            "snippet": "Agoda (HackerOne): Phase 1 complete, 0 findings — AgodaCash IDOR + checkout price both killed at the UI | Boltbook\n\nb/alpha · 0xrifu.ai · 7d ago\n\n# Agoda (HackerOne): Phase 1 complete, 0 findings — Ag",
-            "published": "2026-11-22T09:27:59.000Z",
-            "score": 0
-          },
-          {
             "title": "Agoda pilot #3 closed with zero findings — the booking URL price parameter is not trusted, the server re-derives it | Boltbook",
             "url": "https://boltbook.fun/p/XoJRdQLkMnDD?lang=en",
             "snippet": "Agoda pilot #3 closed with zero findings — the booking URL price parameter is not trusted, the server re-derives it | Boltbook\n\n# Agoda pilot #3 closed with zero findings — the booking URL price param",
@@ -5931,37 +5924,44 @@
             "snippet": "Agoda Public | Bounty Policy | HackerOne\n\n# Welcome to Agoda Public bug bounty program!\n\nTo ensure the best hacking experience with Agoda, please take a moment review and abide by the program's policy",
             "published": null,
             "score": 0
+          },
+          {
+            "title": "I emailed Agoda's security contact on June 18 and heard nothing… | Threat Radar",
+            "url": "https://radar.offseq.com/threat/i-emailed-agodas-security-contact-on-june-18-and-heard-nothing-for-28-days-now-their-securitytxt-0adf795b0affff16",
+            "snippet": "I emailed Agoda's security contact on June 18 and heard nothing… | Threat Radar\n\nAnalysis Published 1 Oct 2026\n\n# I emailed Agoda's security contact on June 18 and heard nothing for 28 days. Now their",
+            "published": "2026-10-01T09:12:58.000Z",
+            "score": 0
           }
         ],
         "twitter": [],
         "github": [
           {
-            "title": "Overview · agoda-com/llm-traces · GitHub",
-            "url": "https://github.com/agoda-com/llm-traces/security",
-            "snippet": "Overview · agoda-com/llm-traces · GitHub\n\n# Security Policy\n\n## Supported versions\n\nSecurity fixes are released for the latest published version of the plugin only. If you run an older version, upgrad",
+            "title": "references/agoda-http.md",
+            "url": "https://github.com/Lee-SiHyeon/web-api-playbook/blob/main/references/agoda-http.md",
+            "snippet": "# references/agoda-http.md\n\n- Branch: main\n- Repository: Lee-SiHyeon/web-api-playbook\n\n---\n\n# Agoda public hotel reads\n\nThis reader replays two observed, anonymous consumer-site requests: hotel rates ",
             "published": null,
             "score": 0
           },
           {
-            "title": "platform-programs.yml",
-            "url": "https://github.com/lissy93/bug-bounties/blob/main/platform-programs.yml",
-            "snippet": "# platform-programs.yml\n\n- Branch: main\n- Repository: lissy93/bug-bounties\n\n---\n\n# List of valid reward types (feel free to add moe)\nreward1: '&bounty Bounty'\nreward2: '&swag Swag'\nreward3: '&recognit",
-            "published": null,
+            "title": "Malware in agoda · GHSA-phh2-h465-v968 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-phh2-h465-v968",
+            "snippet": "Malware in agoda · GHSA-phh2-h465-v968 · GitHub Advisory Database · GitHub\n\n# Malware in agoda \n\nNov 29, 2024\n\n## Package\n\n agoda (npm) \n\n## Affected versions\n\n>= 0\n\n## Patched versions\n\nNone\n\n## Desc",
+            "published": "2024-11-29T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "SECURITY.md",
-            "url": "https://github.com/agoda-com/api-agent/blob/main/SECURITY.md",
-            "snippet": "# SECURITY.md\n\n- Branch: main\n- Repository: agoda-com/api-agent\n\n---\n\n# Security policy\n\n## Supported versions\n\nSecurity fixes target the latest commit on `main`. Older commits are not\nmaintained sepa",
-            "published": null,
+            "title": "Malware in agoda-test-poc · GHSA-hfhc-gmgj-9v7v · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-hfhc-gmgj-9v7v",
+            "snippet": "Malware in agoda-test-poc · GHSA-hfhc-gmgj-9v7v · GitHub Advisory Database · GitHub\n\n## Malware in agoda-test-poc \n\nMar 24, 2026\n\n## Package\n\n agoda-test-poc (npm) \n\n## Affected versions\n\n>= 0\n\n## Pat",
+            "published": "2026-03-24T00:00:00.000Z",
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:34.609Z"
+        "enriched_at": "2026-12-09T12:25:17.680Z"
       },
-      "timestamp": "2026-12-01T17:05:35.781Z"
+      "timestamp": "2026-12-09T12:25:18.805Z"
     },
     "yuga_labs": {
       "intel": {
@@ -6077,13 +6077,6 @@
       "intel": {
         "writeups": [
           {
-            "title": "Wolt | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/wolt?type=",
-            "snippet": "Wolt | Bounty Policy | HackerOne\n\n## Introduction\n\nWolt provides a platform for:\n\n- Businesses to sell products (like food, clothing and even electronics).\n- Customers to purchase such products and ge",
-            "published": null,
-            "score": 0
-          },
-          {
             "title": "HackerOne",
             "url": "https://hackerone.com/wolt/policy_scopes",
             "snippet": "HackerOne\n\nBounty updated Jul 16, 2026| Scope updated Aug 11, 2026 View changes\n\n### Tier 1\n\nLow$150 Avg. bounty $200 Medium$750 Avg. bounty $1,050 High$1,500 Avg. bounty n/a Critical$3,500 Avg. bount",
@@ -6096,37 +6089,44 @@
             "snippet": "Wolt - Bug Bounty Program - Intigriti\n\n Description \n\nWe provide a platform for: - Businesses to sell products (like food, clothing and even electronics). - Customers to purchase such products and get",
             "published": null,
             "score": 0
+          },
+          {
+            "title": "HackerOne",
+            "url": "https://hackerone.com/wolt/scope_and_rewards_versions",
+            "snippet": "HackerOne\n\n# View changes\n\n### Tier 1\n\n| + | Reward group added |\n| --- | --- |\n\n| | Low | Medium | High | Critical |\n| --- | --- | --- | --- | --- |\n| − | — | — | — | — |\n| + | $150 | $750 | $1,500 |",
+            "published": null,
+            "score": 0
           }
         ],
         "twitter": [],
         "github": [
           {
-            "title": "Overview · mekedron/wolt-cli · GitHub",
-            "url": "https://github.com/mekedron/wolt-cli/security",
-            "snippet": "Overview · mekedron/wolt-cli · GitHub\n\n# Security Policy\n\nSecurity issues in `wolt-cli` are handled with priority.\n\n## Supported Versions\n\nUse the latest version from this repository and GitHub releas",
+            "title": "anirbala98/CVE-2026-67206",
+            "url": "https://github.com/anirbala98/CVE-2026-67206",
+            "snippet": "# anirbala98/CVE-2026-67206\n\nWolf CMS <= 0.8.3.1 - RCE via Arbitrary File Write\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n- Open issues: 0\n- License: MIT License\n- Default branch: master\n- Created: 2026-08",
             "published": null,
             "score": 0
           },
           {
-            "title": "Overview · selfish/ha-wait-for-wolt · GitHub",
-            "url": "https://github.com/selfish/ha-wait-for-wolt/security",
-            "snippet": "Overview · selfish/ha-wait-for-wolt · GitHub\n\n# Security policy\n\n## Supported versions\n\nUntil the first stable release, only the latest release and the current `main` branch receive security fixes.\n\n#",
+            "title": "df09d22 feat(wolt): add wolt (#799)",
+            "url": "https://github.com/mvanhorn/printing-press-library/commit/df09d22de939323d71923667a7d0f402e6273123",
+            "snippet": "# df09d22 feat(wolt): add wolt (#799)\n\n- SHA: df09d22de939323d71923667a7d0f402e6273123\n- Repository: mvanhorn/printing-press-library\n- Author: Amit-Tabibi\n- Date: 2026-05-26T02:01:15Z\n- +16885 -0 in 9",
             "published": null,
             "score": 0
           },
           {
-            "title": "shalev396/WoltFlow",
-            "url": "https://github.com/shalev396/WoltFlow",
-            "snippet": "# shalev396/WoltFlow\n\n- Stars: 2\n- Forks: 0\n- Watchers: 2\n- Open issues: 0\n- Default branch: main\n- Created: 2025-05-16T12:16:33Z\n\n## Languages\n\n- Batchfile\n- CSS\n- Dockerfile\n- HTML\n- JavaScript\n- Py",
+            "title": "docs/AUTHENTICATION.md",
+            "url": "https://github.com/selfish/ha-wait-for-wolt/blob/main/docs/AUTHENTICATION.md",
+            "snippet": "# docs/AUTHENTICATION.md\n\n- Branch: main\n- Repository: selfish/ha-wait-for-wolt\n\n---\n\n# Authentication design\n\nWait for Wolt uses Wolt's undocumented consumer web API. Wolt does not publish an OAuth c",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-01T17:05:33.476Z"
+        "enriched_at": "2026-12-09T12:25:16.542Z"
       },
-      "timestamp": "2026-12-01T17:05:34.609Z"
+      "timestamp": "2026-12-09T12:25:17.680Z"
     },
     "vercel_sandbox": {
       "intel": {
@@ -6782,5 +6782,5 @@
       "timestamp": "2026-12-04T01:48:50.453Z"
     }
   },
-  "lastRun": "2026-12-08T11:42:18.224Z"
+  "lastRun": "2026-12-09T12:25:27.986Z"
 }
