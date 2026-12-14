@@ -3861,20 +3861,20 @@
             "title": "eero | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/eero",
             "snippet": "eero | Bounty Policy | HackerOne\n\n## Program highlights\n\nClosed Scope\n\nOnly accepts reports based on the listed scope.\n\nFast Payment\n\nEnsures payment within 1 month of receiving a vulnerability report",
-            "published": null,
+            "published": "2025-11-11T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "How do I report a security concern to eero? | eero Support",
+            "url": "https://eero.com/support/articles/how-do-i-report-a-security-concern-to-eero",
+            "snippet": "How do I report a security concern to eero? | eero Support\n\n# How do I report a security concern to eero?\n\nIf you are a customer located in the United Kingdom or Australia and you believe that you hav",
+            "published": "2026-03-10T17:39:25.000Z",
             "score": 0
           },
           {
             "title": "Untitled",
             "url": "https://hackerone.com/teams/eero/assets/download_csv.csv",
             "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/eero/policy_versions",
-            "snippet": "HackerOne\n\n## Policy versions\n\nIndex: eero.policy =================================================================== --- eero.policy @ 2025-11-25T23:30:18.760Z +++ eero.policy @ 2025-11-25T23:34:32.5",
             "published": null,
             "score": 0
           }
@@ -3905,9 +3905,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:42.093Z"
+        "enriched_at": "2026-12-14T15:20:48.904Z"
       },
-      "timestamp": "2026-12-07T09:32:43.195Z"
+      "timestamp": "2026-12-14T15:20:49.967Z"
     },
     "mozilla": {
       "intel": {
@@ -3971,20 +3971,20 @@
             "title": "Stripchat | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/stripchat",
             "snippet": "Stripchat | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Response Efficiency\n\nThis program's response efficiency is above 90%.\n\nS",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/stripchat/policy_scopes",
-            "snippet": "HackerOne\n\n1-11 of 11\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| *.stripchat.com English Cloudflare Cloud",
-            "published": null,
+            "published": "2026-12-08T00:00:00.000Z",
             "score": 0
           },
           {
             "title": "Stripchat | Hacktivity | HackerOne",
             "url": "https://hackerone.com/stripchat/hacktivity",
-            "snippet": "Stripchat | Hacktivity | HackerOne\n\nStripchat\n\n$100\n\nBug reported by\n\nshishcat\n\nwas awarded a bounty\n\n3 months ago\n\n$100\n\nStripchat\n\nBug reported by\n\njharaoh\n\n9 months ago\n\nStripchat\n\nrenniepak\n\nwas a",
+            "snippet": "Stripchat | Hacktivity | HackerOne\n\nHacktivity\n\nStripchat\n\n$100\n\nBug reported by\n\nshishcat\n\nwas awarded a bounty\n\n4 months ago\n\n$100\n\nStripchat\n\nBug reported by\n\njharaoh\n\nwas resolved\n\n10 months ago\n\n",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "Stripchat bug bounty program (HackerOne): scope, payouts and stats",
+            "url": "https://huntdeck.io/programs/hackerone/stripchat",
+            "snippet": "Stripchat bug bounty program (HackerOne): scope, payouts and stats\n\n# Stripchat\n\nBBP\n\nHackerOne stripchat launched 2025-10-29 scope checked 11h ago\n\nBurp / ZAP / Caido\n\nBurp scope ZAP context Caido sc",
             "published": null,
             "score": 0
           }
@@ -3992,9 +3992,9 @@
         "twitter": [],
         "github": [
           {
-            "title": "MuLTiAcidi/claudeos",
-            "url": "https://github.com/MuLTiAcidi/claudeos",
-            "snippet": "# MuLTiAcidi/claudeos\n\nClaudeOS — 364 AI agents working as one wolf pack. Bug bounty hunting, security research, server management, and development. Visual command center (Wolf Alpha) + CLI. Battle-pr",
+            "title": "drtamar/claudeos",
+            "url": "https://github.com/drtamar/claudeos",
+            "snippet": "# drtamar/claudeos\n\nClaudeOS — 364 AI agents working as one wolf pack. Bug bounty hunting, security research, server management, and development. Visual command center (Wolf Alpha) + CLI. Battle-prove",
             "published": null,
             "score": 0
           },
@@ -4006,18 +4006,18 @@
             "score": 0
           },
           {
-            "title": "ropotop/stripchat-surveillor",
-            "url": "https://github.com/ropotop/stripchat-surveillor",
-            "snippet": "# ropotop/stripchat-surveillor\n\nRecords and surveils models of stripchat.com/xhamsterlive.com \n\n- Stars: 22\n- Forks: 9\n- Watchers: 22\n- Open issues: 0\n- Default branch: main\n- Created: 2022-03-06T05:0",
+            "title": "murekswork/stripchat_solution",
+            "url": "https://github.com/murekswork/stripchat_solution",
+            "snippet": "# murekswork/stripchat_solution\n\nTest task to bypass captcha validation on stripchat website\n\n- Stars: 1\n- Forks: 1\n- Watchers: 1\n- Open issues: 0\n- Default branch: main\n- Created: 2024-04-02T17:56:43",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:43.195Z"
+        "enriched_at": "2026-12-14T15:20:49.968Z"
       },
-      "timestamp": "2026-12-07T09:32:44.191Z"
+      "timestamp": "2026-12-14T15:20:51.162Z"
     },
     "redox_bbp": {
       "intel": {
@@ -4026,13 +4026,13 @@
             "title": "Redox | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/redox_bbp",
             "snippet": "Redox | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Require",
-            "published": null,
+            "published": "2023-04-04T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/redox_bbp/policy_scopes",
-            "snippet": "HackerOne\n\nView changes (Last updated on October 7, 2025)\n\n1-15 of 15\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | ",
+            "title": "Responsible disclosure",
+            "url": "https://docs.redoxengine.com/security/responsible-disclosure/",
+            "snippet": "Responsible disclosure\n\n# Responsible disclosure\n\nLast updated: Nov 14, 2025\n\nHEALTH TECH VENDOR HCO\n\nAs part of our responsible disclosure policy, we partner with HackerOne to support researchers and",
             "published": null,
             "score": 0
           },
@@ -4054,80 +4054,80 @@
             "score": 0
           },
           {
-            "title": "pocs/redox/CVE-2025-46158 at master · Marsman1996/pocs · GitHub",
-            "url": "https://github.com/Marsman1996/pocs/tree/master/redox/CVE-2025-46158",
-            "snippet": "pocs/redox/CVE-2025-46158 at master · Marsman1996/pocs · GitHub\n\n## Folders and files\n\n| Name | Name | Last commit message | Last commit date |\n| --- | --- | --- | --- |\n| parent directory.. | | | |\n|",
+            "title": "pocs/redox/CVE-2026-38639 at master · Marsman1996/pocs · GitHub",
+            "url": "https://github.com/Marsman1996/pocs/tree/master/redox/CVE-2026-38639",
+            "snippet": "pocs/redox/CVE-2026-38639 at master · Marsman1996/pocs · GitHub\n\n## Folders and files\n\n| Name | Name | Last commit message | Last commit date |\n| --- | --- | --- | --- |\n| parent directory.. | | | |\n|",
             "published": null,
             "score": 0
           },
           {
-            "title": "pocs/redox/CVE-2026-38639 at master · Marsman1996/pocs · GitHub",
-            "url": "https://github.com/Marsman1996/pocs/tree/master/redox/CVE-2026-38639",
-            "snippet": "pocs/redox/CVE-2026-38639 at master · Marsman1996/pocs · GitHub\n\n## Folders and files\n\n| Name | Name | Last commit message | Last commit date |\n| --- | --- | --- | --- |\n| parent directory.. | | | |\n|",
+            "title": "pocs/redox/CVE-2026-38640 at master · Marsman1996/pocs · GitHub",
+            "url": "https://github.com/Marsman1996/pocs/tree/master/redox/CVE-2026-38640",
+            "snippet": "pocs/redox/CVE-2026-38640 at master · Marsman1996/pocs · GitHub\n\n## Folders and files\n\n| Name | Name | Last commit message | Last commit date |\n| --- | --- | --- | --- |\n| parent directory.. | | | |\n|",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:44.191Z"
+        "enriched_at": "2026-12-14T15:20:51.162Z"
       },
-      "timestamp": "2026-12-07T09:32:45.169Z"
+      "timestamp": "2026-12-14T15:20:52.225Z"
     },
     "okg": {
       "intel": {
         "writeups": [
           {
-            "title": "OKG | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/okg",
-            "snippet": "OKG | Bounty Policy | HackerOne\n\n## Program highlights\n\nTop Response Efficiency\n\nThis program's response efficiency is above 90%.\n\nSignal Requirement\n\n1.0 or higher past-year Signal required, with use",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/okg/scope_and_rewards_versions",
+            "snippet": "HackerOne\n\n### OKX\n\n| | Group name | Group description |\n| --- | --- | --- |\n| − | — | OKX offers an Extreme Rewards tier (Discretionary) reserved for catastrophic, systemic-risk findings (e.g., >$1M ",
             "published": null,
-            "score": 0
-          },
-          {
-            "title": "OKG bug bounty: rewards, scope and changes | bugbounty.fyi",
-            "url": "https://bugbounty.fyi/programs/okg",
-            "snippet": "OKG bug bounty: rewards, scope and changes | bugbounty.fyi\n\n# OKG \n\n By OKG Technology Holdings Limited · Bug bounty on HackerOne · okg.com \n\n Accepting reports Full safe harbor \n\nTop reward\n\n $30,000",
-            "published": "2026-12-01T00:00:00.000Z",
             "score": 0
           },
           {
             "title": "HackerOne",
-            "url": "https://hackerone.com/okg/policy_scopes",
-            "snippet": "HackerOne\n\nBounty updated Oct 7, 2026| Scope updated Aug 31, 2026 View changes\n\n### OKX\n\nOKX offers an Extreme Rewards tier (Discretionary) reserved for catastrophic, systemic-risk findings (e.g., >$1",
-            "published": null,
+            "url": "https://hackerone.com/okg",
+            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.svg)![Hackerone logo](data:image/",
+            "published": "2026-12-06T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "OKG bug bounty program: rewards, scope and changes",
+            "url": "https://bugbounty.fyi/programs/okg",
+            "snippet": "OKG bug bounty program: rewards, scope and changes\n\n OK \n\n# OKG bug bounty program \n\n By OKG Technology Holdings Limited · Bug bounty on HackerOne · okg.com \n\n Accepting reports Full safe harbour \n\nTo",
+            "published": "2026-12-11T00:00:00.000Z",
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
           {
+            "title": "okg-1-hackerone-wallet-core-eip712-cross-wallet-replay",
+            "url": "https://gist.github.com/VirgilBB/6c12f33614167854384312fc64e3f9ba",
+            "snippet": "# okg-1-hackerone-wallet-core-eip712-cross-wallet-replay\n\n- Owner: VirgilBB\n- Created: 2026-04-14T10:10:33Z\n- Public: yes\n- Comments: 0\n- Forks: 0\n\n## OKG1_EIP712Replay.t.sol\n\nLanguage: Solidity\n\n// S",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "sherlock-audit/2024-11-oku-judging",
+            "url": "https://github.com/sherlock-audit/2024-11-oku-judging",
+            "snippet": "# sherlock-audit/2024-11-oku-judging\n\n- Stars: 1\n- Forks: 1\n- Watchers: 1\n- Open issues: 894\n- Default branch: main\n- Created: 2024-11-22T11:31:08Z\n- Status: ARCHIVED\n\n## Languages\n\n- Python\n\n## Top C",
+            "published": null,
+            "score": 0
+          },
+          {
             "title": "godylockz/CVE-2025-8110",
             "url": "https://github.com/godylockz/CVE-2025-8110",
             "snippet": "# godylockz/CVE-2025-8110\n\nProof of concept for CVE-2025-8110: Gogs authenticated symlink write\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: MIT License\n- Default branch: main\n- Cr",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "README.md",
-            "url": "https://github.com/kayl22/cve-2025-8110-GOGS-RCE/blob/main/README.md",
-            "snippet": "# README.md\n\n- Branch: main\n- Repository: kayl22/cve-2025-8110-GOGS-RCE\n\n---\n\n# GOGS RCE cve-2025-8110\n\nGogs is a lightweight and self-hosted Git service similar to a private version of GitHub, design",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "dmx_ogg/GPAC_oggdmx_parse_tags_offbyone.md",
-            "url": "https://github.com/zakkanijia/POC/blob/main/dmx_ogg/GPAC_oggdmx_parse_tags_offbyone.md",
-            "snippet": "# dmx_ogg/GPAC_oggdmx_parse_tags_offbyone.md\n\n- Branch: main\n- Repository: zakkanijia/POC\n\n---\n\n# GPAC OGG Demuxer Off-by-One Read/Write in `oggdmx_parse_tags`\n\n- **Project:** GPAC\n- **Component:** OG",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:45.169Z"
+        "enriched_at": "2026-12-14T15:20:52.225Z"
       },
-      "timestamp": "2026-12-07T09:32:46.150Z"
+      "timestamp": "2026-12-14T15:20:53.360Z"
     },
     "1win_com": {
       "intel": {
@@ -4189,15 +4189,15 @@
         "writeups": [
           {
             "title": "WisdomTree, Inc. | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/wisdomtree",
-            "snippet": "WisdomTree, Inc. | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Response Efficiency\n\nThis program's response efficiency is above ",
+            "url": "https://hackerone.com/wisdomtree?type=team",
+            "snippet": "WisdomTree, Inc. | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirement\n\n1.0 or higher past-year Signal required, with use",
             "published": null,
             "score": 0
           },
           {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/wisdomtree/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/wisdomtree/bounty_table_versions",
+            "snippet": "HackerOne\n\n## Rewards\n\nApril 24, 2026, 12:14pm UTC\n\n| Low | Medium | High | Critical |\n| --- | --- | --- | --- |\n| https://app.wisdomtreeconnect.com | | | |\n| - $150 | - $500 | - $2,500 | - $4,000 |\n|",
             "published": null,
             "score": 0
           },
@@ -4235,9 +4235,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:46.150Z"
+        "enriched_at": "2026-12-14T15:20:53.361Z"
       },
-      "timestamp": "2026-12-07T09:32:47.194Z"
+      "timestamp": "2026-12-14T15:20:54.575Z"
     },
     "pornbox": {
       "intel": {
@@ -4246,20 +4246,20 @@
             "title": "PornBox | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/pornbox",
             "snippet": "PornBox | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Response Efficiency\n\nThis program's response efficiency is above 90%.\n\nSig",
+            "published": "2022-12-07T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "PornBox | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/pornbox/hacktivity",
+            "snippet": "PornBox | Hacktivity | HackerOne\n\nHacktivity\n\nPornBox\n\n$1,526\n\nBug reported by\n\nsudan249\n\nwas awarded a bounty\n\n8 days ago\n\n$1,526\n\nPornBox\n\n$300\n\nBug reported by\n\nerrorinhuman\n\nwas awarded a bounty\n\n",
             "published": null,
             "score": 0
           },
           {
-            "title": "PornBox Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal",
-            "url": "https://blog.pentestnepal.tech/bugbounty/pornbox/",
-            "snippet": "PornBox Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal\n\n# PornBox Bug Bounty Program\n\nComplete guide to PornBox's bug bounty program on HackerOne. View in-scope assets, reward am",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "PornBox bug bounty program (HackerOne): scope, payouts and stats",
-            "url": "https://huntdeck.io/programs/hackerone/pornbox?tab=stats",
-            "snippet": "PornBox bug bounty program (HackerOne): scope, payouts and stats\n\n# PornBox\n\nBBP\n\nHackerOne pornbox launched 2024-01-25 scope checked 13h ago\n\nCopy targets\n\n 4 domains All 4 targets 4 root domains \n\nB",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/pornbox/bounty_table_versions",
+            "snippet": "HackerOne\n\n## Rewards\n\nJanuary 25, 2024, 3:17pm UTC\n\n| Low | Medium | High | Critical |\n| --- | --- | --- | --- |\n| $50 $50 - $150 | $200 $200 - $400 | $1,000 $1,000 - $3,000 | $5,000 |\n\nCode• 236 Byt",
             "published": null,
             "score": 0
           }
@@ -4290,9 +4290,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:47.195Z"
+        "enriched_at": "2026-12-14T15:20:54.575Z"
       },
-      "timestamp": "2026-12-07T09:32:48.230Z"
+      "timestamp": "2026-12-14T15:20:55.671Z"
     },
     "tron_dao": {
       "intel": {
@@ -4305,16 +4305,16 @@
             "score": 0
           },
           {
-            "title": "TRON VM storage collision vulnerability",
-            "url": "https://blog.phor.net/tron-vm-storage-vulnerability",
-            "snippet": "TRON VM storage collision vulnerability\n\n# TRON VM storage collision vulnerability\n\n By William Entriken\n\n 2026-03-24\n\nCritical TVM storage key truncation to 128 bits leading to arbitrary slot overwri",
-            "published": "2026-03-24T00:00:00.000Z",
+            "title": "TRON DAO | Bounty Policy | HackerOne",
+            "url": "https://hackerone.com/tron_dao?type=team&view_policy=true",
+            "snippet": "TRON DAO | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirement\n\n1.0 or higher past-year Signal required, with use of tria",
+            "published": null,
             "score": 0
           },
           {
-            "title": "TRON DAO | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/tron_dao",
-            "snippet": "TRON DAO | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirement\n\n1.0 or higher past-year Signal required, with use of tria",
+            "title": "(unspecified)",
+            "url": "https://www.tron.network/static/doc/TRON_Protocol_Security_Audit_Report.pdf",
+            "snippet": "##### REDACTED\n\n## Limited Review of Java-Tron\n\nAugust 26, 2024\n\nProduced for\n\nby\n\n### Contents\n\n1 Executive Summary 3 \n2 Assessment Overview 5 \n3 Limitations and use of report 17 \n4 Terminology 18 \n5",
             "published": null,
             "score": 0
           }
@@ -4336,40 +4336,40 @@
             "score": 0
           },
           {
-            "title": "Tronscan contract interface does not check for authentication, Large number of admin functions callable by public, XSS vulnerability in etherscan.",
-            "url": "https://github.com/tronprotocol/java-tron/issues/4897",
-            "snippet": "# Tronscan contract interface does not check for authentication, Large number of admin functions callable by public, XSS vulnerability in etherscan.\n\n- State: closed\n- Author: amritabithi\n- Created: 2",
+            "title": "alexbabits/tornado-cash-dao-hack-explained",
+            "url": "https://github.com/alexbabits/tornado-cash-dao-hack-explained",
+            "snippet": "# alexbabits/tornado-cash-dao-hack-explained\n\nTornado Cash Hack Explained\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n- Open issues: 0\n- Default branch: main\n- Created: 2023-10-07T16:45:27Z\n\n## Languages\n\n- ",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:48.230Z"
+        "enriched_at": "2026-12-14T15:20:55.671Z"
       },
-      "timestamp": "2026-12-07T09:32:49.237Z"
+      "timestamp": "2026-12-14T15:20:56.799Z"
     },
     "superbet": {
       "intel": {
         "writeups": [
           {
             "title": "Superbet | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/superbet",
+            "url": "https://hackerone.com/superbet?type=team",
             "snippet": "Superbet | Bounty Policy | HackerOne\n\n## Program highlights\n\nClosed Scope\n\nOnly accepts reports based on the listed scope.\n\nFast Payment\n\nEnsures payment within 1 month of receiving a vulnerability re",
-            "published": null,
+            "published": "2025-05-26T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "Medium",
-            "url": "https://medium.com/@m.habibgpi/unauthenticated-game-demo-access-in-superbets-gaming-api-a-security-deep-dive-014260279ff3",
-            "snippet": "Medium\n\n# 🎮 Unauthenticated Game Demo Access in Superbet’s Gaming API — A Security Deep Dive\n\nMuhammad Habib\n\nJun 4, 2025\n\nPress enter or click to view image in full size\n\nSecurity Deep Dive Author: ",
-            "published": "2025-06-04T12:19:12.000Z",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/superbet",
+            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n‌‌‌\n\n‌‌‌‌‌\n\n‌‌\n\n‌‌\n\n‌‌‌‌‌\n\n‌‌‌\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.s",
+            "published": "2025-05-26T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "Superbet | Updates | HackerOne",
-            "url": "https://hackerone.com/superbet/updates",
-            "snippet": "Superbet | Updates | HackerOne\n\nMarch 5th, 2026 (9 months ago)\n\n2025-11-12\n\n2025-09-23\n\nSeptember 23rd, 2025 (a year ago)\n\nThank you and happy hacking! Superbet\n\n2024-01-15\n\nWe're finally adding *.sup",
+            "title": "Untitled",
+            "url": "https://hackerone.com/teams/superbet/assets/download_csv.csv",
+            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
             "published": null,
             "score": 0
           }
@@ -4379,30 +4379,30 @@
           {
             "title": "Malware in @superbet-group/web.lib.rest · GHSA-595c-c4j8-4wff · GitHub Advisory Database · GitHub",
             "url": "https://github.com/advisories/GHSA-595c-c4j8-4wff",
-            "snippet": "Malware in @superbet-group/web.lib.rest · GHSA-595c-c4j8-4wff · GitHub Advisory Database · GitHub\n\n Malware \n\n Published \n\nFeb 9, 2023\n\n to the GitHub Advisory Database • Updated \n\nFeb 9, 2023\n\n## Pac",
+            "snippet": "Malware in @superbet-group/web.lib.rest · GHSA-595c-c4j8-4wff · GitHub Advisory Database · GitHub\n\n# Malware in @superbet-group/web.lib.rest \n\nFeb 9, 2023\n\n## Package\n\n @superbet-group/web.lib.rest (n",
             "published": "2023-02-09T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "marian010/superbet-bot",
-            "url": "https://github.com/marian010/superbet-bot",
-            "snippet": "# Repository: marian010/superbet-bot\n\n- Stars: 3\n- Forks: 0\n- Watchers: 3\n- Open issues: 1\n- Primary language: JavaScript\n- Languages: JavaScript (98.8%), Shell (1.2%)\n- Default branch: master\n- Creat",
-            "published": "2023-02-08T13:52:19.000Z",
+            "title": "Malware in superbet-icons · GHSA-7xgc-mqxg-q5c7 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-7xgc-mqxg-q5c7",
+            "snippet": "Malware in superbet-icons · GHSA-7xgc-mqxg-q5c7 · GitHub Advisory Database · GitHub\n\n# Malware in superbet-icons \n\nOct 24, 2025\n\n## Package\n\n superbet-icons (npm) \n\n## Affected versions\n\n>= 0\n\n## Patc",
+            "published": "2025-10-24T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "Malware in @superbet-group/web.lib.config · GHSA-phcr-ggf2-c679 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-phcr-ggf2-c679",
-            "snippet": "Malware in @superbet-group/web.lib.config · GHSA-phcr-ggf2-c679 · GitHub Advisory Database · GitHub\n\n## Malware in @superbet-group/web.lib.config \n\nFeb 9, 2023\n\n## Package\n\n @superbet-group/web.lib.co",
+            "title": "Malware in @superbet-group/web.types · GHSA-wm3q-46xh-6p54 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-wm3q-46xh-6p54",
+            "snippet": "Malware in @superbet-group/web.types · GHSA-wm3q-46xh-6p54 · GitHub Advisory Database · GitHub\n\n# Malware in @superbet-group/web.types \n\nFeb 9, 2023\n\n## Package\n\n @superbet-group/web.types (npm) \n\n## ",
             "published": "2023-02-09T00:00:00.000Z",
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:49.237Z"
+        "enriched_at": "2026-12-14T15:20:56.799Z"
       },
-      "timestamp": "2026-12-07T09:32:50.288Z"
+      "timestamp": "2026-12-14T15:20:57.931Z"
     },
     "magic-eden": {
       "intel": {
@@ -4411,14 +4411,14 @@
             "title": "Magic Eden | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/magic-eden",
             "snippet": "Magic Eden | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Re",
-            "published": null,
+            "published": "2026-02-03T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "Magic Eden legacy approvals leave $5.7 million in NFTs exposed to exploit before rescue",
-            "url": "https://www.theblock.co/news/web3/2026-09-25-magic-eden-legacy-approvals-leave-5-7-million-in-nfts-exposed-to-exploit-before-rescue-416874?referrer=www.coinrithm.com%2Fen%2Fcryptocurrencies%2Fmagic",
-            "snippet": "Live BTCUSD$46,689.006.88%ETHUSD$ 1,451.578.20%SOLUSD$62.629.69%PYTHUSD$ 0.04299.25%LINKUSD$7.644.32%\n\nLatest Crypto News\n\nOpenAI, Anthropic say their AI models found weaknesses in internet cryptograp",
-            "published": "2026-09-25T00:00:00.000Z",
+            "title": "Magic Eden | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/magic-eden/hacktivity",
+            "snippet": "Magic Eden | Hacktivity | HackerOne\n\nHacktivity\n\nMagic Eden\n\n$7,750\n\nBug reported by\n\nno2exploits\n\nwas resolved\n\n4 months ago\n\n$7,750\n\nMagic Eden\n\n$750\n\nBug reported by\n\nno2exploits\n\nwas awarded a bou",
+            "published": null,
             "score": 0
           },
           {
@@ -4432,13 +4432,6 @@
         "twitter": [],
         "github": [
           {
-            "title": "Cissoko420/NFT-Buy-MagicEden-POC",
-            "url": "https://github.com/Cissoko420/NFT-Buy-MagicEden-POC",
-            "snippet": "# Cissoko420/NFT-Buy-MagicEden-POC\n\nBuy MagicEden NFTs\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2024-07-23T22:36:13Z\n\n## Languages\n\n- TypeScript\n\n## Topi",
-            "published": null,
-            "score": 0
-          },
-          {
             "title": "magicdrop/docs/AUDIT-PUBLIC-RELEASE-MagicEden-ERC721M1.pdf at main · me-foundation/magicdrop · GitHub",
             "url": "https://github.com/me-foundation/magicdrop/blob/main/docs/AUDIT-PUBLIC-RELEASE-MagicEden-ERC721M1.pdf",
             "snippet": "magicdrop/docs/AUDIT-PUBLIC-RELEASE-MagicEden-ERC721M1.pdf at main · me-foundation/magicdrop · GitHub",
@@ -4446,29 +4439,29 @@
             "score": 0
           },
           {
-            "title": "index.ts",
-            "url": "https://github.com/Cissoko420/NFT-Buy-MagicEden-POC/blob/main/index.ts",
-            "snippet": "# index.ts\n\n- Branch: main\n- Repository: Cissoko420/NFT-Buy-MagicEden-POC\n\n---\n\nimport {\n Connection,\n PublicKey,\n Keypair,\n TransactionInstruction,\n SystemProgram,\n Transaction,\n Message,\n sendAndCon",
+            "title": "Cissoko420/NFT-Buy-MagicEden-POC",
+            "url": "https://github.com/Cissoko420/NFT-Buy-MagicEden-POC",
+            "snippet": "# Cissoko420/NFT-Buy-MagicEden-POC\n\nBuy MagicEden NFTs\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2024-07-23T22:36:13Z\n\n## Languages\n\n- TypeScript\n\n## Topi",
             "published": null,
+            "score": 0
+          },
+          {
+            "title": "Search code, repositories, users, issues, pull requests...",
+            "url": "https://github.com/bytewizardj/magiceden-analysis",
+            "snippet": "GitHub - ByteWizardJ/magiceden-analysis: The analysis for the smart contracts of the Magic Eden project.\n\n/ magiceden-analysis Public\n\nStar 1\n\n- Fork 0\n- Notifications\n- Pricing\n\nThe analysis for the ",
+            "published": "2024-03-04T07:11:54.000Z",
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:50.288Z"
+        "enriched_at": "2026-12-14T15:20:57.931Z"
       },
-      "timestamp": "2026-12-07T09:32:51.341Z"
+      "timestamp": "2026-12-14T15:20:58.998Z"
     },
     "boozt": {
       "intel": {
         "writeups": [
-          {
-            "title": "Boozt Fashion AB | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/boozt",
-            "snippet": "Boozt Fashion AB | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSig",
-            "published": null,
-            "score": 0
-          },
           {
             "title": "Boozt Fashion AB: Email link poisoning / Host header attack",
             "url": "https://vulners.com/hackerone/H1:182670",
@@ -4477,22 +4470,22 @@
             "score": 0
           },
           {
-            "title": "Boozt Fashion AB | Hacktivity | HackerOne",
-            "url": "https://hackerone.com/boozt/hacktivity",
-            "snippet": "Boozt Fashion AB | Hacktivity | HackerOne\n\nBoozt Fashion AB\n\nBug reported by\n\n0xcm1k3\n\nwas resolved\n\nabout 1 month ago\n\nBoozt Fashion AB\n\n$294\n\nfirefox22\n\nwas resolved\n\nabout 1 month ago\n\n$294\n\nBoozt ",
+            "title": "Boozt Fashion AB | Safe Harbor | HackerOne",
+            "url": "https://hackerone.com/boozt/safe_harbor",
+            "snippet": "Boozt Fashion AB | Safe Harbor | HackerOne\n\nGold Standard Safe Harbor\n\nGold Standard Safe Harbor supports the protection of organizations and hackers engaged in Good Faith Security Research. \"Good Fai",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "HackerOne",
+            "url": "https://hackerone.com/boozt/policy_versions",
+            "snippet": "HackerOne\n\n## Policy versions\n\nCode• 7.93 KiB\n\nIndex: boozt.policy =================================================================== --- boozt.policy @ 2025-10-06T11:46:39.680Z +++ boozt.policy @ 20",
             "published": null,
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
-          {
-            "title": "docs/tops_by_bug_type/TOPAUTH.md",
-            "url": "https://github.com/reddelexc/hackerone-reports/blob/master/docs/tops_by_bug_type/TOPAUTH.md",
-            "snippet": "# docs/tops_by_bug_type/TOPAUTH.md\n\n- Branch: master\n- Repository: reddelexc/hackerone-reports\n\n---\n\nTop Authentication reports from HackerOne:\n\n1. Potential pre-auth RCE on Twitter VPN to X / xAI - 1",
-            "published": null,
-            "score": 0
-          },
           {
             "title": "The Boozt Fashion application before 2.3.4 for Android... · CVE-2017-11706 · GitHub Advisory Database · GitHub",
             "url": "https://github.com/advisories/ghsa-qcg4-xch4-xf9j",
@@ -4501,18 +4494,25 @@
             "score": 0
           },
           {
-            "title": "GitHub - trickest/inventory: Asset inventory of over 800 public bug bounty programs. · GitHub",
-            "url": "https://github.com/trickest/inventory/tree/main",
-            "snippet": "GitHub - trickest/inventory: Asset inventory of over 800 public bug bounty programs. · GitHub\n\n## Folders and files\n\n| Name | Name | Last commit message | Last commit date |\n| --- | --- | --- | --- |\n",
+            "title": "hackerone-reports/docs/tops_by_bug_type/TOPAUTH.md at master · reddelexc/hackerone-reports · GitHub",
+            "url": "https://github.com/reddelexc/hackerone-reports/blob/master/docs/tops_by_bug_type/TOPAUTH.md",
+            "snippet": "hackerone-reports/docs/tops_by_bug_type/TOPAUTH.md at master · reddelexc/hackerone-reports · GitHub\n\n336 lines (335 loc) · 48.6 KB\n\n1. Potential pre-auth RCE on Twitter VPN to X / xAI - 1246 upvotes, ",
             "published": null,
+            "score": 0
+          },
+          {
+            "title": "Buffer overflow in index.cgi administration interface for... · CVE-2002-0098 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-3fmm-r3g2-5cc2",
+            "snippet": "Buffer overflow in index.cgi administration interface for... · CVE-2002-0098 · GitHub Advisory Database · GitHub\n\n# Buffer overflow in index.cgi administration interface for... \n\n High severity Unrevi",
+            "published": "2022-04-30T00:00:00.000Z",
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-07T09:32:51.341Z"
+        "enriched_at": "2026-12-14T15:20:58.998Z"
       },
-      "timestamp": "2026-12-07T09:32:52.480Z"
+      "timestamp": "2026-12-14T15:21:00.076Z"
     },
     "sheer_bbp": {
       "intel": {
@@ -6782,5 +6782,5 @@
       "timestamp": "2026-12-04T01:48:50.453Z"
     }
   },
-  "lastRun": "2026-12-13T14:13:31.194Z"
+  "lastRun": "2026-12-14T15:21:00.077Z"
 }
