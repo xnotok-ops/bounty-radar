@@ -2435,24 +2435,24 @@
       "intel": {
         "writeups": [
           {
+            "title": "Starbucks | Report #1113559 - Japan - CSRF in webapp.starbucks.co.jp with user interaction could leak an access token if the user was not using Chrome | HackerOne",
+            "url": "https://hackerone.com/reports/1113559",
+            "snippet": "Starbucks | Report #1113559 - Japan - CSRF in webapp.starbucks.co.jp with user interaction could leak an access token if the user was not using Chrome | HackerOne\n\nJapan - CSRF in webapp.starbucks.co.",
+            "published": "2021-03-01T00:00:00.000Z",
+            "score": 0
+          },
+          {
             "title": "Starbucks Japan | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/starbucks_japan",
             "snippet": "Starbucks Japan | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirement\n\n1.0 or higher past-year Signal required, with use ",
-            "published": null,
+            "published": "2024-06-20T00:00:00.000Z",
             "score": 0
           },
           {
             "title": "Starbucks | Report #496375 - Reflected XSS in https://www.starbucks.co.jp/store/search/ | HackerOne",
             "url": "https://hackerone.com/reports/496375",
-            "snippet": "Starbucks | Report #496375 - Reflected XSS in https://www.starbucks.co.jp/store/search/ | HackerOne\n\nTimeline \n\nwa1m3im\n\n submitted a report to Starbucks.\n\nFebruary 15, 2019, 7:09am UTC\n\n> NOTE! Thank",
+            "snippet": "Starbucks | Report #496375 - Reflected XSS in https://www.starbucks.co.jp/store/search/ | HackerOne\n\nReflected XSS in https://www.starbucks.co.jp/store/search/\n\nTimeline \n\nwa1m3im\n\n submitted a report",
             "published": "2019-02-15T00:00:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "Japan - CSRF in webapp.starbucks.co.jp with user interaction | bugbounty.wiki",
-            "url": "https://bugbounty.wiki/r/starbucks-japan-csrf-in-webapp-starbucks-co-jp-with-user-interaction-could-leak",
-            "snippet": "Japan - CSRF in webapp.starbucks.co.jp with user interaction | bugbounty.wiki\n\n# Japan - CSRF in webapp.starbucks.co.jp with user interaction could leak an access token if the user was not using Chrom",
-            "published": null,
             "score": 0
           }
         ],
@@ -2473,41 +2473,41 @@
             "score": 0
           },
           {
-            "title": "M-Evans/StarbucksBlackCard",
-            "url": "https://github.com/M-Evans/StarbucksBlackCard",
-            "snippet": "# M-Evans/StarbucksBlackCard\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n- Open issues: 0\n- License: MIT License\n- Default branch: master\n- Created: 2016-10-23T00:31:55Z\n\n## Languages\n\n- C++\n- Shell\n\n## Top ",
+            "title": "results/based_on_program/starbucks.md",
+            "url": "https://github.com/codebygk/hackerone-bug-bounty-reports/blob/master/results/based_on_program/starbucks.md",
+            "snippet": "# results/based_on_program/starbucks.md\n\n- Branch: master\n- Repository: codebygk/hackerone-bug-bounty-reports\n\n---\n\n## Reports in starbucks program:\n| S.No | Title | Bounty |\n| ---- | ----- | ------ |",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:39.238Z"
+        "enriched_at": "2026-12-19T05:57:48.286Z"
       },
-      "timestamp": "2026-12-11T16:08:40.345Z"
+      "timestamp": "2026-12-19T05:57:49.381Z"
     },
     "starbucks_china": {
       "intel": {
         "writeups": [
           {
-            "title": "Starbucks | Report #412481 - China - ecjobsdc.starbucks.com.cn html/shtml file upload vulnerability | HackerOne",
-            "url": "https://hackerone.com/reports/412481",
-            "snippet": "Starbucks | Report #412481 - China - ecjobsdc.starbucks.com.cn html/shtml file upload vulnerability | HackerOne\n\nChina - ecjobsdc.starbucks.com.cn html/shtml file upload vulnerability\n\nSummary by Star",
-            "published": "2018-09-21T00:00:00.000Z",
+            "title": "Starbucks China | Bounty Policy | HackerOne",
+            "url": "https://hackerone.com/starbucks_china",
+            "snippet": "Starbucks China | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirement\n\n1.0 or higher past-year Signal required, with use ",
+            "published": "2024-06-20T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "Starbucks | Report #881548 - Default credentials for the temporary POC site alipoc.stg.starbucks.com.cn permitted WAF bypass and RCE | HackerOne",
-            "url": "https://hackerone.com/reports/881548",
-            "snippet": "Starbucks | Report #881548 - Default credentials for the temporary POC site alipoc.stg.starbucks.com.cn permitted WAF bypass and RCE | HackerOne\n\nDefault credentials for the temporary POC site alipoc.",
-            "published": "2020-05-30T00:00:00.000Z",
+            "title": "Starbucks | Report #440629 - Starbucks China Android app cloud storage service leaks a credential. | HackerOne",
+            "url": "https://hackerone.com/reports/440629",
+            "snippet": "Starbucks | Report #440629 - Starbucks China Android app cloud storage service leaks a credential. | HackerOne\n\nStarbucks China Android app cloud storage service leaks a credential.\n\nSummary by Starbu",
+            "published": "2018-11-14T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "Starbucks | Report #715054 - China - IDOR on Reservation Staging/Non Production Site - https://reservation.stg.starbucks.com.cn | HackerOne",
-            "url": "https://hackerone.com/reports/715054",
-            "snippet": "Starbucks | Report #715054 - China - IDOR on Reservation Staging/Non Production Site - https://reservation.stg.starbucks.com.cn | HackerOne\n\nChina - IDOR on Reservation Staging/Non Production Site - h",
-            "published": "2019-10-16T00:00:00.000Z",
+            "title": "Starbucks | Report #500515 - XXE at ecjobs.starbucks.com.cn/retail/hxpublic_v6/hxdynamicpage6.aspx | HackerOne",
+            "url": "https://hackerone.com/reports/500515",
+            "snippet": "Starbucks | Report #500515 - XXE at ecjobs.starbucks.com.cn/retail/hxpublic_v6/hxdynamicpage6.aspx | HackerOne\n\nXXE at ecjobs.starbucks.com.cn/retail/hxpublic_v6/hxdynamicpage6.aspx\n\nSummary by Starbu",
+            "published": "2019-02-24T00:00:00.000Z",
             "score": 0
           }
         ],
@@ -2521,25 +2521,25 @@
             "score": 0
           },
           {
-            "title": "2023-05-04%EF%BC%9A%E7%AD%86%E8%A8%98%20samcurry%20%E7%9A%84%20Hacking%20Starbucks%20and%20Accessing%20Nearly%20100%20Million%20Customer%20Records.md",
-            "url": "https://github.com/flameddd/blog/blob/master/2023-05-04%EF%BC%9A%E7%AD%86%E8%A8%98%20samcurry%20%E7%9A%84%20Hacking%20Starbucks%20and%20Accessing%20Nearly%20100%20Million%20Customer%20Records.md",
-            "snippet": "# 2023-05-04%EF%BC%9A%E7%AD%86%E8%A8%98%20samcurry%20%E7%9A%84%20Hacking%20Starbucks%20and%20Accessing%20Nearly%20100%20Million%20Customer%20Records.md\n\n- Branch: master\n- Repository: flameddd/blog\n\n-",
+            "title": "results/based_on_program/starbucks.md",
+            "url": "https://github.com/gobeecode/bug-bounty-reports-hackerone/blob/master/results/based_on_program/starbucks.md",
+            "snippet": "# results/based_on_program/starbucks.md\n\n- Branch: master\n- Repository: codebygk/hackerone-bug-bounty-reports\n\n---\n\n## Reports in starbucks program:\n| S.No | Title | Bounty |\n| ---- | ----- | ------ |",
             "published": null,
             "score": 0
           },
           {
-            "title": "results/based_on_program/starbucks.md",
-            "url": "https://github.com/gobeecode/bug-bounty-reports-hackerone/blob/master/results/based_on_program/starbucks.md",
-            "snippet": "# results/based_on_program/starbucks.md\n\n- Branch: master\n- Repository: codebygk/hackerone-bug-bounty-reports\n\n---\n\n## Reports in starbucks program:\n| S.No | Title | Bounty |\n| ---- | ----- | ------ |",
+            "title": "tops_by_program/TOPSTARBUCKS.md",
+            "url": "https://github.com/marz-hunter/Hackerone-Report/blob/master/tops_by_program/TOPSTARBUCKS.md",
+            "snippet": "# tops_by_program/TOPSTARBUCKS.md\n\n- Branch: master\n- Repository: marz-hunter/Hackerone-Report\n\n---\n\nBack\n\nTop reports from Starbucks program at HackerOne:\n\n1. JumpCloud API Key leaked via Open Github",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:40.345Z"
+        "enriched_at": "2026-12-19T05:57:49.381Z"
       },
-      "timestamp": "2026-12-11T16:08:41.445Z"
+      "timestamp": "2026-12-19T05:57:50.853Z"
     },
     "syfe_bbp": {
       "intel": {
@@ -2555,7 +2555,7 @@
             "title": "Syfe | JF0x0r's Blog",
             "url": "https://juanfelipeoz.gitbook.io/notes/bug-bounty/syfe",
             "snippet": "Syfe | JF0x0r's Blog\n\n# 🫐 Syfe\n\nPa, me importa un qlo que sea informativo, igual es crecimiento pa mi si sabe. \n\n### Summary:\n\nAn Insecure Direct Object Reference (IDOR) vulnerability was discovered ",
-            "published": null,
+            "published": "2025-04-13T19:29:51.000Z",
             "score": 0
           },
           {
@@ -2583,40 +2583,40 @@
             "score": 0
           },
           {
-            "title": "Oracle Price Manipulation in RETH Derivative allows draining funds",
-            "url": "https://github.com/code-423n4/2023-03-asymmetry-findings/issues/601",
-            "snippet": "# Oracle Price Manipulation in RETH Derivative allows draining funds\n\n- State: closed\n- Author: code423n4\n- Created: 2023-03-30T02:43:58Z\n- Updated: 2023-04-22T09:32:37Z\n- Repository: code-423n4/2023-",
+            "title": "x100proof/kyberswap-exploit",
+            "url": "https://github.com/one-hundred-proof/kyberswap-exploit",
+            "snippet": "# x100proof/kyberswap-exploit\n\nPoC of KyberSwap double liquidity add exploit\n\n- Stars: 47\n- Forks: 11\n- Watchers: 47\n- Open issues: 0\n- Default branch: main\n- Created: 2023-04-13T02:53:25Z\n\n## Languag",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:41.445Z"
+        "enriched_at": "2026-12-19T05:57:50.853Z"
       },
-      "timestamp": "2026-12-11T16:08:42.476Z"
+      "timestamp": "2026-12-19T05:57:51.850Z"
     },
     "nba-public": {
       "intel": {
         "writeups": [
           {
-            "title": "HackerOne",
+            "title": "NBA Public Bug Bounty | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/nba-public",
-            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.svg)![Hackerone logo](data:image/",
-            "published": null,
+            "snippet": "NBA Public Bug Bounty | Bounty Policy | HackerOne\n\n## Program highlights\n\nClosed Scope\n\nOnly accepts reports based on the listed scope.\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor",
+            "published": "2026-05-11T00:00:00.000Z",
             "score": 0
           },
           {
             "title": "HackerOne",
-            "url": "https://hackerone.com/nba-public/scope_versions",
-            "snippet": "HackerOne\n\n## Scopes\n\nNBA Public Bug Bounty\n\nhttps://www.nba.com@nba\n\nThe National Basketball Association (NBA) is a global sports and media organization with the mission to inspire and connect people",
+            "url": "https://hackerone.com/nba-public/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on December 8, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www",
             "published": null,
             "score": 0
           },
           {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/nba-public/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
+            "title": "NBA Public Bug Bounty · published finding, BugRater",
+            "url": "https://bugrater.com/activity/298223",
+            "snippet": "NBA Public Bug Bounty · published finding, BugRater\n\n# $7,000 awarded on NBA Public Bug Bounty. \n\n## Everything HackerOne published about this\n\nProgram\n: NBA Public Bug Bounty In our directory, so it ",
             "published": null,
             "score": 0
           }
@@ -2631,60 +2631,53 @@
             "score": 0
           },
           {
-            "title": "leowcy/Proof-of-ESPN",
-            "url": "https://github.com/leowcy/Proof-of-ESPN",
-            "snippet": "# leowcy/Proof-of-ESPN\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2025-02-22T21:07:13Z\n\n## Languages\n\n- CSS\n- Dockerfile\n- JavaScript\n- Makefile\n- Nix\n- Py",
+            "title": "Overview · wyattowalsh/nbadb · GitHub",
+            "url": "https://github.com/wyattowalsh/nbadb/security",
+            "snippet": "Overview · wyattowalsh/nbadb · GitHub\n\n# Security Policy\n\n## Scope\n\nnbadb is an open-data ETL pipeline that processes publicly available NBA statistics. It does not handle user authentication, store p",
             "published": null,
             "score": 0
           },
           {
-            "title": "Overview · wyattowalsh/nbadb · GitHub",
-            "url": "https://github.com/wyattowalsh/nbadb/security",
-            "snippet": "Overview · wyattowalsh/nbadb · GitHub\n\n## Scope\n\nnbadb is an open-data ETL pipeline that processes publicly available NBA statistics. It does not handle user authentication, store personally identifia",
+            "title": "leowcy/Proof-of-ESPN",
+            "url": "https://github.com/leowcy/Proof-of-ESPN",
+            "snippet": "# leowcy/Proof-of-ESPN\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2025-02-22T21:07:13Z\n\n## Languages\n\n- CSS\n- Dockerfile\n- JavaScript\n- Makefile\n- Nix\n- Py",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:42.476Z"
+        "enriched_at": "2026-12-19T05:57:51.850Z"
       },
-      "timestamp": "2026-12-11T16:08:43.565Z"
+      "timestamp": "2026-12-19T05:57:52.954Z"
     },
     "circle-bbp": {
       "intel": {
         "writeups": [
-          {
-            "title": "Circle’s CCTP Noble Mint Bug — Asymmetric Research",
-            "url": "https://asymmetric.com/blog/circles-cctp-noble-mint-bug/",
-            "snippet": "Circle’s CCTP Noble Mint Bug — Asymmetric Research\n\nAugust 27, 2024 · 5 min read Vulnerability Research Blockchain Security\n\n# Circle’s CCTP Noble Mint Bug\n\nBy Ruslan Habalov\n\n## Intro\n\nWe privately d",
-            "published": "2024-08-27T00:00:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "Medium",
-            "url": "https://medium.com/@techverissimo/my-first-bug-bounty-finding-memory-dos-vulnerabilities-in-circles-arc-blockchain-consensus-engine-ab96f4f8d9f1",
-            "snippet": "Medium\n\nPress enter or click to view image in full size\n\n# My First Bug Bounty: Finding Memory DoS Vulnerabilities in Circle’s Arc Blockchain Consensus Engine\n\nVeríssimo\n\nApr 15, 2026\n\nA beginner’s jo",
-            "published": "2026-04-15T12:33:58.000Z",
-            "score": 0
-          },
           {
             "title": "Circle | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/circle-bbp",
             "snippet": "Circle | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Response Efficiency\n\nThis program's response efficiency is above 90%.\n\nSign",
             "published": "2026-04-15T00:00:00.000Z",
             "score": 0
+          },
+          {
+            "title": "Medium",
+            "url": "https://medium.com/@techverissimo/my-first-bug-bounty-finding-memory-dos-vulnerabilities-in-circles-arc-blockchain-consensus-engine-ab96f4f8d9f1",
+            "snippet": "Medium\n\n## Veríssimo\n\nTechnology its my passion 💛 Soft Engineer | CyberSec Enthusiast\n\nPress enter or click to view image in full size\n\n# My First Bug Bounty: Finding Memory DoS Vulnerabilities in Ci",
+            "published": "2026-04-15T12:33:58.000Z",
+            "score": 0
+          },
+          {
+            "title": "Circle’s CCTP Noble Mint Bug — Asymmetric Research",
+            "url": "https://asymmetric.com/blog/circles-cctp-noble-mint-bug/",
+            "snippet": "Circle’s CCTP Noble Mint Bug — Asymmetric Research\n\nAugust 27, 2024 · 5 min read Vulnerability Research Blockchain Security\n\n# Circle’s CCTP Noble Mint Bug\n\nBy Ruslan Habalov\n\n## Intro\n\nWe privately d",
+            "published": "2024-08-27T00:00:00.000Z",
+            "score": 0
           }
         ],
         "twitter": [],
         "github": [
-          {
-            "title": "past/2022/README.md",
-            "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/main/past/2022/README.md",
-            "snippet": "# past/2022/README.md\n\n- Branch: main\n- Repository: SunWeb3Sec/DeFiHackLabs\n\n---\n\n# DeFi Hacks Reproduce - Foundry\n\n## 2022 - List of Past DeFi Incidents\n\n129 incidents included.\n\n20221230 DFS\n\n202212",
-            "published": null,
-            "score": 0
-          },
           {
             "title": "src/test/2026-08/AllbridgeCCTP_exp.sol",
             "url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/main/src/test/2026-08/AllbridgeCCTP_exp.sol",
@@ -2698,13 +2691,20 @@
             "snippet": "# 2022-08-Circle_exp2/test/Circle_exp2.sol\n\n- Branch: main\n- Repository: sanbir/evm-hack-registry\n\n---\n\n// SPDX-License-Identifier: UNLICENSED\npragma solidity ^0.8.15;\n\n// Synthetic standalone exploit",
             "published": null,
             "score": 0
+          },
+          {
+            "title": "herryliston/solana-gateway-replay-poc",
+            "url": "https://github.com/herryliston/solana-gateway-replay-poc",
+            "snippet": "# herryliston/solana-gateway-replay-poc\n\nProof of Concept and CI for replay vulnerability in Circle solana-gateway-contracts (gateway_minter)\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Li",
+            "published": null,
+            "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:43.565Z"
+        "enriched_at": "2026-12-19T05:57:52.954Z"
       },
-      "timestamp": "2026-12-11T16:08:44.648Z"
+      "timestamp": "2026-12-19T05:57:54.010Z"
     },
     "varonis": {
       "intel": {
@@ -2717,22 +2717,29 @@
             "score": 0
           },
           {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/varonis/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
+            "title": "Bug bounty writeups // FAKERADAR",
+            "url": "https://radar.dimaverov.com/writeups?program=hackerone%3Avaronis&sort=top",
+            "snippet": "Bug bounty writeups // FAKERADAR\n\n# READ THE LOGS\n\nBug bounty writeups from Medium, Infosec Writeups, r/bugbounty, Standoff 365 disclosed reports and the pentester.land archive, linked to the programs",
             "published": null,
             "score": 0
           },
           {
-            "title": "Data Theft in Salesforce: Manipulating Public Links | Varonis",
-            "url": "https://www.varonis.com/blog/manipulating-salesforce-public-links",
-            "snippet": "Data Theft in Salesforce: Manipulating Public Links | Varonis\n\n# Data Theft in Salesforce: Manipulating Public Links\n\nVaronis Threat Labs uncovered a vulnerability in Salesforce's public link feature ",
-            "published": "2024-09-16T00:00:00.000Z",
+            "title": "RovoBlast: How One Click Triggered Atlassian’s AI Assistant to Leak Data | Varonis",
+            "url": "https://www.varonis.com/blog/rovoblast",
+            "snippet": "RovoBlast: How One Click Triggered Atlassian’s AI Assistant to Leak Data | Varonis\n\n# RovoBlast: How One Click Triggered Atlassian’s AI Assistant to Leak Data\n\nWith access to Jira, Confluence, Microso",
+            "published": "2026-08-07T00:00:00.000Z",
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
+          {
+            "title": "topics/zero-click-exfil.md",
+            "url": "https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive/blob/main/topics/zero-click-exfil.md",
+            "snippet": "# topics/zero-click-exfil.md\n\n- Branch: main\n- Repository: Continuum-AI-Corp/Orca-AI-Incident-Archive\n\n---\n\n# Topic · Zero-click data exfiltration chain (IPI + EXFIL)\n\nrecords type\n\n> The prose on thi",
+            "published": null,
+            "score": 0
+          },
           {
             "title": "README.md",
             "url": "https://github.com/ThirdKeyAI/AgentNull/blob/main/README.md",
@@ -2741,58 +2748,51 @@
             "score": 0
           },
           {
-            "title": "TalEliyahu/AI-Security-Newsletter",
-            "url": "https://github.com/TalEliyahu/AI-Security-Newsletter",
-            "snippet": "# TalEliyahu/AI-Security-Newsletter\n\nAI Security Newsletter - A monthly digest of AI security research, insights, reports, upcoming events, and tools & resources\n\n- Stars: 47\n- Forks: 5\n- Watchers: 47",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "atomics/T1546/T1546.md",
-            "url": "https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1546/T1546.md",
-            "snippet": "# atomics/T1546/T1546.md\n\n- Branch: master\n- Repository: redcanaryco/atomic-red-team\n\n---\n\n# T1546 - Event Triggered Execution\n\n## Description from ATT&CK\n\n> Adversaries may establish persistence and/",
+            "title": "chaksaray/awesome-ai-agent-incidents",
+            "url": "https://github.com/chaksaray/awesome-ai-agent-incidents",
+            "snippet": "# chaksaray/awesome-ai-agent-incidents\n\nA curated corpus of incidents, attack vectors, failure modes, and defensive tools for autonomous AI agents.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: ",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:44.649Z"
+        "enriched_at": "2026-12-19T05:57:54.010Z"
       },
-      "timestamp": "2026-12-11T16:08:45.749Z"
+      "timestamp": "2026-12-19T05:57:55.067Z"
     },
     "klarna": {
       "intel": {
         "writeups": [
           {
+            "title": "HackerOne",
+            "url": "https://hackerone.com/klarna/policy_scopes",
+            "snippet": "HackerOne\n\nBounty updated Sep 15, 2026| Scope updated Aug 12, 2026 View changes\n\n### Most Valuable Assets\n\nLow$175 – $300 Avg. bounty n/a 9.26% submissions\n\nMedium$750 – $1,000 Avg. bounty $852 48.15%",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "Coordinated Security & Privacy Disclosure, Final Report – Klarna for Android (com.myklarnamobile)",
+            "url": "https://rfi-irfos.com/reports/klarna-2026.pdf",
+            "snippet": "## Coordinated Security & Privacy\n\n## Disclosure, Final Report\n\n### Klarna for Android (com.myklarnamobile)\n\nLicensed EU bank, a bug-bounty-only stance repeated three times in one day, a Swedish DPA r",
+            "published": null,
+            "score": 0
+          },
+          {
             "title": "Klarna | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/klarna",
+            "url": "https://hackerone.com/klarna?type=team",
             "snippet": "Klarna | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requir",
-            "published": "2026-12-03T00:00:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "Responsible Disclosure Klarna.com",
-            "url": "https://www.klarna.com/international/responsible-disclosure/",
-            "snippet": "Responsible Disclosure Klarna.com\n\n# Tell us about it!\n\n At Klarna, we take security issues seriously and constantly strive to achieve the highest possible security and quality. Despite this, an error",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/klarna/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
-            "published": null,
+            "published": "2026-12-16T00:00:00.000Z",
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
           {
-            "title": "The Klarna for WooCommerce plugin for WordPress is... · CVE-2026-110590 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-7VPQ-X8HH-4W5F",
-            "snippet": "The Klarna for WooCommerce plugin for WordPress is... · CVE-2026-110590 · GitHub Advisory Database · GitHub\n\n# The Klarna for WooCommerce plugin for WordPress is... \n\n High severity Unreviewed \n\n Publ",
-            "published": "2026-10-16T00:00:00.000Z",
+            "title": "Missing Authorization vulnerability in Klarna Klarna... · CVE-2024-30477 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-fvj3-jc98-5xq5",
+            "snippet": "Missing Authorization vulnerability in Klarna Klarna... · CVE-2024-30477 · GitHub Advisory Database · GitHub\n\n# Missing Authorization vulnerability in Klarna Klarna... \n\n Moderate severity Unreviewed ",
+            "published": "2024-03-29T00:00:00.000Z",
             "score": 0
           },
           {
@@ -2803,33 +2803,33 @@
             "score": 0
           },
           {
-            "title": "Insertion of Sensitive Information Into Debugging Code... · CVE-2025-58598 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-prj4-jp6f-vpf4",
-            "snippet": "Insertion of Sensitive Information Into Debugging Code... · CVE-2025-58598 · GitHub Advisory Database · GitHub\n\n# Insertion of Sensitive Information Into Debugging Code... \n\n Moderate severity Unrevie",
-            "published": "2025-09-03T00:00:00.000Z",
+            "title": "The Klarna for WooCommerce plugin for WordPress is... · CVE-2026-110590 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-7vpq-x8hh-4w5f",
+            "snippet": "The Klarna for WooCommerce plugin for WordPress is... · CVE-2026-110590 · GitHub Advisory Database · GitHub\n\n# The Klarna for WooCommerce plugin for WordPress is... \n\n High severity Unreviewed \n\n Publ",
+            "published": "2026-10-16T00:00:00.000Z",
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:45.749Z"
+        "enriched_at": "2026-12-19T05:57:55.067Z"
       },
-      "timestamp": "2026-12-11T16:08:46.795Z"
+      "timestamp": "2026-12-19T05:57:56.174Z"
     },
     "unico_idtech": {
       "intel": {
         "writeups": [
           {
-            "title": "HackerOne",
+            "title": "Unico IDtech | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/unico_idtech",
-            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n‌‌‌\n\n‌‌‌‌‌\n\n‌‌\n\n‌‌\n\n‌‌‌‌‌\n\n‌‌‌\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.s",
+            "snippet": "Unico IDtech | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Res",
             "published": "2026-11-24T00:00:00.000Z",
             "score": 0
           },
           {
             "title": "HackerOne",
-            "url": "https://hackerone.com/unico_idtech/scope_versions",
-            "snippet": "HackerOne\n\n## Scopes\n\nNovember 24, 2026, 8:45pm UTC\n\n| Type | Identifier | Max. Severity | In Scope | Bounty |\n| --- | --- | --- | --- | --- |\n| Domain | unico.io | Critical | Yes | Yes |\n\nChanges are",
+            "url": "https://hackerone.com/unico_idtech/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on November 24, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| hu",
             "published": null,
             "score": 0
           },
@@ -2867,9 +2867,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:46.795Z"
+        "enriched_at": "2026-12-19T05:57:56.174Z"
       },
-      "timestamp": "2026-12-11T16:08:47.835Z"
+      "timestamp": "2026-12-19T05:57:57.254Z"
     },
     "wallet_on_telegram": {
       "intel": {
@@ -5200,17 +5200,17 @@
             "score": 0
           },
           {
-            "title": "Responsible Disclosure Policy | Notion",
-            "url": "https://notion.notion.site/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c",
-            "snippet": "Responsible Disclosure Policy | Notion\n\nLast updated: November 12, 2025\n\nNotion Labs, Inc. looks forward to working with the security community to find security vulnerabilities in order to keep our bu",
+            "title": "Bug Bounty | Notion Trust Center",
+            "url": "https://trust.notion.com/bug-bounty",
+            "snippet": "Bug Bounty | Notion Trust Center\n\n# Notion Trust Center\n\nNotion's security and compliance program is built on transparency, trust, and enterprise-grade protection. Explore our certifications, security",
             "published": null,
             "score": 0
           },
           {
-            "title": "Notion AI: Data Exfiltration | PromptArmor",
-            "url": "https://www.promptarmor.com/resources/notion-ai-unpatched-data-exfiltration",
-            "snippet": "Notion AI: Data Exfiltration | PromptArmor\n\n# Notion AI: Data Exfiltration\n\nUPDATE Jan 8th: It seems our initial disclosure was triaged by the HackerOne team before it reached the Notion team. Once No",
-            "published": "2026-01-09T00:00:00.000Z",
+            "title": "Notion Labs, Inc. | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/notion/hacktivity",
+            "snippet": "Notion Labs, Inc. | Hacktivity | HackerOne\n\nHacktivity\n\nNotion Labs, Inc.\n\n$75\n\nBug reported by\n\nakihi\n\nwas resolved\n\nabout 1 month ago\n\n$75\n\nNotion Labs, Inc.\n\nBug reported by\n\nxsky\n\nwas resolved\n\nab",
+            "published": null,
             "score": 0
           }
         ],
@@ -5240,9 +5240,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:48.969Z"
+        "enriched_at": "2026-12-19T05:57:58.329Z"
       },
-      "timestamp": "2026-12-11T16:08:50.106Z"
+      "timestamp": "2026-12-19T05:57:59.520Z"
     },
     "mpesa": {
       "intel": {
@@ -6525,35 +6525,28 @@
         "writeups": [
           {
             "title": "Walt.io | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/walt_io?type=team",
+            "url": "https://hackerone.com/walt_io",
             "snippet": "Walt.io | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Response",
             "published": "2025-05-20T00:00:00.000Z",
             "score": 0
           },
           {
-            "title": "Policy · Walt.io · HuntDeck",
-            "url": "https://huntdeck.io/changes/12164",
-            "snippet": "Policy · Walt.io · HuntDeck\n\n# Policy edited\n\nH1 Walt.io\n\n · 2026-11-10 11:59 UTC (25d ago) · all policy and reward changes\n\n## Changes +38 −7 lines\n\n− Walt (ex Wallet on Telegram) looks forward to wo",
+            "title": "Walt.io bug bounty program (HackerOne): scope, payouts and stats",
+            "url": "https://huntdeck.io/programs/hackerone/walt_io",
+            "snippet": "Walt.io bug bounty program (HackerOne): scope, payouts and stats\n\n# Walt.io\n\nBBP\n\nHackerOne walt_io launched 2025-05-01 scope checked 4h ago\n\nBurp / ZAP / Caido\n\nBurp scope ZAP context Caido scope\n\nLe",
             "published": null,
             "score": 0
           },
           {
-            "title": "Walt.io bug bounty program (HackerOne): scope, payouts and stats",
-            "url": "https://huntdeck.io/programs/hackerone/walt_io",
-            "snippet": "Walt.io bug bounty program (HackerOne): scope, payouts and stats\n\n# Walt.io\n\nBBP\n\nHackerOne walt_io launched 2025-05-01 scope checked 14h ago\n\nBurp / ZAP / Caido\n\nBurp scope ZAP context Caido scope\n\nL",
+            "title": "HackerOne",
+            "url": "https://hackerone.com/walt_io/policy_scopes",
+            "snippet": "HackerOne\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| wallettg.net | Domain | In scope | Critical | Eligib",
             "published": null,
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
-          {
-            "title": "Unauthenticated arbitrary file read and SSRF via file:// in verifier-api2 POST /vical/fetch · Advisory · walt-id/waltid-identity · GitHub",
-            "url": "https://github.com/walt-id/waltid-identity/security/advisories/GHSA-jxqj-g9r5-7323",
-            "snippet": "Unauthenticated arbitrary file read and SSRF via file:// in verifier-api2 POST /vical/fetch · Advisory · walt-id/waltid-identity · GitHub\n\n# Unauthenticated arbitrary file read and SSRF via file:// in",
-            "published": "2026-12-02T00:00:00.000Z",
-            "score": 0
-          },
           {
             "title": "Unauthenticated SSRF in Wallet API v2 resolve-offer endpoint yields cloud IAM credentials · Advisory · walt-id/waltid-identity · GitHub",
             "url": "https://github.com/walt-id/waltid-identity/security/advisories/GHSA-pq2g-f62f-4j99",
@@ -6562,18 +6555,25 @@
             "score": 0
           },
           {
-            "title": "issuer-api2 management API needs no authentication and returns the issuer's private signing key and live pre-authorized codes · Advisory · walt-id/waltid-identity · GitHub",
-            "url": "https://github.com/walt-id/waltid-identity/security/advisories/GHSA-q6g2-4777-w742",
-            "snippet": "issuer-api2 management API needs no authentication and returns the issuer's private signing key and live pre-authorized codes · Advisory · walt-id/waltid-identity · GitHub\n\n# issuer-api2 management AP",
+            "title": "Unauthenticated arbitrary file read and SSRF via file:// in verifier-api2 POST /vical/fetch · Advisory · walt-id/waltid-identity · GitHub",
+            "url": "https://github.com/walt-id/waltid-identity/security/advisories/GHSA-jxqj-g9r5-7323",
+            "snippet": "Unauthenticated arbitrary file read and SSRF via file:// in verifier-api2 POST /vical/fetch · Advisory · walt-id/waltid-identity · GitHub\n\n# Unauthenticated arbitrary file read and SSRF via file:// in",
             "published": "2026-12-02T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "iphelix/euler-exploit-poc",
+            "url": "https://github.com/iphelix/euler-exploit-poc",
+            "snippet": "# iphelix/euler-exploit-poc\n\n- Stars: 52\n- Forks: 1\n- Watchers: 52\n- Open issues: 0\n- License: GNU Lesser General Public License v3.0\n- Default branch: main\n- Created: 2023-04-18T23:01:58Z\n- Fork: yes",
+            "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-11T16:08:47.835Z"
+        "enriched_at": "2026-12-19T05:57:57.255Z"
       },
-      "timestamp": "2026-12-11T16:08:48.969Z"
+      "timestamp": "2026-12-19T05:57:58.328Z"
     },
     "omarchy": {
       "intel": {
@@ -6851,5 +6851,5 @@
       "timestamp": "2026-12-16T12:07:55.923Z"
     }
   },
-  "lastRun": "2026-12-18T06:20:14.773Z"
+  "lastRun": "2026-12-19T05:57:59.521Z"
 }
