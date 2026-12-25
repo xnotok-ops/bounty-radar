@@ -1789,10 +1789,10 @@
             "score": 0
           },
           {
-            "title": "Medium",
-            "url": "https://medium.com/@manugowdahd896/cyber-security-assessment-ad806a0aa307",
-            "snippet": "Medium\n\n# Cyber security assessment\n\nManugowdahd\n\nMar 13, 2026\n\n## Bug Bounty Program Report\n\nProgram Name: Meesho Bug Bounty Program\n\nPlatform: HackerOne Company: Meesho\n\nPress enter or click to view",
-            "published": "2026-03-13T09:41:36.000Z",
+            "title": "Meesho | Updates | HackerOne",
+            "url": "https://hackerone.com/meesho_bbp/updates",
+            "snippet": "Meesho | Updates | HackerOne\n\n2026-09-16\n\nSeptember 16th, 2026 (3 months ago)\n\nGreetings Researchers,\n\nWe wanted to notify you that we have updated the test credentials for the Meesho Bug Bounty Progr",
+            "published": null,
             "score": 0
           }
         ],
@@ -1822,9 +1822,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:01.434Z"
+        "enriched_at": "2026-12-25T07:29:10.609Z"
       },
-      "timestamp": "2026-12-18T06:20:02.678Z"
+      "timestamp": "2026-12-25T07:29:11.899Z"
     },
     "braze_inc": {
       "intel": {
@@ -1844,9 +1844,9 @@
             "score": 0
           },
           {
-            "title": "Braze, Inc. bug bounty program (HackerOne): scope, payouts and stats",
-            "url": "https://huntdeck.io/programs/hackerone/braze_inc",
-            "snippet": "Braze, Inc. bug bounty program (HackerOne): scope, payouts and stats\n\n# Braze, Inc.\n\nBBP\n\nHackerOne braze_inc launched 2025-05-07 scope checked 5h ago\n\nBurp / ZAP / Caido\n\n Burp scope ZAP context Caid",
+            "title": "Braze, Inc. bug bounty program: payouts, scope, response times | BugRater",
+            "url": "https://bugrater.com/programs/braze-inc",
+            "snippet": "Braze, Inc. bug bounty program: payouts, scope, response times | BugRater\n\n In brief. Braze, Inc. is a bug bounty program on HackerOne. Its critical reports have paid an average of $1,000 across 8 rep",
             "published": null,
             "score": 0
           }
@@ -1854,32 +1854,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "Overview · bma342/capacitor-braze · GitHub",
-            "url": "https://github.com/bma342/capacitor-braze/security",
-            "snippet": "Overview · bma342/capacitor-braze · GitHub\n\n# Security Model — capacitor-braze\n\n> The plugin's complete security posture. Read alongside `PLAN.md` (strategy) and `SDK_SURFACE.md` (capability catalog).",
-            "published": "2026-09-22T00:00:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "GitHub - braze-inc/chatgpt-apps-braze-integration: An example Braze integration for ChatGPT Apps · GitHub",
-            "url": "https://github.com/braze-inc/chatgpt-apps-braze-integration/tree/main",
-            "snippet": "GitHub - braze-inc/chatgpt-apps-braze-integration: An example Braze integration for ChatGPT Apps · GitHub\n\n## Folders and files\n\n| Name | Name | Last commit message | Last commit date |\n| --- | --- | ",
+            "title": "mdrakiburrahman/braze-poc",
+            "url": "https://github.com/mdrakiburrahman/braze-poc",
+            "snippet": "# mdrakiburrahman/braze-poc\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2020-11-06T21:17:43Z\n\n## Languages\n\n- HTML\n\n## Top Contributors\n\n- mdrakiburrahman (",
             "published": null,
             "score": 0
           },
           {
-            "title": "0xMarcio/pocindex",
-            "url": "https://github.com/0xMarcio/pocindex",
-            "snippet": "# 0xMarcio/pocindex\n\nSearch public CVE proof-of-concept exploits from GitHub, Nuclei, ExploitDB, Metasploit and Vulhub, with CVSS, EPSS and CISA KEV context.\n\n- Stars: 1623\n- Forks: 191\n- Watchers: 16",
+            "title": "Braze",
+            "url": "https://github.com/braze-inc",
+            "snippet": "# Braze\n\nBraze, Inc.\n\n- Login: braze-inc\n- Location: New York City\n- Blog: https://braze.com\n- Email: admin@braze.com\n- Public repos: 143\n- Followers: 187\n- Verified: yes\n- Created: 2017-10-16T14:40:4",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "braze-inc/braze-examples",
+            "url": "https://github.com/braze-inc/braze-examples",
+            "snippet": "# braze-inc/braze-examples\n\nSample code from Braze and our community\n\n- Stars: 1\n- Forks: 8\n- Watchers: 1\n- Open issues: 1\n- License: Other\n- Default branch: main\n- Created: 2022-09-23T21:08:30Z\n\n## L",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:02.678Z"
+        "enriched_at": "2026-12-25T07:29:11.900Z"
       },
-      "timestamp": "2026-12-18T06:20:03.884Z"
+      "timestamp": "2026-12-25T07:29:13.122Z"
     },
     "kong": {
       "intel": {
@@ -1940,15 +1940,8 @@
       "intel": {
         "writeups": [
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/whoop_bug_bounty",
-            "snippet": "HackerOne\n\ncollapse menu\n\nSecurity page\n\n‌‌‌\n\n‌‌‌‌‌\n\n‌‌\n\n‌‌\n\n‌‌‌‌‌\n\n‌‌‌\n\n© HackerOne\n\nHackerOne\n[Skip to main content >](#main-content)\n[![Hackerone logo](/assets/static/hackerone_full_logo-FDENxp8i.s",
-            "published": "2025-02-26T00:00:00.000Z",
-            "score": 0
-          },
-          {
             "title": "Whoop Bug Bounty | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/whoop_bug_bounty?type=team",
+            "url": "https://hackerone.com/whoop_bug_bounty",
             "snippet": "Whoop Bug Bounty | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSig",
             "published": "2025-02-26T00:00:00.000Z",
             "score": 0
@@ -1958,6 +1951,13 @@
             "url": "https://cyphernova1337.medium.com/unveiling-a-covert-redirect-the-unicode-vulnerability-in-whoop-coms-infrastructure-45303d5c7208",
             "snippet": "Medium\n\n# Unveiling a Covert Redirect: The Unicode Vulnerability in Whoop.com’s Infrastructure\n\nCypherNova1337\n\nJul 25, 2025\n\nPress enter or click to view image in full size\n\nAs an ethical hacker dedi",
             "published": "2025-07-25T13:55:31.000Z",
+            "score": 0
+          },
+          {
+            "title": "Whoop Bug Bounty bug bounty program: payouts, scope, response times | BugRater",
+            "url": "https://bugrater.com/programs/whoop-bug-bounty",
+            "snippet": "Whoop Bug Bounty bug bounty program: payouts, scope, response times | BugRater\n\n In brief. Whoop Bug Bounty is a bug bounty program on HackerOne. Its critical reports have paid an average of $3,000 ac",
+            "published": null,
             "score": 0
           }
         ],
@@ -1987,9 +1987,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:05.080Z"
+        "enriched_at": "2026-12-25T07:29:14.356Z"
       },
-      "timestamp": "2026-12-18T06:20:06.295Z"
+      "timestamp": "2026-12-25T07:29:15.577Z"
     },
     "hubspot": {
       "intel": {
@@ -2002,17 +2002,17 @@
             "score": 0
           },
           {
+            "title": "Medium",
+            "url": "https://cao-cao.medium.com/my-very-first-bug-finding-bac-in-hubspot-5964dec7ade5",
+            "snippet": "Medium\n\n## CaoCao\n\nHello I am CaoCao, a security researcher from Nepal\n\n# My very first bug : Finding BAC in Hubspot\n\nCaoCao\n\nMar 5, 2026\n\nHello, everynyan! How are you? Fine, thank you 😄\n\nPress ente",
+            "published": "2026-03-05T20:07:56.000Z",
+            "score": 0
+          },
+          {
             "title": "HubSpot Full Account Takeover in Bug Bounty | bugbounty.wiki",
             "url": "https://bugbounty.wiki/r/hubspot-full-account-takeover-in-bug-bounty",
             "snippet": "HubSpot Full Account Takeover in Bug Bounty | bugbounty.wiki\n\n# HubSpot Full Account Takeover in Bug Bounty\n\nThe forgot-password endpoint accepted an undocumented 'href' parameter that was used to bui",
             "published": null,
-            "score": 0
-          },
-          {
-            "title": "Unrestricted File Upload → Stored XSS on HubSpot.com – HackerInside",
-            "url": "https://hackerinside.me/unrestricted-file-upload-on-hubspot/",
-            "snippet": "Unrestricted File Upload → Stored XSS on HubSpot.com – HackerInside\n\n# Unrestricted File Upload → Stored XSS on HubSpot.com\n\n A Anas Mahmood · February 12, 2021 · 6 min read · bug bounty writeups \n\n//",
-            "published": "2021-02-12T00:00:00.000Z",
             "score": 0
           }
         ],
@@ -2026,10 +2026,10 @@
             "score": 0
           },
           {
-            "title": "dast/vulnerabilities/xss/csp-bypass/hubspot-forms-csp-bypass.yaml",
-            "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/dast/vulnerabilities/xss/csp-bypass/hubspot-forms-csp-bypass.yaml",
-            "snippet": "# dast/vulnerabilities/xss/csp-bypass/hubspot-forms-csp-bypass.yaml\n\n- Branch: main\n- Repository: projectdiscovery/nuclei-templates\n\n---\n\nid: hubspot-forms-csp-bypass\n\ninfo:\n name: Content-Security-Po",
-            "published": null,
+            "title": "The HubSpot – CRM, Email Marketing, Live Chat, Forms &... · CVE-2024-5879 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/ghsa-3826-h8f4-w96h",
+            "snippet": "The HubSpot – CRM, Email Marketing, Live Chat, Forms &... · CVE-2024-5879 · GitHub Advisory Database · GitHub\n\n# The HubSpot – CRM, Email Marketing, Live Chat, Forms &... \n\n Moderate severity Unreview",
+            "published": "2024-08-30T00:00:00.000Z",
             "score": 0
           },
           {
@@ -2042,9 +2042,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:06.295Z"
+        "enriched_at": "2026-12-25T07:29:15.578Z"
       },
-      "timestamp": "2026-12-18T06:20:07.580Z"
+      "timestamp": "2026-12-25T07:29:16.786Z"
     },
     "oppo_bbp": {
       "intel": {
@@ -2057,29 +2057,22 @@
             "score": 0
           },
           {
-            "title": "OPPO — Stealing a Verification Ticket via Unvalidated MessagePort Adoption · Wahyudi",
-            "url": "https://wahyudi.dev/disclosures/unvalidated-messageport-adoption/",
-            "snippet": "OPPO — Stealing a Verification Ticket via Unvalidated MessagePort Adoption · Wahyudi\n\n# OPPO — Stealing a Verification Ticket via Unvalidated MessagePort Adoption\n\nSep 15, 2026· 3 min read\n\nOPPO's ste",
-            "published": "2026-09-15T00:00:00.000Z",
+            "title": "Arbitrary thread deletion on c.realme.com · OPPO · Report #869705 · Bug Bounty Reports",
+            "url": "https://0day.krsecurity.net/reports/r/869705",
+            "snippet": "Arbitrary thread deletion on c.realme.com · OPPO · Report #869705 · Bug Bounty Reports\n\n# Arbitrary thread deletion on c.realme.com\n\n$600 Unrated Insecure Direct Object Reference Insecure Direct Objec",
+            "published": null,
             "score": 0
           },
           {
             "title": "HackerOne",
             "url": "https://hackerone.com/oppo_bbp/policy_scopes",
-            "snippet": "HackerOne\n\nBounty updated Dec 15, 2026| Scope updated May 18, 2026 View changes\n\n### Extremely High Level\n\nIn scope\n\nLow$7 – $15 Avg. bounty $32 41.46% submissions\n\nMedium$40 – $70 Avg. bounty $228 31",
+            "snippet": "HackerOne\n\nBounty updated Dec 15, 2026| Scope updated Dec 22, 2026 View changes\n\n### Extremely High Level\n\nIn scope\n\nLow$7 – $15 Avg. bounty $32 42.86% submissions\n\nMedium$40 – $70 Avg. bounty $164 30",
             "published": null,
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
-          {
-            "title": "yijiacloud/GhostLock-OPPO-PCKM00",
-            "url": "https://github.com/yijiacloud/GhostLock-OPPO-PCKM00",
-            "snippet": "# yijiacloud/GhostLock-OPPO-PCKM00\n\nCVE-2026-43499 GhostLock futex UAF LPE PoC for OPPO PCKM00 (SM6150) / Linux 4.14.180\n\n- Stars: 19\n- Forks: 3\n- Watchers: 19\n- Open issues: 1\n- License: Apache Licen",
-            "published": null,
-            "score": 0
-          },
           {
             "title": "MidPanda/GhostLock-for-PKJ110",
             "url": "https://github.com/MidPanda/GhostLock-for-PKJ110",
@@ -2093,13 +2086,20 @@
             "snippet": "# tw0m8/oppo-jailbreak\n\nOPPO Jailbreak — one-tap temporary root for locked-bootloader OPPO/ColorOS phones (app: RootNow). Verified on OPPO Find X8s, latest ColorOS 17, mid-Nov 2026.\n\n- Stars: 3\n- Fork",
             "published": null,
             "score": 0
+          },
+          {
+            "title": "yijiacloud/GhostLock-OPPO-PCKM00",
+            "url": "https://github.com/yijiacloud/GhostLock-OPPO-PCKM00",
+            "snippet": "# yijiacloud/GhostLock-OPPO-PCKM00\n\nCVE-2026-43499 GhostLock futex UAF LPE PoC for OPPO PCKM00 (SM6150) / Linux 4.14.180\n\n- Stars: 19\n- Forks: 3\n- Watchers: 19\n- Open issues: 1\n- License: Apache Licen",
+            "published": null,
+            "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:07.580Z"
+        "enriched_at": "2026-12-25T07:29:16.786Z"
       },
-      "timestamp": "2026-12-18T06:20:08.799Z"
+      "timestamp": "2026-12-25T07:29:18.051Z"
     },
     "1password_ctf": {
       "intel": {
@@ -2215,6 +2215,13 @@
       "intel": {
         "writeups": [
           {
+            "title": "The Browser Company of NYC | Bounty Policy | HackerOne",
+            "url": "https://hackerone.com/bcny",
+            "snippet": "The Browser Company of NYC | Bounty Policy | HackerOne\n\n## Introduction\n\nAt The Browser Company of New York, we care deeply about safeguarding the security and privacy of everyone who uses our product",
+            "published": "2026-10-22T00:00:00.000Z",
+            "score": 0
+          },
+          {
             "title": "HackerOne",
             "url": "https://hackerone.com/bcny/policy_scopes",
             "snippet": "HackerOne\n\nView changes (Last updated on October 22, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update |\n| --- | --- | --- | --- | --- | --- |\n| thebrowser.company | Domain ",
@@ -2222,17 +2229,10 @@
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/bcny/policy_versions",
-            "snippet": "HackerOne\n\n## Policy versions\n\nIndex: bcny.policy =================================================================== --- bcny.policy @ 2026-09-22T19:39:26.066Z +++ bcny.policy @ 2026-10-22T15:55:01.6",
-            "published": null,
-            "score": 0
-          },
-          {
             "title": "The Browser Company of NYC | Updates | HackerOne",
             "url": "https://hackerone.com/bcny/updates",
             "snippet": "The Browser Company of NYC | Updates | HackerOne\n\n2026-10-22\n\nOctober 22nd, 2026 (2 months ago)\n\nHi researchers, \n\nToday we announced that Arc is being sunset: https://arc.net/. \n\nArc on Mac, Arc on W",
-            "published": null,
+            "published": "2026-10-22T00:00:00.000Z",
             "score": 0
           }
         ],
@@ -2253,18 +2253,18 @@
             "score": 0
           },
           {
-            "title": "The Browser Company",
-            "url": "https://github.com/TheBrowserCompany",
-            "snippet": "# The Browser Company\n\n- Login: thebrowsercompany\n- Location: New York, NY\n- Blog: https://thebrowser.company\n- Public repos: 78\n- Followers: 1406\n- Verified: yes\n- Created: 2019-08-01T23:24:39Z\n\n## T",
+            "title": "wgcv/LLM-Injection-Arc-browser",
+            "url": "https://github.com/wgcv/LLM-Injection-Arc-browser",
+            "snippet": "# wgcv/LLM-Injection-Arc-browser\n\nProof of Concept with LLMs using Indirect Prompt Injection\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: GNU General Public License v3.0\n- Homepage",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:08.799Z"
+        "enriched_at": "2026-12-25T07:29:18.051Z"
       },
-      "timestamp": "2026-12-18T06:20:10.039Z"
+      "timestamp": "2026-12-25T07:29:19.310Z"
     },
     "verily_life_sciences": {
       "intel": {
@@ -2284,9 +2284,9 @@
             "score": 0
           },
           {
-            "title": "Verily Life Sciences | Hacktivity | HackerOne",
-            "url": "https://hackerone.com/verily_life_sciences/hacktivity",
-            "snippet": "Verily Life Sciences | Hacktivity | HackerOne\n\nHacktivity\n\nVerily Life Sciences\n\nBug reported by\n\nexploitmsf\n\nwas resolved\n\nabout 1 month ago\n\nVerily Life Sciences\n\nBug reported by\n\nariverapoblet\n\nand",
+            "title": "Verily Life Sciences bug bounty program: payouts, scope, response times | BugRater",
+            "url": "https://bugrater.com/programs/verily-life-sciences",
+            "snippet": "Verily Life Sciences bug bounty program: payouts, scope, response times | BugRater\n\n In brief. Verily Life Sciences is a bug bounty program on HackerOne. Bounties range from $100 to $10,000. It receiv",
             "published": null,
             "score": 0
           }
@@ -2294,32 +2294,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "manojxshrestha/sqli-hunter",
-            "url": "https://github.com/manojxshrestha/sqli-hunter",
-            "snippet": "# manojxshrestha/sqli-hunter\n\n🕵️ Automated web recon and vulnerability hunter\n\n- Stars: 4\n- Forks: 1\n- Watchers: 4\n- Open issues: 0\n- License: MIT License\n- Default branch: main\n- Created: 2025-03-14",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "163f70c815ae0764e79829b1f1a4b5da",
-            "url": "https://gist.github.com/atpeny/163f70c815ae0764e79829b1f1a4b5da",
-            "snippet": "# 163f70c815ae0764e79829b1f1a4b5da\n\n- Owner: atpeny\n- Created: 2025-01-04T09:49:49Z\n- Public: yes\n- Comments: 0\n- Forks: 0\n\n## bu.txt\n\nLanguage: Text\n\nverily-cms-exp-proxypreview.api.verily.com\nterra-",
-            "published": null,
-            "score": 0
-          },
-          {
             "title": "verialabs/mcp-auth-exploit-pocs",
             "url": "https://github.com/verialabs/mcp-auth-exploit-pocs",
             "snippet": "# verialabs/mcp-auth-exploit-pocs\n\nVarious exploits for MCP clients that are capable of the OAuth spec.\n\n- Stars: 10\n- Forks: 1\n- Watchers: 10\n- Open issues: 0\n- Default branch: main\n- Created: 2025-0",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "fankh/vulnerability-poc",
+            "url": "https://github.com/fankh/vulnerability-poc",
+            "snippet": "# fankh/vulnerability-poc\n\nCVE proof-of-concept labs, exploit scripts, and detection/prevention rules (Nginx, Apache, Snort, YARA) for high-severity CVEs. Authorized security testing & research only.\n",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "exploitintel/eip-pocs-and-cves",
+            "url": "https://github.com/exploitintel/eip-pocs-and-cves",
+            "snippet": "# exploitintel/eip-pocs-and-cves\n\nProof-of-concept exploits and reproduction labs for CVEs analyzed by the Exploit Intelligence Platform\n\n- Stars: 34\n- Forks: 3\n- Watchers: 34\n- Open issues: 0\n- Licen",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:10.039Z"
+        "enriched_at": "2026-12-25T07:29:19.310Z"
       },
-      "timestamp": "2026-12-18T06:20:12.399Z"
+      "timestamp": "2026-12-25T07:29:21.970Z"
     },
     "neon_bbp": {
       "intel": {
@@ -2349,32 +2349,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "Unauthenticated dyad:// OAuth callbacks allow Neon/Supabase credential injection · Advisory · dyad-sh/dyad · GitHub",
-            "url": "https://github.com/dyad-sh/dyad/security/advisories/GHSA-pqj5-w36j-2839",
-            "snippet": "Unauthenticated dyad:// OAuth callbacks allow Neon/Supabase credential injection · Advisory · dyad-sh/dyad · GitHub\n\n# Unauthenticated dyad:// OAuth callbacks allow Neon/Supabase credential injection ",
-            "published": "2026-09-28T00:00:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "fix(oauth): validate redirect_uri in POST /api/authorize and /callback error path",
-            "url": "https://github.com/neondatabase/mcp-server-neon/pull/266",
-            "snippet": "# fix(oauth): validate redirect_uri in POST /api/authorize and /callback error path\n\n- State: open\n- Author: andesyteoss\n- Created: 2026-05-15T02:52:17Z\n- Updated: 2026-08-18T17:14:04Z\n- Repository: n",
-            "published": "2026-05-15T00:00:00.000Z",
-            "score": 0
-          },
-          {
             "title": "docs/security/2026-10-01-neon-event-trigger-escalation.md",
             "url": "https://github.com/chelabase/chelabase/blob/main/docs/security/2026-10-01-neon-event-trigger-escalation.md",
             "snippet": "# docs/security/2026-10-01-neon-event-trigger-escalation.md\n\n- Branch: main\n- Repository: chelabase/chelabase\n\n---\n\n# Draft: report to Neon, event-trigger privilege escalation (not yet sent)\n\n**Not se",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "neonevm/neon-pocs",
+            "url": "https://github.com/neonevm/neon-pocs",
+            "snippet": "# neonevm/neon-pocs\n\nPrivate repo including different types of PoCs on Neon EVM.\n\n- Stars: 0\n- Forks: 8\n- Watchers: 0\n- Open issues: 0\n- License: MIT License\n- Default branch: master\n- Created: 2025-0",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "GitHub - neonlabsorg/neon-pocs: This repo is including different types of PoCs on Neon EVM. · GitHub",
+            "url": "https://github.com/neonlabsorg/neon-pocs/tree/master",
+            "snippet": "GitHub - neonlabsorg/neon-pocs: This repo is including different types of PoCs on Neon EVM. · GitHub\n\n## About\n\nThis repo is including different types of PoCs on Neon EVM.\n\n## History\n\n## Folders and ",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:12.400Z"
+        "enriched_at": "2026-12-25T07:29:21.970Z"
       },
-      "timestamp": "2026-12-18T06:20:13.598Z"
+      "timestamp": "2026-12-25T07:29:23.207Z"
     },
     "bumba_bbp": {
       "intel": {
@@ -2387,10 +2387,10 @@
             "score": 0
           },
           {
-            "title": "Bumba | Hacktivity | HackerOne",
-            "url": "https://hackerone.com/bumba_bbp/hacktivity",
-            "snippet": "Bumba | Hacktivity | HackerOne\n\nHacktivity\n\nBumba\n\nBug reported by\n\nzy9ard3\n\nwas resolved\n\n5 months ago\n\n18\n\nBumba\n\n$60\n\nBug reported by\n\ntlsh1\n\nwas resolved\n\nabout 1 year ago\n\n$60\n\n2\n\nBumba\n\nBug repo",
-            "published": null,
+            "title": "HackerOne",
+            "url": "https://hackerone.com/bumba_bbp/policy_scopes",
+            "snippet": "HackerOne\n\nBounty eligibility\n\nView changes (Last updated on January 20, 2025)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | ---",
+            "published": "2025-01-20T00:00:00.000Z",
             "score": 0
           },
           {
@@ -2404,32 +2404,32 @@
         "twitter": [],
         "github": [
           {
-            "title": "MuLTiAcidi/claudeos",
-            "url": "https://github.com/MuLTiAcidi/claudeos",
-            "snippet": "# MuLTiAcidi/claudeos\n\nClaudeOS — 364 AI agents working as one wolf pack. Bug bounty hunting, security research, server management, and development. Visual command center (Wolf Alpha) + CLI. Battle-pr",
+            "title": "Bambu%20Lab/Bambu%20Studio/README.md",
+            "url": "https://github.com/piuppi/Proof-of-Concepts/blob/main/Bambu%20Lab/Bambu%20Studio/README.md",
+            "snippet": "# Bambu%20Lab/Bambu%20Studio/README.md\n\n- Branch: main\n- Repository: piuppi/Proof-of-Concepts\n\n---\n\n# CVE-2025-57521\n\n### Description\nBambu Studio 2.2.2.56 and earlier is affected by a vulnerability t",
             "published": null,
             "score": 0
           },
           {
-            "title": "drtamar/claudeos",
-            "url": "https://github.com/drtamar/claudeos",
-            "snippet": "# drtamar/claudeos\n\nClaudeOS — 364 AI agents working as one wolf pack. Bug bounty hunting, security research, server management, and development. Visual command center (Wolf Alpha) + CLI. Battle-prove",
+            "title": "shinthink/pbck-exploit",
+            "url": "https://github.com/shinthink/pbck-exploit",
+            "snippet": "# shinthink/pbck-exploit\n\n📤 Mass exploitation framework for CVE-2026-56290 — Page Builder CK Joomla unauthenticated file upload to RCE\n\n- Stars: 3\n- Forks: 0\n- Watchers: 3\n- Open issues: 0\n- Default ",
             "published": null,
             "score": 0
           },
           {
-            "title": "galletitaconpate/verified-exploits",
-            "url": "https://github.com/galletitaconpate/verified-exploits",
-            "snippet": "# galletitaconpate/verified-exploits\n\n- Stars: 3\n- Forks: 0\n- Watchers: 3\n- Open issues: 0\n- Default branch: main\n- Created: 2025-10-29T19:12:06Z\n\n## Languages\n\n- Batchfile\n- C\n- PHP\n- PowerShell\n- Py",
+            "title": "bongwa/exploits",
+            "url": "https://github.com/bongwa/exploits",
+            "snippet": "# bongwa/exploits\n\nMiscellaneous exploit code\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Homepage: http://www.xiphosresearch.com/\n- Default branch: master\n- Created: 2016-11-24T09:21:33Z\n",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:13.598Z"
+        "enriched_at": "2026-12-25T07:29:23.208Z"
       },
-      "timestamp": "2026-12-18T06:20:14.772Z"
+      "timestamp": "2026-12-25T07:29:24.420Z"
     },
     "starbucks_japan": {
       "intel": {
@@ -6698,14 +6698,14 @@
           {
             "title": "HackerOne",
             "url": "https://hackerone.com/coupang/policy_scopes",
-            "snippet": "HackerOne\n\nView changes (Last updated on December 15, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| ww",
+            "snippet": "HackerOne\n\nView changes (Last updated on December 22, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| ww",
             "published": null,
             "score": 0
           },
           {
             "title": "Coupang | Updates | HackerOne",
             "url": "https://hackerone.com/coupang/updates",
-            "snippet": "Coupang | Updates | HackerOne\n\n2026-12-15\n\nDecember 15th, 2026 (3 days ago)\n\nHello Researchers,\n\nWe have several updates to share regarding the Coupang bug bounty program at https://hackerone.com/coup",
+            "snippet": "Coupang | Updates | HackerOne\n\n2026-12-15\n\nDecember 15th, 2026 (10 days ago)\n\nHello Researchers,\n\nWe have several updates to share regarding the Coupang bug bounty program at https://hackerone.com/cou",
             "published": null,
             "score": 0
           }
@@ -6713,9 +6713,16 @@
         "twitter": [],
         "github": [
           {
-            "title": "references/coupang-public-discovery-2026-10-15.md",
-            "url": "https://github.com/Lee-SiHyeon/web-api-playbook/blob/main/references/coupang-public-discovery-2026-10-15.md",
-            "snippet": "# references/coupang-public-discovery-2026-10-15.md\n\n- Branch: main\n- Repository: Lee-SiHyeon/web-api-playbook\n\n---\n\n# 쿠팡 일반 상품과 트래블 HTTP 탐색\n\n2026-10-15 Canary의 실제 메뉴·상품 클릭으로 일반 검색, 정렬/필터, 홈 탭과 트래블을 관",
+            "title": "omkarcloud/coupang-scraper",
+            "url": "https://github.com/omkarcloud/coupang-scraper",
+            "snippet": "# omkarcloud/coupang-scraper\n\nCoupang Scraper — free, open-source Coupang scraper. Unlimited Coupang products, prices, options, reviews, best sellers & seller stores as clean JSON, no API key.\n\n- Star",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "retention-corp/coupang_partners",
+            "url": "https://github.com/retention-corp/coupang_partners",
+            "snippet": "# retention-corp/coupang_partners\n\n- Stars: 6\n- Forks: 0\n- Watchers: 6\n- Open issues: 24\n- Default branch: openclaw-shopping-backend\n- Created: 2026-04-15T02:48:47Z\n\n## Languages\n\n- Dockerfile\n- Pytho",
             "published": null,
             "score": 0
           },
@@ -6725,20 +6732,13 @@
             "snippet": "# coupang/fetch.py\n\n- Branch: master\n- Repository: omkarcloud/coupang-scraper\n\n---\n\n```python\n\"\"\"Coupang transport: plain curl_cffi for the surfaces Akamai leaves open,\na Korean residential curl sessi",
             "published": null,
             "score": 0
-          },
-          {
-            "title": "studio001inc/coupang-korea-mcp",
-            "url": "https://github.com/studio001inc/coupang-korea-mcp",
-            "snippet": "# studio001inc/coupang-korea-mcp\n\nCoupang Korea MCP Server (쿠팡 MCP) — Search, product details, organic rank & Rocket delivery for Claude, Cursor & AI agents ($1.40/1K Gold, zero browser).\n\n- Stars: 0\n",
-            "published": null,
-            "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-18T06:20:03.884Z"
+        "enriched_at": "2026-12-25T07:29:13.122Z"
       },
-      "timestamp": "2026-12-18T06:20:05.079Z"
+      "timestamp": "2026-12-25T07:29:14.355Z"
     },
     "northerntechhq": {
       "intel": {
@@ -6851,5 +6851,5 @@
       "timestamp": "2026-12-16T12:07:55.923Z"
     }
   },
-  "lastRun": "2026-12-24T07:07:58.419Z"
+  "lastRun": "2026-12-25T07:29:24.421Z"
 }
