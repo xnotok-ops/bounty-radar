@@ -2937,17 +2937,17 @@
             "score": 0
           },
           {
+            "title": "2023-08/2023-08-04-compromised-self-hosted-runners.md",
+            "url": "https://github.com/Chia-Network/post-mortem/blob/main/2023-08/2023-08-04-compromised-self-hosted-runners.md",
+            "snippet": "# 2023-08/2023-08-04-compromised-self-hosted-runners.md\n\n- Branch: main\n- Repository: Chia-Network/post-mortem\n\n---\n\n# Compromised self-hosted runners.\n\n## Issue Summary\n\nChia uses Github Actions for ",
+            "published": null,
+            "score": 0
+          },
+          {
             "title": "Bug Bounty: Self-Hosted Runners | Chia Network",
             "url": "https://www.chia.net/blog/bug-bounty-self-hosted-runners/",
             "snippet": "Bug Bounty: Self-Hosted Runners | Chia Network\n\n August 4, 2023 • 2 min read \n\n# Bug Bounty: Self-Hosted Runners\n\n JE Justin England \n\n We’ve always maintained the idea that the community owns the blo",
             "published": "2023-08-04T18:41:21.000Z",
-            "score": 0
-          },
-          {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/chia_network/policy_scopes",
-            "snippet": "HackerOne\n\nTesting is only authorized on the targets listed as in scope. Any domain/property of Chia Network not listed in the targets section is out of scope. This includes any/all subdomains not lis",
-            "published": null,
             "score": 0
           }
         ],
@@ -2968,18 +2968,18 @@
             "score": 0
           },
           {
-            "title": "2023-08/2023-08-04-compromised-self-hosted-runners.md",
-            "url": "https://github.com/Chia-Network/post-mortem/blob/main/2023-08/2023-08-04-compromised-self-hosted-runners.md",
-            "snippet": "# 2023-08/2023-08-04-compromised-self-hosted-runners.md\n\n- Branch: main\n- Repository: Chia-Network/post-mortem\n\n---\n\n# Compromised self-hosted runners.\n\n## Issue Summary\n\nChia uses Github Actions for ",
+            "title": "Yakuhito/tibet",
+            "url": "https://github.com/Yakuhito/tibet",
+            "snippet": "# Yakuhito/tibet\n\nTibetSwap V2, a.k.a. yakSwap\n\n- Stars: 23\n- Forks: 7\n- Watchers: 23\n- Open issues: 0\n- License: MIT License\n- Homepage: https://v2.tibetswap.io\n- Default branch: master\n- Created: 20",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:03.405Z"
+        "enriched_at": "2026-12-27T06:54:17.050Z"
       },
-      "timestamp": "2026-12-20T05:57:04.416Z"
+      "timestamp": "2026-12-27T06:54:18.480Z"
     },
     "3cx": {
       "intel": {
@@ -3009,10 +3009,10 @@
         "twitter": [],
         "github": [
           {
-            "title": "mr-r3b00t/3cx_march_2023",
-            "url": "https://github.com/mr-r3b00t/3cx_march_2023",
-            "snippet": "# mr-r3b00t/3cx_march_2023\n\n- Stars: 5\n- Forks: 4\n- Watchers: 5\n- Open issues: 0\n- Default branch: main\n- Created: 2023-03-30T07:24:20Z\n\n## Top Contributors\n\n- JakeSecR3 (12 contributions)\n- mr-r3b00t",
-            "published": null,
+            "title": "3CX DesktopApp through 18.12.416 has embedded malicious... · CVE-2023-29059 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-M2Q7-9C76-QC45",
+            "snippet": "3CX DesktopApp through 18.12.416 has embedded malicious... · CVE-2023-29059 · GitHub Advisory Database · GitHub\n\n# 3CX DesktopApp through 18.12.416 has embedded malicious... \n\n High severity Unreviewe",
+            "published": "2023-03-30T00:00:00.000Z",
             "score": 0
           },
           {
@@ -3023,18 +3023,18 @@
             "score": 0
           },
           {
-            "title": "Frycos/Frycos",
-            "url": "https://github.com/Frycos/Frycos",
-            "snippet": "# Frycos/Frycos\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n- Open issues: 0\n- Default branch: main\n- Created: 2021-08-28T19:58:46Z\n\n## Top Contributors\n\n- Frycos (63 contributions)\n\n---\n\n## README\n\n# Excerp",
+            "title": "CVE-2023-49954/CVE-2023-49954.github.io",
+            "url": "https://github.com/CVE-2023-49954/CVE-2023-49954.github.io",
+            "snippet": "# CVE-2023-49954/CVE-2023-49954.github.io\n\nSQL Injection in 3CX CRM Integration\n\n- Stars: 2\n- Forks: 1\n- Watchers: 2\n- Open issues: 0\n- Default branch: main\n- Created: 2023-12-14T18:38:28Z\n\n## Top Con",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:04.416Z"
+        "enriched_at": "2026-12-27T06:54:18.481Z"
       },
-      "timestamp": "2026-12-20T05:57:05.403Z"
+      "timestamp": "2026-12-27T06:54:19.637Z"
     },
     "privy-bbp": {
       "intel": {
@@ -3047,16 +3047,16 @@
             "score": 0
           },
           {
-            "title": "Privy – Vulnerability disclosure",
-            "url": "https://www.privy.io/vulnerability-disclosure",
-            "snippet": "Privy – Vulnerability disclosure\n\n# Bug bounty program.\n\nNeed to report an issue? Submit a potential vulnerability through our HackerOne bug bounty program\n\nPrivy makes the hard things easy, so you ca",
+            "title": "Privy (Bounty) | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/privy-bbp/hacktivity",
+            "snippet": "Privy (Bounty) | Hacktivity | HackerOne\n\nHacktivity\n\nPrivy (Bounty)\n\nBug reported by\n\nwilbrt\n\nwas resolved\n\n22 days ago\n\nPrivy (Bounty)\n\nBug reported by\n\nkhartmanpt12\n\nwas resolved\n\n22 days ago\n\nPrivy",
             "published": null,
             "score": 0
           },
           {
             "title": "HackerOne",
-            "url": "https://hackerone.com/privy-bbp/policy_versions",
-            "snippet": "HackerOne\n\n## Policy versions\n\nIndex: privy-bbp.policy =================================================================== --- privy-bbp.policy @ 2026-04-13T19:11:51.270Z +++ privy-bbp.policy @ 2026-1",
+            "url": "https://hackerone.com/privy-bbp/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on January 26, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update |\n| --- | --- | --- | --- | --- | --- |\n| recovery.privy.io | Domain |",
             "published": null,
             "score": 0
           }
@@ -3078,18 +3078,18 @@
             "score": 0
           },
           {
-            "title": "ayoola-xet/proofofhack",
-            "url": "https://github.com/ayoola-xet/proofofhack",
-            "snippet": "# ayoola-xet/proofofhack\n\nPrivate fixture claims. Funded coverage. Verifiable settlement.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2026-09-09T01:15:05Z\n\n",
+            "title": "0xZakk/privy-sweepstakes-contracts",
+            "url": "https://github.com/0xZakk/privy-sweepstakes-contracts",
+            "snippet": "# 0xZakk/privy-sweepstakes-contracts\n\nToken, Voting Strategy, and Payout Strategy contracts for the Privy Public Goods Sweepstakes (Run on Allo Protocol)\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n- Open is",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:05.403Z"
+        "enriched_at": "2026-12-27T06:54:19.637Z"
       },
-      "timestamp": "2026-12-20T05:57:06.400Z"
+      "timestamp": "2026-12-27T06:54:21.023Z"
     },
     "netflix": {
       "intel": {
@@ -3103,16 +3103,16 @@
           },
           {
             "title": "Medium",
-            "url": "https://ltsirkov.medium.com/netflix-smart-tv-chaining-self-xss-with-session-poisoning-3eb7c78c7914",
-            "snippet": "Medium\n\n# [Netflix][Smart TV] — Chaining Self-XSS with Session poisoning.\n\nLyubomir Tsirkov\n\nMar 11, 2023\n\nI’d like to share my experience of discovering an interesting vulnerability on Netflix while ",
-            "published": "2023-03-11T09:01:45.000Z",
+            "url": "https://ltsirkov.medium.com/0-click-admin-account-takeover-in-netflix-dispatch-project-feec37326004",
+            "snippet": "Medium\n\n# Admin Account Takeover in Netflix Dispatch Project\n\nLyubomir Tsirkov\n\nFeb 27, 2025\n\n## Introduction\n\nAfter taking a long break from Netflix bug bounty program, I decided to give it another t",
+            "published": "2025-02-27T20:30:38.000Z",
             "score": 0
           },
           {
             "title": "Medium",
-            "url": "https://ltsirkov.medium.com/0-click-admin-account-takeover-in-netflix-dispatch-project-feec37326004",
-            "snippet": "Medium\n\n# Admin Account Takeover in Netflix Dispatch Project\n\nLyubomir Tsirkov\n\nFeb 27, 2025\n\n## Introduction\n\nAfter taking a long break from Netflix bug bounty program, I decided to give it another t",
-            "published": "2025-02-27T20:30:38.000Z",
+            "url": "https://ltsirkov.medium.com/netflix-smart-tv-chaining-self-xss-with-session-poisoning-3eb7c78c7914",
+            "snippet": "Medium\n\n## Lyubomir Tsirkov\n\nhttps://twitter.com/lyubo_tsirkov\n\n# [Netflix][Smart TV] — Chaining Self-XSS with Session poisoning.\n\nLyubomir Tsirkov\n\nMar 11, 2023\n\nI’d like to share my experience of di",
+            "published": "2023-03-11T09:01:45.000Z",
             "score": 0
           }
         ],
@@ -3126,25 +3126,25 @@
             "score": 0
           },
           {
-            "title": "Ch4120N/CVE-2026-58138",
-            "url": "https://github.com/Ch4120N/CVE-2026-58138",
-            "snippet": "# Ch4120N/CVE-2026-58138\n\nCVE-2026-58138 — Conductor (3.21.21..<3.30.2) unauthenticated RCE via INLINE GraalVM evaluator (HostAccess.ALL). Lab + PoC, verified e2e (root).\n\n- Stars: 2\n- Forks: 0\n- Watc",
-            "published": null,
+            "title": "kr-b/netflixparty_exploit",
+            "url": "https://github.com/kr-b/netflixparty_exploit",
+            "snippet": "# Repository: kr-b/netflixparty_exploit\n\nExploit tool for XSS in Netflix party <=1.7.8\n\n- Stars: 5\n- Forks: 2\n- Watchers: 1\n- Open issues: 0\n- Primary language: Python\n- Languages: Python\n- Topics: ex",
+            "published": "2020-04-08T20:14:09.000Z",
             "score": 0
           },
           {
-            "title": "sailomk/widevinel3_Android_PoC",
-            "url": "https://github.com/sailomk/widevinel3_android_poc",
-            "snippet": "# sailomk/widevinel3_Android_PoC\n\n- Stars: 2\n- Forks: 4\n- Watchers: 2\n- Open issues: 0\n- License: GNU General Public License v3.0\n- Default branch: main\n- Created: 2022-12-29T10:00:28Z\n\n## Languages\n\n",
+            "title": "c0w-ar/Netflix-N-Hack",
+            "url": "https://github.com/c0w-ar/Netflix-N-Hack",
+            "snippet": "# c0w-ar/Netflix-N-Hack\n\nTakes advantage of Netflix for PS5 requesting JavaScript from localhost. Using a MITM attack we can inject and execute our own JavaScript into the error screen.\n\n- Stars: 18\n-",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:06.400Z"
+        "enriched_at": "2026-12-27T06:54:21.024Z"
       },
-      "timestamp": "2026-12-20T05:57:07.473Z"
+      "timestamp": "2026-12-27T06:54:22.435Z"
     },
     "23andme_bbp": {
       "intel": {
@@ -3157,16 +3157,16 @@
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/23andme_bbp/policy_scopes",
-            "snippet": "HackerOne\n\nView changes (Last updated on July 8, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| you.23a",
+            "title": "23andMe Bug Bounty bug bounty program: payouts, scope, response times | BugRater",
+            "url": "https://bugrater.com/programs/23andme-bbp",
+            "snippet": "23andMe Bug Bounty bug bounty program: payouts, scope, response times | BugRater\n\n In brief. 23andMe Bug Bounty is a bug bounty program on HackerOne. Bounties range from $100 to $5,500. It received 52",
             "published": null,
             "score": 0
           },
           {
-            "title": "Report a Security Concern or Unauthorized Account Activity – 23andMe Support",
-            "url": "https://support.23andme.org/hc/en-us/articles/45255654685591-Report-a-Security-Concern-or-Unauthorized-Account-Activity",
-            "snippet": "Report a Security Concern or Unauthorized Account Activity – 23andMe Support\n\n# Report a Security Concern or Unauthorized Account Activity \n\nIf you notice anything unusual with your 23andMe account, o",
+            "title": "23andMe Bug Bounty | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/23andme_bbp/hacktivity",
+            "snippet": "23andMe Bug Bounty | Hacktivity | HackerOne\n\nHacktivity\n\n23andMe Bug Bounty\n\nBug reported by\n\nflashy911\n\nwas resolved\n\nabout 1 month ago\n\n23andMe Bug Bounty\n\nBug reported by\n\nzxwo\n\nwas resolved\n\nabout",
             "published": null,
             "score": 0
           }
@@ -3174,9 +3174,9 @@
         "twitter": [],
         "github": [
           {
-            "title": "zobront/zkdna",
-            "url": "https://github.com/zobront/zkdna",
-            "snippet": "# zobront/zkdna\n\nzk proof of variant\n\n- Stars: 2\n- Forks: 0\n- Watchers: 2\n- Open issues: 0\n- Default branch: main\n- Created: 2024-05-29T18:26:14Z\n\n## Languages\n\n- Rust\n- Solidity\n\n## Top Contributors\n",
+            "title": "RCE Vulnerability in Yamale",
+            "url": "https://github.com/23andMe/Yamale/issues/167",
+            "snippet": "# RCE Vulnerability in Yamale\n\n- State: closed\n- Author: orenbenya1\n- Created: 2021-08-20T09:04:09Z\n- Updated: 2021-10-12T18:09:37Z\n- Repository: 23andMe/Yamale\n- Number: #167\n\n---\n\nthis is a bypass f",
             "published": null,
             "score": 0
           },
@@ -3188,18 +3188,18 @@
             "score": 0
           },
           {
-            "title": "RCE Vulnerability in Yamale",
-            "url": "https://github.com/23andMe/Yamale/issues/167",
-            "snippet": "# RCE Vulnerability in Yamale\n\n- State: closed\n- Author: orenbenya1\n- Created: 2021-08-20T09:04:09Z\n- Updated: 2021-10-12T18:09:37Z\n- Repository: 23andMe/Yamale\n- Number: #167\n\n---\n\nthis is a bypass f",
+            "title": "Kusdhill/GA4GHandMe",
+            "url": "https://github.com/Kusdhill/GA4GHandMe",
+            "snippet": "# Kusdhill/GA4GHandMe\n\nThis tool allows a user to parse through their genomic data on 23andMe using the GA4GH API functions.\n\n- Stars: 2\n- Forks: 3\n- Watchers: 2\n- Open issues: 2\n- Default branch: mas",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:07.473Z"
+        "enriched_at": "2026-12-27T06:54:22.436Z"
       },
-      "timestamp": "2026-12-20T05:57:08.558Z"
+      "timestamp": "2026-12-27T06:54:23.652Z"
     },
     "audible": {
       "intel": {
@@ -3252,9 +3252,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:08.558Z"
+        "enriched_at": "2026-12-27T06:54:23.652Z"
       },
-      "timestamp": "2026-12-20T05:57:09.580Z"
+      "timestamp": "2026-12-27T06:54:24.822Z"
     },
     "temu": {
       "intel": {
@@ -3262,15 +3262,8 @@
           {
             "title": "Temu | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/temu",
-            "snippet": "Temu | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Response Ef",
+            "snippet": "Temu | Bounty Policy | HackerOne\n\n## Program highlights\n\nGold Standard Safe Harbor\n\nAdheres to Gold Standard Safe Harbor.\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nSignal Requirem",
             "published": "2024-08-03T00:00:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "Medium",
-            "url": "https://medium.com/@m.habibgpi/universal-link-hijacking-via-misconfigured-aasa-file-on-temu-com-eadfcb745e4e",
-            "snippet": "Medium\n\n## Muhammad Habib\n\nExploring the depths of cybersecurity | Bug bounty hunter | AI-powered XSS researcher\n\n# 🚨 Universal Link Hijacking via Misconfigured AASA File on Temu.com\n\nMuhammad Habib\n",
-            "published": "2025-05-07T19:36:26.000Z",
             "score": 0
           },
           {
@@ -3278,6 +3271,13 @@
             "url": "https://hackerone.com/temu/policy_scopes",
             "snippet": "HackerOne\n\nView changes (Last updated on September 28, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| w",
             "published": null,
+            "score": 0
+          },
+          {
+            "title": "Medium",
+            "url": "https://medium.com/@m.habibgpi/universal-link-hijacking-via-misconfigured-aasa-file-on-temu-com-eadfcb745e4e",
+            "snippet": "Medium\n\n## Muhammad Habib\n\nExploring the depths of cybersecurity | Bug bounty hunter | AI-powered XSS researcher\n\n# 🚨 Universal Link Hijacking via Misconfigured AASA File on Temu.com\n\nMuhammad Habib\n",
+            "published": "2025-05-07T19:36:26.000Z",
             "score": 0
           }
         ],
@@ -3307,9 +3307,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:09.580Z"
+        "enriched_at": "2026-12-27T06:54:24.822Z"
       },
-      "timestamp": "2026-12-20T05:57:10.581Z"
+      "timestamp": "2026-12-27T06:54:26.263Z"
     },
     "lightspark_bbp": {
       "intel": {
@@ -6335,9 +6335,9 @@
             "score": 0
           },
           {
-            "title": "b6bs62fhys-jpg/attack-eudi-verifier",
-            "url": "https://github.com/b6bs62fhys-jpg/attack-eudi-verifier",
-            "snippet": "# b6bs62fhys-jpg/attack-eudi-verifier\n\nVerifier API for the EU Digital Identity Wallet: OpenID4VP, DCQL, SD-JWT VC. Accept the EUDI Wallet without building the relying party side yourself.\n\n- Stars: 0",
+            "title": "german-national-wallet/de-eudi-wallet-ios",
+            "url": "https://github.com/german-national-wallet/de-eudi-wallet-ios",
+            "snippet": "# german-national-wallet/de-eudi-wallet-ios\n\n- Stars: 33\n- Forks: 4\n- Watchers: 33\n- Open issues: 13\n- License: European Union Public License 1.2\n- Default branch: main\n- Created: 2026-08-17T08:37:04Z",
             "published": null,
             "score": 0
           },
@@ -6351,9 +6351,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:01.317Z"
+        "enriched_at": "2026-12-27T06:54:14.641Z"
       },
-      "timestamp": "2026-12-20T05:57:02.347Z"
+      "timestamp": "2026-12-27T06:54:15.853Z"
     },
     "vercel": {
       "intel": {
@@ -6428,15 +6428,22 @@
             "score": 0
           },
           {
-            "title": "Live Nation | Hacktivity | HackerOne",
-            "url": "https://hackerone.com/live_nation/hacktivity",
-            "snippet": "Live Nation | Hacktivity | HackerOne\n\nHacktivity\n\nLive Nation\n\nBug reported by\n\nyulinnn\n\nwas resolved\n\nabout 1 day ago\n\n4\n\nLive Nation\n\n$5,000\n\nBug reported by\n\nariel1l\n\nwas resolved\n\n3 days ago\n\n$5,0",
+            "title": "Live Nation bug bounty program: payouts, scope, response times | BugRater",
+            "url": "https://bugrater.com/programs/live-nation",
+            "snippet": "Live Nation bug bounty program: payouts, scope, response times | BugRater\n\n In brief. Live Nation is a bug bounty program on HackerOne. Its critical reports have paid an average of $5,000 across 22 re",
             "published": null,
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
+          {
+            "title": "lachlan2k/React2Shell-CVE-2025-55182-original-poc",
+            "url": "https://github.com/lachlan2k/react2shell-cve-2025-55182-original-poc",
+            "snippet": "# lachlan2k/React2Shell-CVE-2025-55182-original-poc\n\nOriginal Proof-of-Concepts for React2Shell CVE-2025-55182\n\n- Stars: 1069\n- Forks: 114\n- Watchers: 1069\n- Open issues: 0\n- Default branch: main\n- Cr",
+            "published": null,
+            "score": 0
+          },
           {
             "title": "Lasersinho/react2shell-poc",
             "url": "https://github.com/Lasersinho/react2shell-poc",
@@ -6445,25 +6452,18 @@
             "score": 0
           },
           {
-            "title": "galletitaconpate/verified-exploits",
-            "url": "https://github.com/galletitaconpate/verified-exploits",
-            "snippet": "# galletitaconpate/verified-exploits\n\n- Stars: 3\n- Forks: 0\n- Watchers: 3\n- Open issues: 0\n- Default branch: main\n- Created: 2025-10-29T19:12:06Z\n\n## Languages\n\n- Batchfile\n- C\n- PHP\n- PowerShell\n- Py",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "GitHub - lachlan2k/React2Shell-CVE-2025-55182-original-poc: Original Proof-of-Concepts for React2Shell CVE-2025-55182 · GitHub",
-            "url": "https://github.com/lachlan2k/React2Shell-CVE-2025-55182-original-poc/tree/main",
-            "snippet": "GitHub - lachlan2k/React2Shell-CVE-2025-55182-original-poc: Original Proof-of-Concepts for React2Shell CVE-2025-55182 · GitHub\n\n## About\n\nOriginal Proof-of-Concepts for React2Shell CVE-2025-55182\n\n## ",
+            "title": "joelvaiju/react2shell-CVE-2025-55182-poc",
+            "url": "https://github.com/joelvaiju/react2shell-cve-2025-55182-poc",
+            "snippet": "# joelvaiju/react2shell-CVE-2025-55182-poc\n\na simple react2shell poc with basic waf bypass\n\n- Stars: 3\n- Forks: 0\n- Watchers: 3\n- Open issues: 0\n- License: GNU General Public License v3.0\n- Default br",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:57:02.347Z"
+        "enriched_at": "2026-12-27T06:54:15.853Z"
       },
-      "timestamp": "2026-12-20T05:57:03.405Z"
+      "timestamp": "2026-12-27T06:54:17.050Z"
     },
     "kaltura": {
       "intel": {
@@ -6586,17 +6586,17 @@
             "score": 0
           },
           {
+            "title": "Omarchy: Any User Process Can Escalate to Root | technical.cx",
+            "url": "https://technical.cx/items/61901",
+            "snippet": "Omarchy: Any User Process Can Escalate to Root | technical.cx\n\n Source: technical.cx · Lobsters \n\n# Omarchy: Any User Process Can Escalate to Root\n\n August 30, 2026 18:11 \n\nA security issue in Omarchy",
+            "published": "2026-08-30T18:11:09.000Z",
+            "score": 0
+          },
+          {
             "title": "Bug bounty writeups // FAKERADAR",
             "url": "https://radar.dimaverov.com/writeups?program=hackerone%3Aomarchy",
             "snippet": "Bug bounty writeups // FAKERADAR\n\n# READ THE LOGS\n\nBug bounty writeups from Medium, Infosec Writeups, r/bugbounty, Standoff 365 disclosed reports and the pentester.land archive, linked to the programs",
             "published": null,
-            "score": 0
-          },
-          {
-            "title": "Omarchy launches $100,000 bug bounty program on HackerOne - Omarchy News",
-            "url": "https://omarchy.org/news/2026/10/omarchy-launches-bug-bounty-program-on-hackerone/",
-            "snippet": "Omarchy launches $100,000 bug bounty program on HackerOne - Omarchy News\n\nBy DHH on October 2, 2026\n\n# Omarchy launches $100,000 bug bounty program on HackerOne\n\nOmarchy now has an official bug bounty",
-            "published": "2026-10-02T10:00:00.000Z",
             "score": 0
           }
         ],
@@ -6618,7 +6618,7 @@
           },
           {
             "title": "[Security] Stop USB device names from being executed as Hyprland Lua",
-            "url": "https://github.com/basecamp/omarchy/pull/8129",
+            "url": "https://github.com/omacom/omarchy/pull/8129",
             "snippet": "# [Security] Stop USB device names from being executed as Hyprland Lua\n\n- State: merged\n- Author: acrogenesis\n- Created: 2026-08-25T01:38:10Z\n- Updated: 2026-10-17T23:01:31Z\n- Repository: omacom/omarc",
             "published": null,
             "score": 0
@@ -6626,9 +6626,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-20T05:56:59.493Z"
+        "enriched_at": "2026-12-27T06:54:12.493Z"
       },
-      "timestamp": "2026-12-20T05:57:01.316Z"
+      "timestamp": "2026-12-27T06:54:14.641Z"
     },
     "anker": {
       "intel": {
@@ -6851,5 +6851,5 @@
       "timestamp": "2026-12-16T12:07:55.923Z"
     }
   },
-  "lastRun": "2026-12-26T07:01:31.651Z"
+  "lastRun": "2026-12-27T06:54:26.263Z"
 }
