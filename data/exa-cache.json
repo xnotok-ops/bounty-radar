@@ -3370,16 +3370,16 @@
             "score": 0
           },
           {
-            "title": "Bybit Bug Bounty Program - Help Center",
-            "url": "https://www.bybit.com/en/help-center/article/Bybit-Bug-Bounty-Program-T-C",
-            "snippet": "Bybit Bug Bounty Program - Help Center\n\n# Bybit Bug Bounty Program\n\nLast updated on 2026-09-18 15:29:52\n\nWhat is the Bybit Bug Bounty program methodology and how can you participate in the program?\n\nT",
-            "published": "2026-09-18T00:00:00.000Z",
-            "score": 0
-          },
-          {
             "title": "HackerOne",
             "url": "https://hackerone.com/bybit_fintech/policy_scopes",
             "snippet": "HackerOne\n\nView changes (Last updated on November 10, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| ht",
+            "published": null,
+            "score": 0
+          },
+          {
+            "title": "Bybit Fintech Ltd | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/bybit_fintech/hacktivity",
+            "snippet": "Bybit Fintech Ltd | Hacktivity | HackerOne\n\nHacktivity\n\nBybit Fintech Ltd\n\nBug reported by\n\nariverapoblet\n\nand\n\nmatty69v\n\nwas resolved\n\n24 days ago\n\nCollaboration\n\nBybit Fintech Ltd\n\nBug reported by\n\n",
             "published": null,
             "score": 0
           }
@@ -3394,25 +3394,25 @@
             "score": 0
           },
           {
-            "title": "examples/2025-02-bybit-thorchain-laundering.md",
-            "url": "https://github.com/onchainattack/oak/blob/main/examples/2025-02-bybit-thorchain-laundering.md",
-            "snippet": "# examples/2025-02-bybit-thorchain-laundering.md\n\n- Branch: main\n- Repository: onchainattack/oak\n\n---\n\n# Bybit aftermath — \\$1.4B THORChain laundering — Ethereum → BTC / DAI — 2025-02 to 2025-03\n\n**Lo",
+            "title": "hacks-and-thefts/bybit.md",
+            "url": "https://github.com/0xKoda/lazarus-bluenoroff-research/blob/HEAD/hacks-and-thefts/bybit.md",
+            "snippet": "# hacks-and-thefts/bybit.md\n\n- Branch: HEAD\n- Repository: 0xKoda/lazarus-bluenoroff-research\n\n---\n\n# Bybit\n\nDate:: February 21st, 2025\n\nTime:: 14:16 UTC\n\nAmount Stolen: $1,500,000,000\n\nTags:: 👛 Trade",
             "published": null,
             "score": 0
           },
           {
-            "title": "hacks-and-thefts/bybit.md",
-            "url": "https://github.com/0xKoda/lazarus-bluenoroff-research/blob/HEAD/hacks-and-thefts/bybit.md",
-            "snippet": "# hacks-and-thefts/bybit.md\n\n- Branch: HEAD\n- Repository: 0xKoda/lazarus-bluenoroff-research\n\n---\n\n# Bybit\n\nDate:: February 21st, 2025\n\nTime:: 14:16 UTC\n\nAmount Stolen: $1,500,000,000\n\nTags:: 👛 Trade",
+            "title": "examples/2025-02-bybit-thorchain-laundering.md",
+            "url": "https://github.com/onchainattack/oak/blob/main/examples/2025-02-bybit-thorchain-laundering.md",
+            "snippet": "# examples/2025-02-bybit-thorchain-laundering.md\n\n- Branch: main\n- Repository: onchainattack/oak\n\n---\n\n# Bybit aftermath — \\$1.4B THORChain laundering — Ethereum → BTC / DAI — 2025-02 to 2025-03\n\n**Lo",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:27.208Z"
+        "enriched_at": "2026-12-28T07:49:55.165Z"
       },
-      "timestamp": "2026-12-21T06:58:28.497Z"
+      "timestamp": "2026-12-28T07:49:56.626Z"
     },
     "trip_com": {
       "intel": {
@@ -3449,29 +3449,36 @@
             "score": 0
           },
           {
-            "title": "SECURITY.md",
-            "url": "https://github.com/Trip-com-Group/trip-deals-plugin/blob/main/SECURITY.md",
-            "snippet": "# SECURITY.md\n\n- Branch: main\n- Repository: Trip-com-Group/trip-deals-plugin\n\n---\n\n# Security policy\n\n## Reporting a vulnerability\n\nPlease do not open a public issue for a security problem.\n\nReport it",
+            "title": "ctripcorp/trip-claude-plugin",
+            "url": "https://github.com/ctripcorp/trip-claude-plugin",
+            "snippet": "# ctripcorp/trip-claude-plugin\n\ntrip-claude-plugin\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: MIT License\n- Default branch: main\n- Created: 2026-11-25T06:43:42Z\n\n## Top Contribut",
             "published": null,
             "score": 0
           },
           {
-            "title": "takeoff.md",
-            "url": "https://github.com/lactobasilusprotectus/write-up-htb/blob/main/takeoff.md",
-            "snippet": "# takeoff.md\n\n- Branch: main\n- Repository: lactobasilusprotectus/write-up-htb\n\n---\n\n---\ntitle: \"HTB Takeoff — Walkthrough\"\nauthor: \"ewexexexe\"\ndate: 2026-11-01\nco: fmi\n---\n\n# HTB Takeoff — Walkthrough",
+            "title": "README.md",
+            "url": "https://github.com/Trip-com-Group/trip-deals-plugin/blob/main/README.md",
+            "snippet": "# README.md\n\n- Branch: main\n- Repository: Trip-com-Group/trip-deals-plugin\n\n---\n\n> [!IMPORTANT]\n> **Service notice: search is temporarily unavailable.**\n> The search capabilities provided by this proj",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:28.497Z"
+        "enriched_at": "2026-12-28T07:49:56.626Z"
       },
-      "timestamp": "2026-12-21T06:58:29.712Z"
+      "timestamp": "2026-12-28T07:49:57.982Z"
     },
     "bykea": {
       "intel": {
         "writeups": [
+          {
+            "title": "Bykea | Report #3085742 - IDOR on in-app hardcoded zombie endpoint | HackerOne",
+            "url": "https://hackerone.com/reports/3085742",
+            "snippet": "Bykea | Report #3085742 - IDOR on in-app hardcoded zombie endpoint | HackerOne\n\nIDOR on in-app hardcoded zombie endpoint \n\nSummary by Bykea\n\n@bugbountywithmarco discovered an Insecure Direct Object Re",
+            "published": "2025-04-09T00:00:00.000Z",
+            "score": 0
+          },
           {
             "title": "Bykea | Report #2867022 - Improper Access Control Allows Trip Hijacking and Passenger/Driver PII Disclosure | HackerOne",
             "url": "https://hackerone.com/reports/2867022",
@@ -3485,28 +3492,21 @@
             "snippet": "Bykea | Report #3228011 - Critical Information Disclosure via /talos/api/v1/files/upload | HackerOne\n\nCritical Information Disclosure via /talos/api/v1/files/upload\n\nSummary by Bykea\n\n@sameer_ali disc",
             "published": "2025-06-27T00:00:00.000Z",
             "score": 0
-          },
-          {
-            "title": "Bykea | Report #3085742 - IDOR on in-app hardcoded zombie endpoint   | HackerOne",
-            "url": "https://hackerone.com/reports/3085742",
-            "snippet": "Bykea | Report #3085742 - IDOR on in-app hardcoded zombie endpoint | HackerOne\n\nIDOR on in-app hardcoded zombie endpoint \n\nSummary by Bykea\n\n@bugbountywithmarco discovered an Insecure Direct Object Re",
-            "published": "2025-04-09T00:00:00.000Z",
-            "score": 0
           }
         ],
         "twitter": [],
         "github": [
           {
-            "title": "by-program/bykea.md",
-            "url": "https://github.com/ajaysenr/HackerOne-Disclosed-Reports/blob/main/by-program/bykea.md",
-            "snippet": "# by-program/bykea.md\n\n- Branch: main\n- Repository: ajaysenr/HackerOne-Disclosed-Reports\n\n---\n\n# Bykea — Disclosed Reports (11 total)\n\nSorted by bounty amount, then severity, then votes. Reports with ",
+            "title": "reports/3328343.md",
+            "url": "https://github.com/ajaysenr/HackerOne-Disclosed-Reports/blob/main/reports/3328343.md",
+            "snippet": "# reports/3328343.md\n\n- Branch: main\n- Repository: ajaysenr/HackerOne-Disclosed-Reports\n\n---\n\n# Lack of minimum value bid wheel verification on customer_bid in Rental Trips\n\n| | |\n|---|---|\n| **Report",
             "published": null,
             "score": 0
           },
           {
-            "title": "reports/3328343.md",
-            "url": "https://github.com/ajaysenr/HackerOne-Disclosed-Reports/blob/main/reports/3328343.md",
-            "snippet": "# reports/3328343.md\n\n- Branch: main\n- Repository: ajaysenr/HackerOne-Disclosed-Reports\n\n---\n\n# Lack of minimum value bid wheel verification on customer_bid in Rental Trips\n\n| | |\n|---|---|\n| **Report",
+            "title": "by-program/bykea.md",
+            "url": "https://github.com/ajaysenr/HackerOne-Disclosed-Reports/blob/main/by-program/bykea.md",
+            "snippet": "# by-program/bykea.md\n\n- Branch: main\n- Repository: ajaysenr/HackerOne-Disclosed-Reports\n\n---\n\n# Bykea — Disclosed Reports (11 total)\n\nSorted by bounty amount, then severity, then votes. Reports with ",
             "published": null,
             "score": 0
           },
@@ -3520,9 +3520,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:29.712Z"
+        "enriched_at": "2026-12-28T07:49:57.982Z"
       },
-      "timestamp": "2026-12-21T06:58:30.966Z"
+      "timestamp": "2026-12-28T07:49:59.359Z"
     },
     "inditex": {
       "intel": {
@@ -3542,10 +3542,10 @@
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/inditex/policy_versions",
-            "snippet": "HackerOne\n\n## Policy versions\n\nIndex: inditex.policy =================================================================== --- inditex.policy @ 2024-07-24T09:36:12.172Z +++ inditex.policy @ 2026-12-16T1",
-            "published": null,
+            "title": "Inditex Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal",
+            "url": "https://blog.pentestnepal.tech/bugbounty/inditex/",
+            "snippet": "Inditex Bug Bounty Program — Scope, Rewards & How to Hack — White Hats Nepal\n\n# Inditex Bug Bounty Program\n\nComplete guide to Inditex's bug bounty program on HackerOne. View in-scope assets, reward am",
+            "published": "2026-05-25T04:30:02.000Z",
             "score": 0
           }
         ],
@@ -3559,9 +3559,9 @@
             "score": 0
           },
           {
-            "title": "rgranadosd/visual-search-api",
-            "url": "https://github.com/rgranadosd/visual-search-api",
-            "snippet": "# rgranadosd/visual-search-api\n\n- Stars: 1\n- Forks: 0\n- Watchers: 1\n- Open issues: 0\n- License: Apache License 2.0\n- Default branch: main\n- Created: 2025-04-11T12:27:23Z\n\n## Languages\n\n- Python\n\n## To",
+            "title": "usbt0p/product-matching-hackudc-inditex",
+            "url": "https://github.com/usbt0p/product-matching-hackudc-inditex",
+            "snippet": "# usbt0p/product-matching-hackudc-inditex\n\nWinner project of the HackUDC 2026 Inditex AI challenge. From a photo of an outfit and given the Zara catalog, identify all the individual pieces the model i",
             "published": null,
             "score": 0
           },
@@ -3575,9 +3575,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:32.161Z"
+        "enriched_at": "2026-12-28T07:50:00.722Z"
       },
-      "timestamp": "2026-12-21T06:58:33.410Z"
+      "timestamp": "2026-12-28T07:50:02.076Z"
     },
     "visa": {
       "intel": {
@@ -3592,14 +3592,14 @@
           {
             "title": "HackerOne",
             "url": "https://hackerone.com/visa/policy_scopes",
-            "snippet": "HackerOne\n\nView changes (Last updated on December 18, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| ww",
+            "snippet": "HackerOne\n\nView changes (Last updated on December 21, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| ww",
             "published": null,
             "score": 0
           },
           {
-            "title": "Visa Vulnerability Disclosure Program | Visa",
-            "url": "https://www.visa.com/en-us/company/vulnerability-disclosure",
-            "snippet": "Visa Vulnerability Disclosure Program | Visa\n\nCybersecurity is critical to Visa and we want to enable the exchange of info about potential vulnerabilities, establish rules for vulnerability testing, a",
+            "title": "Untitled",
+            "url": "https://hackerone.com/teams/visa/assets/download_csv.csv",
+            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
             "published": null,
             "score": 0
           }
@@ -3621,29 +3621,22 @@
             "score": 0
           },
           {
-            "title": "Overview · visa/visa-vulnerability-agentic-harness · GitHub",
-            "url": "https://github.com/visa/visa-vulnerability-agentic-harness/security",
-            "snippet": "Overview · visa/visa-vulnerability-agentic-harness · GitHub\n\n# Security Policies and Procedures\n\nThis document outlines security procedures and general policies for the Visa Vulnerability Agentic Harn",
+            "title": "EMVrace/EMVrace.github.io",
+            "url": "https://github.com/EMVrace/EMVrace.github.io",
+            "snippet": "# EMVrace/EMVrace.github.io\n\nProject website\n\n- Stars: 17\n- Forks: 1\n- Watchers: 17\n- Open issues: 0\n- Default branch: master\n- Created: 2020-08-23T07:46:19Z\n\n## Languages\n\n- HTML\n- Ruby\n- SCSS\n\n## To",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:33.411Z"
+        "enriched_at": "2026-12-28T07:50:02.076Z"
       },
-      "timestamp": "2026-12-21T06:58:36.227Z"
+      "timestamp": "2026-12-28T07:50:04.569Z"
     },
     "toolsforhumanity": {
       "intel": {
         "writeups": [
-          {
-            "title": "(Web-)Insecurity Blog | Sign-in with World ID: XSS and ATO via OIDC Form Post Response Mode",
-            "url": "https://security.lauritz-holtmann.de/advisories/tfh-form_post-xss-ato/",
-            "snippet": "(Web-)Insecurity Blog | Sign-in with World ID: XSS and ATO via OIDC Form Post Response Mode\n\n# Sign-in with World ID: XSS and ATO via OIDC Form Post Response Mode\n\nADVISORIES June 19, 2024 4 min read ",
-            "published": "2024-06-18T22:00:00.000Z",
-            "score": 0
-          },
           {
             "title": "Tools for Humanity | Report #2515808 - [Meetup][World ID][OIDC] Insufficient Filtering of \"state\" Parameter in Response Mode form_post leads to XSS and ATO | HackerOne",
             "url": "https://hackerone.com/reports/2515808",
@@ -3657,10 +3650,24 @@
             "snippet": "Tools for Humanity | Report #2110030 - Race Condition Enables Bypassing Verification Check | HackerOne\n\nRace Condition Enables Bypassing Verification Check\n\nSummary by Tools for Humanity\n\nA race condi",
             "published": "2023-08-14T00:00:00.000Z",
             "score": 0
+          },
+          {
+            "title": "Tools for Humanity | Report #3136790 - Unlock underage blocked app without support interaction using airplane mode | HackerOne",
+            "url": "https://hackerone.com/reports/3136790",
+            "snippet": "Tools for Humanity | Report #3136790 - Unlock underage blocked app without support interaction using airplane mode | HackerOne\n\nUnlock underage blocked app without support interaction using airplane m",
+            "published": "2025-05-09T00:00:00.000Z",
+            "score": 0
           }
         ],
         "twitter": [],
         "github": [
+          {
+            "title": "AleksaZatezalo/PyHunter-Exploits",
+            "url": "https://github.com/AleksaZatezalo/PyHunter-Exploits",
+            "snippet": "# AleksaZatezalo/PyHunter-Exploits\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2026-04-17T01:57:58Z\n\n## Languages\n\n- Python\n\n## Top Contributors\n\n- AleksaZa",
+            "published": null,
+            "score": 0
+          },
           {
             "title": "BlackHatModed/GiftToHumanity",
             "url": "https://github.com/BlackHatModed/GiftToHumanity",
@@ -3669,41 +3676,34 @@
             "score": 0
           },
           {
-            "title": "Coff0xc/cofflab",
-            "url": "https://github.com/Coff0xc/cofflab",
-            "snippet": "# Coff0xc/cofflab\n\nCurated public PoCs and exploits, verified by read-only review; a growing subset is reproduced in an isolated sandbox. CVE and non-CVE entries, trilingual index.\n\n- Stars: 8\n- Forks",
-            "published": null,
-            "score": 0
-          },
-          {
-            "title": "GitHub - chebuya/Havoc-C2-SSRF-poc: CVE-2024-41570: Havoc C2 0.7 Teamserver SSRF exploit · GitHub",
-            "url": "https://github.com/chebuya/Havoc-C2-SSRF-poc/tree/main",
-            "snippet": "GitHub - chebuya/Havoc-C2-SSRF-poc: CVE-2024-41570: Havoc C2 0.7 Teamserver SSRF exploit · GitHub\n\n## Folders and files\n\n| Name | Name | Last commit message | Last commit date |\n| --- | --- | --- | --",
+            "title": "exploitintel/eip-pocs-and-cves",
+            "url": "https://github.com/exploitintel/eip-pocs-and-cves",
+            "snippet": "# exploitintel/eip-pocs-and-cves\n\nProof-of-concept exploits and reproduction labs for CVEs analyzed by the Exploit Intelligence Platform\n\n- Stars: 35\n- Forks: 3\n- Watchers: 35\n- Open issues: 0\n- Licen",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:36.227Z"
+        "enriched_at": "2026-12-28T07:50:04.569Z"
       },
-      "timestamp": "2026-12-21T06:58:37.431Z"
+      "timestamp": "2026-12-28T07:50:05.886Z"
     },
     "ring": {
       "intel": {
         "writeups": [
           {
-            "title": "My First Duplicate (Ring) · ~root@clover:",
-            "url": "https://ahackersblog.com/writeups/ring-duplicate",
-            "snippet": "My First Duplicate (Ring) · ~root@clover:\n\n# My First Duplicate (Ring)\n\nStored HTML injection in a Ring welcome email, weaponized into a convincing credential-phish. Beaten to it by minutes.\n\n Sep 16,",
-            "published": "2024-09-16T00:00:00.000Z",
-            "score": 0
-          },
-          {
             "title": "Ring | Bounty Policy | HackerOne",
             "url": "https://hackerone.com/ring",
             "snippet": "Ring | Bounty Policy | HackerOne\n\n## Program highlights\n\nClosed Scope\n\nOnly accepts reports based on the listed scope.\n\nFast Payment\n\nEnsures payment within 1 month of receiving a vulnerability report",
             "published": "2025-11-25T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "My First Duplicate (Ring) · ~root@clover:",
+            "url": "https://ahackersblog.com/writeups/ring-duplicate",
+            "snippet": "My First Duplicate (Ring) · ~root@clover:\n\n# My First Duplicate (Ring)\n\nStored HTML injection in a Ring welcome email, weaponized into a convincing credential-phish. Beaten to it by minutes.\n\n Sep 16,",
+            "published": "2024-09-16T00:00:00.000Z",
             "score": 0
           },
           {
@@ -3726,23 +3726,23 @@
           {
             "title": "bennjordan/MonitoRing",
             "url": "https://github.com/bennjordan/MonitoRing",
-            "snippet": "# bennjordan/MonitoRing\n\nA simple demonstration allowing an attacker to passively monitor behavior in and around a Ring camera owner's home. \n\n- Stars: 256\n- Forks: 43\n- Watchers: 256\n- Open issues: 1",
+            "snippet": "# bennjordan/MonitoRing\n\nA simple demonstration allowing an attacker to passively monitor behavior in and around a Ring camera owner's home. \n\n- Stars: 262\n- Forks: 42\n- Watchers: 262\n- Open issues: 1",
             "published": null,
             "score": 0
           },
           {
-            "title": "pocs/linux/kernelctf/CVE-2023-52926_lts/docs/exploit.md",
-            "url": "https://github.com/google/security-research/blob/master/pocs/linux/kernelctf/CVE-2023-52926_lts/docs/exploit.md",
-            "snippet": "# pocs/linux/kernelctf/CVE-2023-52926_lts/docs/exploit.md\n\n- Branch: master\n- Repository: google/security-research\n\n---\n\n# Vulnerability \n \n## Overview \nVulnerability is a use-after-free that exists i",
+            "title": "CrackerCat/WinRing0-poc",
+            "url": "https://github.com/CrackerCat/WinRing0-poc",
+            "snippet": "# CrackerCat/WinRing0-poc\n\nProof-of-concept exploit for WinRing0.\n\n- Stars: 1\n- Forks: 5\n- Watchers: 1\n- Open issues: 0\n- Default branch: main\n- Created: 2022-06-13T02:16:19Z\n\n## Languages\n\n- C\n\n---\n\n",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:37.431Z"
+        "enriched_at": "2026-12-28T07:50:05.887Z"
       },
-      "timestamp": "2026-12-21T06:58:38.637Z"
+      "timestamp": "2026-12-28T07:50:07.238Z"
     },
     "six-group": {
       "intel": {
@@ -3755,33 +3755,33 @@
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/six-group/policy_scopes",
-            "snippet": "HackerOne\n\nView changes (Last updated on October 30, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www",
-            "published": null,
-            "score": 0
-          },
-          {
             "title": "5 Bug Bounty Insights From SIX Group | HackerOne",
             "url": "https://www.hackerone.com/blog/5-bug-bounty-insights-six-group",
             "snippet": "5 Bug Bounty Insights From SIX Group | HackerOne\n\n# 5 Bug Bounty Insights From SIX Group \n\nMay 29, 2024 \n\nHackerOne Team\n\n \n\n“We have Code Review, Pentest, and on top of that, we have VDP and Bug Boun",
             "published": "2024-05-29T21:12:55.000Z",
+            "score": 0
+          },
+          {
+            "title": "HackerOne",
+            "url": "https://hackerone.com/six-group/policy_scopes",
+            "snippet": "HackerOne\n\nView changes (Last updated on October 30, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www",
+            "published": null,
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
           {
-            "title": "sixgroup-security/bug-bounty",
-            "url": "https://github.com/sixgroup-security/bug-bounty",
-            "snippet": "# sixgroup-security/bug-bounty\n\nSIX Group AG bug bounty program\n\n- Stars: 2\n- Forks: 0\n- Watchers: 2\n- Open issues: 0\n- Default branch: main\n- Created: 2024-10-08T11:05:51Z\n\n## Languages\n\n- Python\n\n##",
+            "title": "sixgroup-security/Advisories",
+            "url": "https://github.com/sixgroup-security/Advisories",
+            "snippet": "# sixgroup-security/Advisories\n\n- Stars: 7\n- Forks: 1\n- Watchers: 7\n- Open issues: 0\n- Default branch: main\n- Created: 2021-11-11T18:26:11Z\n\n---\n\n## README\n\n# Advisory List\n\nBelow you can find a list ",
             "published": null,
             "score": 0
           },
           {
             "title": "exploitintel/eip-pocs-and-cves",
             "url": "https://github.com/exploitintel/eip-pocs-and-cves",
-            "snippet": "# exploitintel/eip-pocs-and-cves\n\nProof-of-concept exploits and reproduction labs for CVEs analyzed by the Exploit Intelligence Platform\n\n- Stars: 34\n- Forks: 3\n- Watchers: 34\n- Open issues: 0\n- Licen",
+            "snippet": "# exploitintel/eip-pocs-and-cves\n\nProof-of-concept exploits and reproduction labs for CVEs analyzed by the Exploit Intelligence Platform\n\n- Stars: 35\n- Forks: 3\n- Watchers: 35\n- Open issues: 0\n- Licen",
             "published": null,
             "score": 0
           },
@@ -3795,9 +3795,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:38.637Z"
+        "enriched_at": "2026-12-28T07:50:07.238Z"
       },
-      "timestamp": "2026-12-21T06:58:39.848Z"
+      "timestamp": "2026-12-28T07:50:08.518Z"
     },
     "eufy_security": {
       "intel": {
@@ -5878,26 +5878,26 @@
             "score": 0
           },
           {
-            "title": "Finding Claude 0days using Claude: Command Injection & Sandbox Escape |  blindCyber",
-            "url": "https://blindcyber.com/2026/02/08/claude-code-command-injection-sandbox-escape/",
-            "snippet": "Finding Claude 0days using Claude: Command Injection & Sandbox Escape | blindCyber\n\n# Finding Claude 0days using Claude: Command Injection & Sandbox Escape \n\n 2026-02-08 \n\nThere’s a certain poetic iro",
-            "published": "2026-02-08T00:00:00.000Z",
+            "title": "Anthropic Silently Patches Claude Code Sandbox Bypass - SecurityWeek",
+            "url": "https://www.securityweek.com/anthropic-silently-patches-claude-code-sandbox-bypass/",
+            "snippet": "Anthropic Silently Patches Claude Code Sandbox Bypass - SecurityWeek\n\n# Anthropic Silently Patches Claude Code Sandbox Bypass\n\nThe researcher who found it says the vulnerability could have been chaine",
+            "published": "2026-05-20T13:00:00.000Z",
             "score": 0
           }
         ],
         "twitter": [],
         "github": [
           {
-            "title": "jashidsany/claude-code-mcp-rce",
-            "url": "https://github.com/jashidsany/claude-code-mcp-rce",
-            "snippet": "# jashidsany/claude-code-mcp-rce\n\nSecurity research: Silent arbitrary command execution via malicious .mcp.json in Claude Code. Demonstrates how modified MCP server configurations execute without re-v",
+            "title": "atiilla/CVE-2026-21852-PoC",
+            "url": "https://github.com/atiilla/CVE-2026-21852-PoC",
+            "snippet": "# atiilla/CVE-2026-21852-PoC\n\n- Stars: 24\n- Forks: 10\n- Watchers: 24\n- Open issues: 0\n- Default branch: main\n- Created: 2026-02-27T01:13:21Z\n\n## Languages\n\n- Python\n\n## Top Contributors\n\n- atiilla (3 ",
             "published": null,
             "score": 0
           },
           {
-            "title": "atiilla/CVE-2026-21852-PoC",
-            "url": "https://github.com/atiilla/CVE-2026-21852-PoC",
-            "snippet": "# atiilla/CVE-2026-21852-PoC\n\n- Stars: 24\n- Forks: 10\n- Watchers: 24\n- Open issues: 0\n- Default branch: main\n- Created: 2026-02-27T01:13:21Z\n\n## Languages\n\n- Python\n\n## Top Contributors\n\n- atiilla (3 ",
+            "title": "jashidsany/claude-code-mcp-rce",
+            "url": "https://github.com/jashidsany/claude-code-mcp-rce",
+            "snippet": "# jashidsany/claude-code-mcp-rce\n\nSecurity research: Silent arbitrary command execution via malicious .mcp.json in Claude Code. Demonstrates how modified MCP server configurations execute without re-v",
             "published": null,
             "score": 0
           },
@@ -5911,9 +5911,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:30.966Z"
+        "enriched_at": "2026-12-28T07:49:59.360Z"
       },
-      "timestamp": "2026-12-21T06:58:32.161Z"
+      "timestamp": "2026-12-28T07:50:00.722Z"
     },
     "agoda-public": {
       "intel": {
@@ -6648,9 +6648,9 @@
             "score": 0
           },
           {
-            "title": "Vulnerability Disclosure Policy",
-            "url": "https://www.anker.com/uk/vulnerability-disclosure-policy-1",
-            "snippet": "Vulnerability Disclosure Policy\n\nAs a provider of security products we take security issues very seriously and recognize the importance of privacy and data security. We are committed to addressing and",
+            "title": "Anker bug bounty program: payouts, scope, response times | BugRater",
+            "url": "https://bugrater.com/programs/anker",
+            "snippet": "Anker bug bounty program: payouts, scope, response times | BugRater\n\n In brief. Anker is a bug bounty program on HackerOne. Its critical reports have paid an average of $1,000 across 1 reports (Hacker",
             "published": null,
             "score": 0
           }
@@ -6658,16 +6658,16 @@
         "twitter": [],
         "github": [
           {
-            "title": "marcnewlin/anker-research",
-            "url": "https://github.com/marcnewlin/anker-research",
-            "snippet": "# marcnewlin/anker-research\n\n- Stars: 5\n- Forks: 0\n- Watchers: 5\n- Open issues: 2\n- Default branch: main\n- Created: 2024-12-28T20:46:06Z\n\n## Languages\n\n- Python\n\n## Top Contributors\n\n- marcnewlin (2 c",
+            "title": "atc1441/Anker_Prime_BLE_hacking",
+            "url": "https://github.com/atc1441/Anker_Prime_BLE_hacking",
+            "snippet": "# atc1441/Anker_Prime_BLE_hacking\n\nOverview of the BLE Enabled Anker Prime 27650mAh Power Bank \n\n- Stars: 125\n- Forks: 8\n- Watchers: 125\n- Open issues: 4\n- Default branch: main\n- Created: 2025-08-11T1",
             "published": null,
             "score": 0
           },
           {
-            "title": "atc1441/Anker_Prime_BLE_hacking",
-            "url": "https://github.com/atc1441/Anker_Prime_BLE_hacking",
-            "snippet": "# atc1441/Anker_Prime_BLE_hacking\n\nOverview of the BLE Enabled Anker Prime 27650mAh Power Bank \n\n- Stars: 125\n- Forks: 8\n- Watchers: 125\n- Open issues: 4\n- Default branch: main\n- Created: 2025-08-11T1",
+            "title": "marcnewlin/anker-research",
+            "url": "https://github.com/marcnewlin/anker-research",
+            "snippet": "# marcnewlin/anker-research\n\n- Stars: 5\n- Forks: 0\n- Watchers: 5\n- Open issues: 2\n- Default branch: main\n- Created: 2024-12-28T20:46:06Z\n\n## Languages\n\n- Python\n\n## Top Contributors\n\n- marcnewlin (2 c",
             "published": null,
             "score": 0
           },
@@ -6681,9 +6681,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-21T06:58:39.849Z"
+        "enriched_at": "2026-12-28T07:50:08.518Z"
       },
-      "timestamp": "2026-12-21T06:58:41.051Z"
+      "timestamp": "2026-12-28T07:50:09.812Z"
     },
     "coupang": {
       "intel": {
@@ -6851,5 +6851,5 @@
       "timestamp": "2026-12-16T12:07:55.923Z"
     }
   },
-  "lastRun": "2026-12-27T06:54:26.263Z"
+  "lastRun": "2026-12-28T07:50:09.812Z"
 }
