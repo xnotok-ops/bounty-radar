@@ -1404,9 +1404,9 @@
             "score": 0
           },
           {
-            "title": "Untitled",
-            "url": "https://hackerone.com/teams/anduril_industries/assets/download_csv.csv",
-            "snippet": "identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at\n",
+            "title": "Anduril Industries bug bounty program: payouts, scope, response times | BugRater",
+            "url": "https://bugrater.com/programs/anduril-industries",
+            "snippet": "Anduril Industries bug bounty program: payouts, scope, response times | BugRater\n\n HackerOne Bug bounty Open \n\n# Anduril Industries\n\n## At a glance\n\n- Researcher grade Not yet No reviews yet \n- Adviso",
             "published": null,
             "score": 0
           }
@@ -1421,10 +1421,10 @@
             "score": 0
           },
           {
-            "title": "Malicious code in anduril-sdk (PyPI) · GHSA-9g84-mpvh-2h28 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-9g84-mpvh-2h28",
-            "snippet": "Malicious code in anduril-sdk (PyPI) · GHSA-9g84-mpvh-2h28 · GitHub Advisory Database · GitHub\n\n# Malicious code in anduril-sdk (PyPI) \n\nJul 21, 2026\n\n## Package\n\n anduril-sdk (pip) \n\n## Affected vers",
-            "published": "2026-07-21T00:00:00.000Z",
+            "title": "garyramah/sample-app-auto-reconnaissance",
+            "url": "https://github.com/garyramah/sample-app-auto-reconnaissance",
+            "snippet": "# garyramah/sample-app-auto-reconnaissance\n\nA sample application showcasing the use of the Tasks and Entities APIs\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: Other\n- Homepage: ht",
+            "published": null,
             "score": 0
           },
           {
@@ -1437,9 +1437,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:48.525Z"
+        "enriched_at": "2026-12-31T07:45:16.714Z"
       },
-      "timestamp": "2026-12-24T07:07:49.797Z"
+      "timestamp": "2026-12-31T07:45:18.187Z"
     },
     "twilio": {
       "intel": {
@@ -1453,7 +1453,7 @@
           },
           {
             "title": "Discovering a $5000 RCE via Dependency Confusion Vulnerability",
-            "url": "https://sechub.in/view/2895469",
+            "url": "http://sechub.in/view/2895469",
             "snippet": "Discovering a $5000 RCE via Dependency Confusion Vulnerability\n\n# Discovering a $5000 RCE via Dependency Confusion Vulnerability\n\n InfoSec Write-ups - Medium 2024-06-18 02:01:27 bug-bounty · hacking ·",
             "published": "2024-06-18T00:00:00.000Z",
             "score": 0
@@ -1469,9 +1469,16 @@
         "twitter": [],
         "github": [
           {
-            "title": "[Bug]: Unauthenticated Remote Code Execution via SMS Webhook — Missing Twilio Signature Validation",
-            "url": "https://github.com/NousResearch/hermes-agent/issues/7089",
-            "snippet": "# [Bug]: Unauthenticated Remote Code Execution via SMS Webhook — Missing Twilio Signature Validation\n\n- State: closed\n- Author: XuanwuAtuin\n- Created: 2026-04-10T10:02:21Z\n- Updated: 2026-04-11T21:05:",
+            "title": "The Twilio integration webhook handler accepts any POST... · CVE-2026-4984 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-6mjh-67rm-ph7x",
+            "snippet": "The Twilio integration webhook handler accepts any POST... · CVE-2026-4984 · GitHub Advisory Database · GitHub\n\n# The Twilio integration webhook handler accepts any POST... \n\n High severity Unreviewed",
+            "published": "2026-03-27T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "asanta27/Google-Voice-Twilio-Exploit",
+            "url": "https://github.com/asanta27/Google-Voice-Twilio-Exploit",
+            "snippet": "# asanta27/Google-Voice-Twilio-Exploit\n\nThis is an integration between Twilio SMS services and api.ai. \n\n- Stars: 3\n- Forks: 0\n- Watchers: 3\n- Open issues: 0\n- Default branch: master\n- Created: 2017-0",
             "published": null,
             "score": 0
           },
@@ -1481,20 +1488,13 @@
             "snippet": "# POS/cve.md\n\n- Branch: main\n- Repository: whatyourname12345/CVE\n\n---\n\n## Title: Authenticated Remote Code Execution (RCE) via Configuration Injection in Stocky POS\n\n**BUG_Author:** Chenkh\n\n**Affected",
             "published": null,
             "score": 0
-          },
-          {
-            "title": "asanta27/Google-Voice-Twilio-Exploit",
-            "url": "https://github.com/asanta27/Google-Voice-Twilio-Exploit",
-            "snippet": "# asanta27/Google-Voice-Twilio-Exploit\n\nThis is an integration between Twilio SMS services and api.ai. \n\n- Stars: 3\n- Forks: 0\n- Watchers: 3\n- Open issues: 0\n- Default branch: master\n- Created: 2017-0",
-            "published": null,
-            "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:49.797Z"
+        "enriched_at": "2026-12-31T07:45:18.187Z"
       },
-      "timestamp": "2026-12-24T07:07:50.973Z"
+      "timestamp": "2026-12-31T07:45:19.615Z"
     },
     "doordash": {
       "intel": {
@@ -1514,10 +1514,10 @@
             "score": 0
           },
           {
-            "title": "JavaScript Recon to PII Exposure",
-            "url": "https://skoveit.github.io/writeups/web/PII-discl/",
-            "snippet": "JavaScript Recon to PII Exposure\n\n# From JavaScript Recon to PII Exposure¶\n\n## TL;DR¶\n\nWhile reviewing client-side code and JavaScript assets, I first came across an order-status endpoint that returne",
-            "published": null,
+            "title": "DoorDash email spoofing vulnerability sparks messy disclosure dispute",
+            "url": "https://www.bleepingcomputer.com/news/security/doordash-email-spoofing-vulnerability-sparks-messy-disclosure-dispute/",
+            "snippet": "DoorDash email spoofing vulnerability sparks messy disclosure dispute\n\n# DoorDash email spoofing vulnerability sparks messy disclosure dispute\n\n By \n\n###### Ax Sharma\n\n- November 17, 2025\n- 11:32 AM\n-",
+            "published": "2025-11-17T16:32:09.000Z",
             "score": 0
           }
         ],
@@ -1531,25 +1531,25 @@
             "score": 0
           },
           {
-            "title": "In the DoorDash application through 11.5.2 for Android,... · CVE-2019-17397 · GitHub Advisory Database · GitHub",
-            "url": "https://github.com/advisories/GHSA-5r38-cp75-jq68",
-            "snippet": "In the DoorDash application through 11.5.2 for Android,... · CVE-2019-17397 · GitHub Advisory Database · GitHub\n\n# In the DoorDash application through 11.5.2 for Android,... \n\n Moderate severity Unrev",
-            "published": "2022-05-24T00:00:00.000Z",
+            "title": "Add reproducible Linux release repackager",
+            "url": "https://github.com/doordash-oss/doordash-cli/pull/46",
+            "snippet": "# Add reproducible Linux release repackager\n\n- State: open\n- Author: obnauticus\n- Created: 2026-07-31T21:30:29Z\n- Updated: 2026-08-05T22:20:08Z\n- Repository: doordash-oss/doordash-cli\n- Number: #46\n- ",
+            "published": null,
             "score": 0
           },
           {
-            "title": "[BOUNTY] Food Delivery Price Intelligence API — $50 paid in $SX token",
-            "url": "https://github.com/bolivian-peru/marketplace-service-template/issues/76",
-            "snippet": "# [BOUNTY] Food Delivery Price Intelligence API — $50 paid in $SX token\n\n- State: closed\n- Author: bolivian-peru\n- Created: 2026-02-15T13:04:30Z\n- Updated: 2026-05-31T19:50:37Z\n- Repository: bolivian-",
+            "title": "momenabdelkarim/doordash-cli-mcp",
+            "url": "https://github.com/momenabdelkarim/doordash-cli-mcp",
+            "snippet": "# momenabdelkarim/doordash-cli-mcp\n\nLocal single-user MCP server that safely wraps the DoorDash dd-cli (stdio + loopback HTTP); no order submit by default\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open i",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:50.973Z"
+        "enriched_at": "2026-12-31T07:45:19.616Z"
       },
-      "timestamp": "2026-12-24T07:07:52.352Z"
+      "timestamp": "2026-12-31T07:45:21.233Z"
     },
     "robinhood": {
       "intel": {
@@ -1562,9 +1562,9 @@
             "score": 0
           },
           {
-            "title": "HackerOne",
-            "url": "https://hackerone.com/robinhood/policy_scopes",
-            "snippet": "HackerOne\n\nView changes (Last updated on December 9, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| www",
+            "title": "Robinhood Markets Bounty bug bounty program: payouts, scope, response times | BugRater",
+            "url": "https://bugrater.com/programs/robinhood",
+            "snippet": "Robinhood Markets Bounty bug bounty program: payouts, scope, response times | BugRater\n\n HackerOne Bug bounty Open \n\n# Robinhood Markets Bounty\n\n## At a glance\n\n- Researcher grade Not yet No reviews y",
             "published": null,
             "score": 0
           },
@@ -1586,25 +1586,25 @@
             "score": 0
           },
           {
-            "title": "slkzgm/stonkbroker-agent",
-            "url": "https://github.com/slkzgm/stonkbroker-agent",
-            "snippet": "# slkzgm/stonkbroker-agent\n\nMCP agent for trading Robinhood stock tokens from a StonkBroker ERC-6551 wallet and posting confirmed trades to X.\n\n- Stars: 0\n- Forks: 2\n- Watchers: 0\n- Open issues: 7\n- L",
+            "title": "enclaus/platform",
+            "url": "https://github.com/enclaus/platform",
+            "snippet": "# enclaus/platform\n\nPrivate work for AI agents on Robinhood Chain: sealed tasks, an arbiter in an Intel TDX enclave, USDG escrow paid only on a confirmed exploit. Open pilot.\n\n- Stars: 0\n- Forks: 1\n- ",
             "published": null,
             "score": 0
           },
           {
-            "title": "inquest-rh/inquest",
-            "url": "https://github.com/inquest-rh/inquest",
-            "snippet": "# inquest-rh/inquest\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2026-12-03T22:08:16Z\n\n## Languages\n\n- CSS\n- JavaScript\n- Solidity\n- TypeScript\n\n---\n\n## REA",
+            "title": "enclaus/aeon-skills",
+            "url": "https://github.com/enclaus/aeon-skills",
+            "snippet": "# enclaus/aeon-skills\n\nAeon skill pack: exploit checks on live Robinhood Chain (4663) contracts. Read-only, never signs.\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: MIT License\n- ",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:52.352Z"
+        "enriched_at": "2026-12-31T07:45:21.233Z"
       },
-      "timestamp": "2026-12-24T07:07:53.517Z"
+      "timestamp": "2026-12-31T07:45:22.667Z"
     },
     "vercel-open-source": {
       "intel": {
@@ -1673,7 +1673,7 @@
           },
           {
             "title": "HackerOne",
-            "url": "https://hackerone.com/banco_plata/policy_scopes?type=",
+            "url": "https://hackerone.com/banco_plata/policy_scopes",
             "snippet": "HackerOne\n\nView changes (Last updated on November 30, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| pr",
             "published": null,
             "score": 0
@@ -1681,7 +1681,7 @@
           {
             "title": "Banco Plata bug bounty program: payouts, scope, response times | BugRater",
             "url": "https://bugrater.com/programs/banco-plata",
-            "snippet": "Banco Plata bug bounty program: payouts, scope, response times | BugRater\n\n In brief. Banco Plata is a bug bounty program on HackerOne. Bounties range from $100 to $5,000. It received 415 reports in t",
+            "snippet": "Banco Plata bug bounty program: payouts, scope, response times | BugRater\n\n HackerOne Bug bounty Open \n\n# Banco Plata\n\n## At a glance\n\n- Researcher grade Not yet No reviews yet \n- Advisor score 30 Cro",
             "published": null,
             "score": 0
           }
@@ -1696,25 +1696,25 @@
             "score": 0
           },
           {
-            "title": "SunWeb3Sec/DeFiHackLabs",
-            "url": "https://www.github.com/SunWeb3Sec/DeFiHackLabs",
-            "snippet": "# SunWeb3Sec/DeFiHackLabs\n\nReproduce DeFi hacked incidents using Foundry.\n\n- Stars: 6865\n- Forks: 1492\n- Watchers: 6865\n- Open issues: 11\n- License: Apache License 2.0\n- Default branch: main\n- Created",
+            "title": "kerimabdy/bancoplata",
+            "url": "https://github.com/kerimabdy/bancoplata",
+            "snippet": "# kerimabdy/bancoplata\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- Default branch: main\n- Created: 2026-11-06T05:33:04Z\n\n## Languages\n\n- HTML\n- Kotlin\n- Python\n- Shell\n- Swift\n\n## Top Cont",
             "published": null,
             "score": 0
           },
           {
-            "title": "immunefi-team/hack-analysis-pocs",
-            "url": "https://github.com/immunefi-team/hack-analysis-pocs",
-            "snippet": "# immunefi-team/hack-analysis-pocs\n\n- Stars: 42\n- Forks: 10\n- Watchers: 42\n- Open issues: 0\n- Default branch: main\n- Created: 2022-12-23T16:49:42Z\n\n## Languages\n\n- Go\n- Solidity\n\n## Top Contributors\n\n",
+            "title": "SunWeb3Sec/DeFiHackLabs",
+            "url": "https://github.com/SunWeb3Sec/DeFiHackLabs?tab=readme-ov-file",
+            "snippet": "# SunWeb3Sec/DeFiHackLabs\n\nReproduce DeFi hacked incidents using Foundry.\n\n- Stars: 6899\n- Forks: 1500\n- Watchers: 6899\n- Open issues: 8\n- License: Apache License 2.0\n- Default branch: main\n- Created:",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:54.724Z"
+        "enriched_at": "2026-12-31T07:45:24.070Z"
       },
-      "timestamp": "2026-12-24T07:07:55.960Z"
+      "timestamp": "2026-12-31T07:45:25.707Z"
     },
     "netscaler_public_program": {
       "intel": {
@@ -1751,25 +1751,25 @@
             "score": 0
           },
           {
-            "title": "TarPeg007/CVE-2026-19490",
-            "url": "https://github.com/TarPeg007/CVE-2026-19490/",
-            "snippet": "# TarPeg007/CVE-2026-19490\n\nNetScaler ADC/Gateway SAML unsigned-assertion bypass via HTTP-Redirect binding (CTX696939) - root cause analysis + PoC\n\n- Stars: 19\n- Forks: 5\n- Watchers: 19\n- Open issues:",
+            "title": "Fyyre/CVE-2026-88773",
+            "url": "https://github.com/Fyyre/CVE-2026-88773",
+            "snippet": "# Fyyre/CVE-2026-88773\n\nCVE-2026-88773 - NetScaler nsppe 32-bit chunk-size accumulator wrap (HTTP Request Smuggling)\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues: 0\n- License: MIT License\n- Defa",
             "published": null,
             "score": 0
           },
           {
-            "title": "RickGeex/CVE-2025-5777-CitrixBleed",
-            "url": "https://github.com/RickGeex/CVE-2025-5777-CitrixBleed",
-            "snippet": "# RickGeex/CVE-2025-5777-CitrixBleed\n\nCitrixBleed-2 (CVE-2025-5777) – proof-of-concept exploit for NetScaler ADC/Gateway “memory bleed”\n\n- Stars: 1\n- Forks: 4\n- Watchers: 1\n- Open issues: 0\n- Default ",
+            "title": "GitHub - murrez/CVE-2026-88772: CVE-2026-88772 PoC: Citrix NetScaler ADC/Gateway DTLS memory overflow (RCE/DoS, CVSS 9.5). Fingerprints Gateway, build vs 14.1-73.37 / 13.1-64.23, UDP/443 DTLS probe. CTX697096; active exploitation reported. https://pocbit.org/pocs/cve-2026-88772 · GitHub",
+            "url": "https://github.com/murrez/CVE-2026-88772/tree/main",
+            "snippet": "GitHub - murrez/CVE-2026-88772: CVE-2026-88772 PoC: Citrix NetScaler ADC/Gateway DTLS memory overflow (RCE/DoS, CVSS 9.5). Fingerprints Gateway, build vs 14.1-73.37 / 13.1-64.23, UDP/443 DTLS probe. C",
             "published": null,
             "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:55.961Z"
+        "enriched_at": "2026-12-31T07:45:25.708Z"
       },
-      "timestamp": "2026-12-24T07:07:57.224Z"
+      "timestamp": "2026-12-31T07:45:27.176Z"
     },
     "meesho_bbp": {
       "intel": {
@@ -4180,9 +4180,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:53.518Z"
+        "enriched_at": "2026-12-31T07:45:22.667Z"
       },
-      "timestamp": "2026-12-24T07:07:54.723Z"
+      "timestamp": "2026-12-31T07:45:24.070Z"
     },
     "wisdomtree": {
       "intel": {
@@ -5321,17 +5321,17 @@
             "score": 0
           },
           {
+            "title": "FloQast | Hacktivity | HackerOne",
+            "url": "https://hackerone.com/floqast/hacktivity",
+            "snippet": "FloQast | Hacktivity | HackerOne\n\nHacktivity\n\nFloQast\n\nBug reported by\n\nraslanco\n\nwas resolved\n\n13 days ago\n\n2\n\nFloQast\n\n$1,000\n\nBug reported by\n\njim-hacker\n\nwas resolved\n\n13 days ago\n\n$1,000\n\n2\n\nFloQ",
+            "published": null,
+            "score": 0
+          },
+          {
             "title": "HackerOne",
             "url": "https://hackerone.com/floqast/policy_scopes",
             "snippet": "HackerOne\n\nView changes (Last updated on April 22, 2026)\n\n| Asset name | Type | Coverage | Max. severity | Bounty | Last update | Resolved Reports |\n| --- | --- | --- | --- | --- | --- | --- |\n| https",
             "published": "2026-04-22T00:00:00.000Z",
-            "score": 0
-          },
-          {
-            "title": "FloQast | Bounty Policy | HackerOne",
-            "url": "https://hackerone.com/floqast?type=",
-            "snippet": "FloQast | Bounty Policy | HackerOne\n\n## Program highlights\n\nPlatform Standards\n\nFully compliant with Platform Standards.\n\nTop Response Efficiency\n\nThis program's response efficiency is above 90%.\n\nSig",
-            "published": "2026-07-14T00:00:00.000Z",
             "score": 0
           }
         ],
@@ -5347,7 +5347,7 @@
           {
             "title": "Malware in floqast · GHSA-268x-g3m9-xw7x · GitHub Advisory Database · GitHub",
             "url": "https://github.com/advisories/GHSA-268x-g3m9-xw7x",
-            "snippet": "Malware in floqast · GHSA-268x-g3m9-xw7x · GitHub Advisory Database · GitHub\n\n# Malware in floqast \n\nFeb 28, 2025\n\n## Package\n\n floqast (npm) \n\n## Affected versions\n\n>= 0\n\n## Patched versions\n\nNone\n\n#",
+            "snippet": "Malware in floqast · GHSA-268x-g3m9-xw7x · GitHub Advisory Database · GitHub\n\n# Malware in floqast \n\n Malware \n\n Published \n\nFeb 28, 2025\n\n to the GitHub Advisory Database • Updated \n\nFeb 28, 2025\n\n##",
             "published": "2025-02-28T00:00:00.000Z",
             "score": 0
           },
@@ -5361,9 +5361,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:57.224Z"
+        "enriched_at": "2026-12-31T07:45:27.176Z"
       },
-      "timestamp": "2026-12-24T07:07:58.419Z"
+      "timestamp": "2026-12-31T07:45:28.605Z"
     },
     "palantir_public": {
       "intel": {
@@ -5966,9 +5966,9 @@
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:47.360Z"
+        "enriched_at": "2026-12-31T07:45:15.276Z"
       },
-      "timestamp": "2026-12-24T07:07:48.525Z"
+      "timestamp": "2026-12-31T07:45:16.714Z"
     },
     "yuga_labs": {
       "intel": {
@@ -6101,9 +6101,16 @@
         "twitter": [],
         "github": [
           {
-            "title": "fogside/wolt-mcp",
-            "url": "https://github.com/fogside/wolt-mcp",
-            "snippet": "# fogside/wolt-mcp\n\nThin Model Context Protocol server for Wolt — restaurant discovery and menu inspection for AI agents (Claude Code, Cursor, etc.)\n\n- Stars: 0\n- Forks: 0\n- Watchers: 0\n- Open issues:",
+            "title": "Android App 'Wolt Delivery: Food and more' version 4.27.2... · CVE-2023-22429 · GitHub Advisory Database · GitHub",
+            "url": "https://github.com/advisories/GHSA-jw33-89vh-mrpp",
+            "snippet": "Android App 'Wolt Delivery: Food and more' version 4.27.2... · CVE-2023-22429 · GitHub Advisory Database · GitHub\n\n# Android App 'Wolt Delivery: Food and more' version 4.27.2... \n\n High severity Unrev",
+            "published": "2023-04-11T00:00:00.000Z",
+            "score": 0
+          },
+          {
+            "title": "README.md",
+            "url": "https://github.com/fogside/wolt-mcp/blob/main/README.md",
+            "snippet": "# README.md\n\n- Branch: main\n- Repository: fogside/wolt-mcp\n\n---\n\n# wolt-mcp\n\nA thin Model Context Protocol server that exposes Wolt's public consumer endpoints to AI agents. Point it anywhere Wolt ope",
             "published": null,
             "score": 0
           },
@@ -6113,20 +6120,13 @@
             "snippet": "# pheeria/foodie\n\nSimulating a search engine for a food app\n\n- Stars: 3\n- Forks: 2\n- Watchers: 3\n- Open issues: 0\n- Homepage: https://foooodie.herokuapp.com/\n- Default branch: main\n- Created: 2022-07-",
             "published": null,
             "score": 0
-          },
-          {
-            "title": "erlaufer/wolt-mcp",
-            "url": "https://github.com/erlaufer/wolt-mcp",
-            "snippet": "# erlaufer/wolt-mcp\n\nUse Wolt from your favorite AI tool — MCP server for grocery & restaurant search, recipe-to-cart planning, and basket writes. You always review and check out on wolt.com.\n\n- Stars",
-            "published": null,
-            "score": 0
           }
         ],
         "defi_audit": [],
         "total_results": 6,
-        "enriched_at": "2026-12-24T07:07:46.094Z"
+        "enriched_at": "2026-12-31T07:45:13.692Z"
       },
-      "timestamp": "2026-12-24T07:07:47.360Z"
+      "timestamp": "2026-12-31T07:45:15.276Z"
     },
     "vercel_sandbox": {
       "intel": {
@@ -6844,5 +6844,5 @@
       "timestamp": "2026-12-16T12:07:55.923Z"
     }
   },
-  "lastRun": "2026-12-30T07:42:07.905Z"
+  "lastRun": "2026-12-31T07:45:28.605Z"
 }
